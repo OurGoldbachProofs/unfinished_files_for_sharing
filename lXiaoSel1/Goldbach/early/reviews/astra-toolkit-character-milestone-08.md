@@ -1,0 +1,15 @@
+# Conditional character bounds and one prime-periodic column
+
+**Kernel replay and type fidelity — PASS. Paper implication under \(\mathrm{GRHH}\) — PASS.** Here \(\mathrm{GRHH}\) is the explicit hypothesis that each Dirichlet \(L\)-function has no zero in \(\Re s>1/2\), with the principal point \(s=1\) excluded.
+
+**Kernel evidence.** I recomputed all 11 frozen hashes, the three stages' input bindings, the successful object hashes, the build logs and the final runner request/log hashes. Stage 08 compiled both mother-repository Mellin dependencies before the 4 GiB memory exception. Stage 08b imported those objects and compiled the unchanged toolkit modules `TwistedPrimeSumGRH` and `MajorArcGRH` with 8 GiB. Their Git blobs match toolkit commit `b4716680af9967d35c43fd2c4a7c54ee5be62c5a`. Its initial consumer failed. Stage 08c imports those four bound objects ahead of the package caches. The repaired consumer retains all four theorem statements and passed Lean 4.36.0 with `--trust=0`, as did the four source modules. Local Mathlib is `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. Each of the eight inspected targets lists exactly `propext`, `Classical.choice`, and `Quot.sound`. The final official run recorded `SUCCEEDED`, exit zero. Bound inputs · Kernel receipt · Official runner
+
+The wrapper proves the \(\eta=0\) bound \(825004\sqrt X\log^2 X\) for the sum over \(0\le n<X\) for every nonprincipal character, \(X\ge16,\ 1\le q\le X\). For the unrestricted principal sum, the modulus-one major-arc specialization and smoothing comparison give error \(2475012\sqrt X\log^2X+2+\sqrt X\) around \(X\). The two prime-sum bounds assume \(\mathrm{GRHH}\). The smoothing comparison and the imported nonunit prime-power estimate are unconditional. Actual wrapper
+
+**Paper extension.** For real \(y\ge q\ge3\), \(X=\lfloor y\rfloor+1\) implements the closed endpoint, including integer \(y\). For \(y\ge16\), \(X\le17y/16\). At a principal character remove the nonunit mass, bounded by \((\log q/\log2)\log X\), and allow \(X-y\le1\). The resulting coefficient is at most \(2475013\sqrt{17/16}+1<2600000\). Direct summation gives error below \(58\) for \(3\le y<16\). Consequently every character, including imprimitive characters, satisfies
+\[
+|\psi(y,\chi)-{\bf1}_{\chi\ {\rm principal}}y|\le2600000\sqrt y\,\log^2(qy)
+\]
+under \(\mathrm{GRHH}\). [Paper check](../workers/check-toolkit-character-interface-08/parent-answer.md)
+
+For the reviewed single prime-periodic column, \(q=m\ell<x\) eventually on good rows. The normalized character cost is at most \(\sqrt{\ell-1}\), giving total error \(x^{1/2+u+\lambda/2}\log^{O(1)}x\). For \(u\ge.24,\ \lambda,\delta>0,\ u+\lambda/2\le.5-\delta\), this supplies the explicit-formula premise with all prior weights, interval restrictions and comparator cutoff retained. The real-\(y\) extension and this application are paper results. General signed Type II and a numerical \(G(a)\) improvement remain open. [Periodic-column statement](astra-periodic-interface-milestone-06.md)

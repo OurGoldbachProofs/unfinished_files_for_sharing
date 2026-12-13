@@ -1,0 +1,80 @@
+{
+  "total_U_upper": "3.451872261435",
+  "lower_hit_mass": "0.010059019720",
+  "extra_upper": "0.474315267268",
+  "combined_pair_no_debit": "11.980556138716",
+  "adaptive_debit_lower": "0.015073048555",
+  "combined_pair_with_debit": "11.965483090161",
+  "bands": [
+    {
+      "l": ".175",
+      "u": ".176",
+      "occupancy_per_reciprocal_q": "0.286943900607",
+      "normalized_min": "0.102629195783",
+      "hit_mass_lower": "0.001694828205"
+    },
+    {
+      "l": ".176",
+      "u": ".177",
+      "occupancy_per_reciprocal_q": "0.263708391182",
+      "normalized_min": "0.094563734629",
+      "hit_mass_lower": "0.001557351537"
+    },
+    {
+      "l": ".177",
+      "u": ".178",
+      "occupancy_per_reciprocal_q": "0.239096522162",
+      "normalized_min": "0.085961126884",
+      "hit_mass_lower": "0.001413592179"
+    },
+    {
+      "l": ".178",
+      "u": ".179",
+      "occupancy_per_reciprocal_q": "0.213135477466",
+      "normalized_min": "0.076827071017",
+      "hit_mass_lower": "0.001263813680"
+    },
+    {
+      "l": ".179",
+      "u": ".180",
+      "occupancy_per_reciprocal_q": "0.185850382027",
+      "normalized_min": "0.067166585247",
+      "hit_mass_lower": "0.001108262037"
+    },
+    {
+      "l": ".180",
+      "u": ".181",
+      "occupancy_per_reciprocal_q": "0.157264381448",
+      "normalized_min": "0.056984026512",
+      "hit_mass_lower": "0.000947166609"
+    },
+    {
+      "l": ".181",
+      "u": ".182",
+      "occupancy_per_reciprocal_q": "0.127398717025",
+      "normalized_min": "0.046283108113",
+      "hit_mass_lower": "0.000780741015"
+    },
+    {
+      "l": ".182",
+      "u": ".183",
+      "occupancy_per_reciprocal_q": "0.096272796178",
+      "normalized_min": "0.035066916014",
+      "hit_mass_lower": "0.000609183974"
+    },
+    {
+      "l": ".183",
+      "u": ".184",
+      "occupancy_per_reciprocal_q": "0.063904258613",
+      "normalized_min": "0.023337923880",
+      "hit_mass_lower": "0.000432680055"
+    },
+    {
+      "l": ".184",
+      "u": ".185",
+      "occupancy_per_reciprocal_q": "0.030309038410",
+      "normalized_min": "0.011098006911",
+      "hit_mass_lower": "0.000251400429"
+    }
+  ]
+}

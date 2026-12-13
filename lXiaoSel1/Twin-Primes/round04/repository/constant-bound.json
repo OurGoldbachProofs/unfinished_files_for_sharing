@@ -1,0 +1,11 @@
+{
+  "BFI_total": "3.5522410602",
+  "BV_row_times_BFI_total": "14.2089642407",
+  "surcharge": "0.5184327528",
+  "true_moment": "12.3592362868",
+  "unrestricted_slot_E2": "18.0790590603",
+  "unrestricted_slot_E3": "6.7399725312",
+  "sum_slot_contributions": "24.8190315914",
+  "unsigned_first_E2": "5.2754964579",
+  "unsigned_first_E3": "2.0146831939"
+}

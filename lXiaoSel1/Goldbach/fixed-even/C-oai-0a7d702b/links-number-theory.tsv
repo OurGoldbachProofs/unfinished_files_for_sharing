@@ -1,0 +1,29 @@
+occurrences	url	source
+1	https://dlmf.nist.gov/5.11.E9	CubicMoment/Estimates/HeckeDualContour.lean#20
+2	https://dms.umontreal.ca/~koukoulo/documents/publications/primes.pdf	TwoPointCorrelations/ModFivePrimes.lean#14 | TwoPoint/Fourier/ModFivePrimes.lean#14
+1	https://doi.org/10.1090/jams/876	Ostmann/ZeroDensity/PublishedComplexZeroDensity.lean#17
+1	https://doi.org/10.1112/plms.12546	JointDickman/Analysis/CharacterDistanceInput.lean#16
+2	https://doi.org/10.1215/ijm/1255631807	TwoPointCorrelations/MertensScale.lean#12 | TwoPoint/Bounds/MertensScale.lean#12
+1	https://en.wikipedia.org/wiki/Abc_conjecture	ABC/Main.lean#28
+2	https://en.wikipedia.org/wiki/Ap%C3%A9ry%27s_constant	Transcendence/MixedTate/RiemannZetaValues.lean#29 | Transcendence/MixedTate/RiemannZetaValues.lean#90
+1	https://en.wikipedia.org/wiki/Particular_values_of_the_Riemann_zeta_function	Transcendence/MixedTate/RiemannZetaValues.lean#28
+1	https://ford126.web.illinois.edu/sieve2023.pdf	JointDickman/Arithmetic/UpperSieveInput.lean#10
+1	https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/c39a751132c88b6e8080b74c74023fd95b3d8be0/PrimeNumberTheoremAnd/Consequences.lean	Ostmann/Dirichlet/PrimeCountAbel.lean#32
+2	https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/c39a751132c88b6e8080b74c74023fd95b3d8be0/PrimeNumberTheoremAnd/IEANTN/Mertens.lean	Jacobsthal/Siegel/E.lean#303 | SiegelZeros/Structure/CharacterEstimates.lean#287
+1	https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/c39a751132c88b6e8080b74c74023fd95b3d8be0/PrimeNumberTheoremAnd/IEANTN/PVIdentity.lean	Jacobsthal/Estimates/PVIdentity.lean#10
+3	https://github.com/n-yamaguchi-0729	PadicHodge/WeakAdmissibility/TensorProductProductFormulas.lean#2 | PadicHodge/WeakAdmissibility/FiniteProductNormTrace.lean#2 | PadicHodge/WeakAdmissibility/BaseChangeNormTrace.lean#2
+1	https://jtnb.centre-mersenne.org/item/10.5802/jtnb.1162.pdf	Ostmann/ZeroDensity/PublishedComplexZeroDensity.lean#11
+1	https://math.stanford.edu/~conrad/papers/notes.pdf	PadicHodge/PeriodInvariants/PeriodRing.lean#20
+1	https://oeis.org/A000931	Transcendence/MixedTate/ZagierMZV.lean#35
+1	https://stacks.math.columbia.edu/tag/03SL:	PadicHodge/IntegralComparison/Etale/Frobenius.lean#17
+1	https://stacks.math.columbia.edu/tag/07I5	PadicHodge/IntegralComparison/Crystalline/Site.lean#21
+1	https://stacks.math.columbia.edu/tag/07IB	PadicHodge/IntegralComparison/BigCrystallineSite.lean#15
+1	https://tenenb.perso.math.cnrs.fr/PPP/Billingsley.pdf	JointDickman/Amplification/BinMarginalInput.lean#13
+1	https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/	TotientAsymptotic/PublishedPrimeCount.lean#10
+1	https://webusers.imj-prg.fr/~harald.helfgott/anglais/PartI.pdf	Ostmann/ZeroDensity/PublishedRealZeros.lean#12
+4	https://www.apache.org/licenses/LICENSE-2.0	ABC/Main.lean#8 | Transcendence/MixedTate/ZagierMZV.lean#8 | Transcendence/MixedTate/RiemannZetaValues.lean#8 | ExtendedRiemannHypothesis/FormalConjectures.lean#8
+1	https://www.cs.toronto.edu/~mbraverm/FoolAC0v7.pdf	TwoPoint/Circuits/CircuitPolynomialMean.lean#6
+2	https://www.ford126.web.illinois.edu/wwwpapers/totients.pdf	TotientAsymptotic/PublishedNormality.lean#9 | TotientAsymptotic/PublishedComparison.lean#12
+1	https://www.math.tugraz.at/~elsholtz/WWW/papers/papers22wirsing04.pdf	Ostmann/Preliminaries/PublishedSummandBounds.lean#12
+1	https://www.math.uni-bonn.de/people/scholze/integralpadicHodge.pdf	PadicHodge/PeriodInvariants/EtaComplex.lean#18
+1	https://www.numdam.org/item/10.5802/aif.357.pdf	Ostmann/Characters/PublishedBonami.lean#12

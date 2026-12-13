@@ -1,0 +1,4183 @@
+{
+  "repo": "CGandGameEngineLearner/goldbach-proofs",
+  "pin": "e0f42bed52b4ce99e698eecda11ebf792958eeec",
+  "truncated": false,
+  "query": "(?i)Liouville|Chowla|damped|damping|rough(fifth|third|prime|parity|Moeb)|minfac|Shift(ed)?Prime|SieveParity/|leastfactor|TwinPrimes/.*(sign|damp|weight|balanced|ratio|Liouville|Vaughan)|crossrow|clippe|leaveone|weightedhit|truehit|SignedMargin|SiftedCorrelation|SparseMoment|RoughFactor|adaptive|presieved",
+  "files": [
+    {
+      "path": "EmberEdisonNumberTheory/LixiangSieveMethods/AnalyticNumberTheory/SieveMethods/ShiftedPrimeDensity.lean",
+      "sha": "072e2177ae09eb34ba97cbdcf0cdf29194b10b7d",
+      "size": 10144
+    },
+    {
+      "path": "EmberEdisonNumberTheory/LixiangSieveMethods/AnalyticNumberTheory/SieveMethods/ShiftedPrimeEstimates.lean",
+      "sha": "a2abfb7b37edb62745250efe819229b62a298370",
+      "size": 7442
+    },
+    {
+      "path": "EmberEdisonNumberTheory/LixiangSieveMethods/AnalyticNumberTheory/SieveMethods/ShiftedPrimeProgressions.lean",
+      "sha": "d97ce7f42c3adfe54e1be61402582a8098cbb3bb",
+      "size": 7860
+    },
+    {
+      "path": "Erdos/E66ClippedFuturePhaseMenus.lean",
+      "sha": "54bf431843417c0e86404fdb7aa661bb14eb7939",
+      "size": 9650
+    },
+    {
+      "path": "Erdos/SidonAdaptiveModuliResidueEnergy.lean",
+      "sha": "0d420740891da98aa3b9d887c1f7b494d54597cd",
+      "size": 15776
+    },
+    {
+      "path": "Goldbach/AdaptiveMinorNegativeTail.lean",
+      "sha": "235e17d8e872af494302e11af2226cc3a19f9a40",
+      "size": 59584
+    },
+    {
+      "path": "Goldbach/AlpogeRouteRatiosAdaptiveActualResidual.lean",
+      "sha": "0990fc6bc89576bbf811bf7d942b29db0232c2f6",
+      "size": 21516
+    },
+    {
+      "path": "Goldbach/AlpogeRouteRatiosAdaptiveMixedRadius.lean",
+      "sha": "eacae4914528148b156e5112411b2772e2846db5",
+      "size": 11016
+    },
+    {
+      "path": "Goldbach/AlpogeRouteRatiosRegularizedAdaptiveResidual.lean",
+      "sha": "08aa1a83b0c21247d38d7be4c54ed5b432e6661b",
+      "size": 15514
+    },
+    {
+      "path": "Goldbach/AlpogeRouteRatiosSqrtConcentratedDampedZeroTransport.lean",
+      "sha": "b7deaaa2fdf2119259f1a4ed143aca10b69d5b32",
+      "size": 12362
+    },
+    {
+      "path": "Goldbach/BakerHarman1998ShiftedPrimeLargestFactor0Part677.lean",
+      "sha": "9660e341f9ed10da5beb3a37d2172775198a72ac",
+      "size": 8844
+    },
+    {
+      "path": "Goldbach/BinaryChowlaLiouville.lean",
+      "sha": "624bac179fcbbfde92567d124d6107d4d6337274",
+      "size": 11275
+    },
+    {
+      "path": "Goldbach/BinaryChowlaMoebius.lean",
+      "sha": "cd66765922a1afc6035e9fed8f73de8ba61a3de6",
+      "size": 1247334
+    },
+    {
+      "path": "Goldbach/BlueChowlaRoughAtypicalInclusion.lean",
+      "sha": "47069c3f2baaa1de9903c8a6e0f809182ea81449",
+      "size": 4066
+    },
+    {
+      "path": "Goldbach/BlueLiouvilleLoglogRoughV2.lean",
+      "sha": "7f7e855b45762a488b42e3aa5f7206b0b0651ce2",
+      "size": 24152
+    },
+    {
+      "path": "Goldbach/BlueLiouvilleSmallApPower.lean",
+      "sha": "046d3cea1ad402944742d4a4e18e28deb7d151a4",
+      "size": 86627
+    },
+    {
+      "path": "Goldbach/BlueLiouvilleSquareTotientTail.lean",
+      "sha": "8a88184735598ed8d28b6962f88fc78631f14d79",
+      "size": 26811
+    },
+    {
+      "path": "Goldbach/BlueReflectedDampedMoebiusPrefixes.lean",
+      "sha": "f04abc6fc6eb1d6efb0131e5f447a8283567b818",
+      "size": 12016
+    },
+    {
+      "path": "Goldbach/BlueRoughFifthExplicitMass.lean",
+      "sha": "39dc1282625127f12c65345b71b50a7df98ef40c",
+      "size": 53642
+    },
+    {
+      "path": "Goldbach/BlueRoughFifthFourBoxModel.lean",
+      "sha": "f383e2df6d1bf0c7228e37afd0fd9798c7c66f80",
+      "size": 90532
+    },
+    {
+      "path": "Goldbach/BlueRoughFifthUpperMass.lean",
+      "sha": "dfd5dc810e18ef8119e90ceb7bd3083af71476b7",
+      "size": 6816
+    },
+    {
+      "path": "Goldbach/BulkClippedDefectCap.lean",
+      "sha": "b469fbb812333477cc442773fcc9bbbec7251467",
+      "size": 14457
+    },
+    {
+      "path": "Goldbach/BulkEnergyToClipped.lean",
+      "sha": "7d9912dab6ea1ee3db216c6fcdcd06e5e5e28844",
+      "size": 6382
+    },
+    {
+      "path": "Goldbach/Cai2002ChenTheoremSmallPrimes19over20/Bjs/Core/ShiftedPrimes.lean",
+      "sha": "340d9400077b8fe1bce9eba4eaea2f755a94652c",
+      "size": 5315
+    },
+    {
+      "path": "Goldbach/ChenProgressionsNThirtieth/Bjs/Core/ShiftedPrimes.lean",
+      "sha": "3bc26eaa570f19f2c0a44c4a8137fba6f56bb794",
+      "size": 5298
+    },
+    {
+      "path": "Goldbach/ChowlaHadicBadStateRemoval.lean",
+      "sha": "9189109f335e28be5b91ce4e66024c7aa256343a",
+      "size": 371791
+    },
+    {
+      "path": "Goldbach/ChowlaHadicFiberEquidistribution.lean",
+      "sha": "91500cf20e3dd61c4b792c97038c770709d823d6",
+      "size": 216259
+    },
+    {
+      "path": "Goldbach/ChowlaHadicMomentTransfer.lean",
+      "sha": "5fba495c887b867006766bd8b597c443203d2a73",
+      "size": 271838
+    },
+    {
+      "path": "Goldbach/ChowlaMajorArcBilinearForm.lean",
+      "sha": "8ed1e4319740740badbe198b0f5ac8241dabfe0c",
+      "size": 129984
+    },
+    {
+      "path": "Goldbach/ChowlaMajorArcRoughMoebius.lean",
+      "sha": "7481e1aeae16f4e5c24c53b32aea62442c278aac",
+      "size": 50389
+    },
+    {
+      "path": "Goldbach/ChowlaMinorArcDeterminantForm.lean",
+      "sha": "7b9a89ff18a8ff77c5f30a4680f6e96665684e91",
+      "size": 497821
+    },
+    {
+      "path": "Goldbach/ChowlaReflectedExceptionalPairs.lean",
+      "sha": "204c147baa06d72a97a8e27099df21b755faf00b",
+      "size": 132445
+    },
+    {
+      "path": "Goldbach/ChowlaReflectedTypeICancellation.lean",
+      "sha": "7207ae127f0a5bc5c68bc7819dc4e8c595bcd060",
+      "size": 197477
+    },
+    {
+      "path": "Goldbach/ChowlaRelativeMomentContraction.lean",
+      "sha": "846efebdde08fae185c8a5471fda1ebb9ea1740f",
+      "size": 247311
+    },
+    {
+      "path": "Goldbach/ChowlaRelativeUnlinkedOperatorNorm.lean",
+      "sha": "61945be5f396b22cb8146e10a6b48ae606040688",
+      "size": 204313
+    },
+    {
+      "path": "Goldbach/ChowlaTypicalLiouvilleCancellation.lean",
+      "sha": "6d5f5662fa76efebf60983b7738117813da85676",
+      "size": 1371044
+    },
+    {
+      "path": "Goldbach/ChowlaTypicalMoebiusCancellation.lean",
+      "sha": "54a340e09743bbf55fed066dc5bfc5945e0c70cc",
+      "size": 1239620
+    },
+    {
+      "path": "Goldbach/Dyadic2kLitRiNarrowStripSieve/RI/PresievedMassBasics.lean",
+      "sha": "430ab98e1d1891b736b708ef447ff16482ef0a04",
+      "size": 2933
+    },
+    {
+      "path": "Goldbach/Dyadic2kLitRiNarrowStripSieve/RI/PresievedRosser.lean",
+      "sha": "9f31feed0931ddeec138350d77d52de0012e4ccf",
+      "size": 10359
+    },
+    {
+      "path": "Goldbach/DyadicChowlaLitDirichletLConvexity.lean",
+      "sha": "d8c61ae4f3f6e9b58891b708e34e4916395e0b58",
+      "size": 32468
+    },
+    {
+      "path": "Goldbach/DyadicChowlaLitLiouvilleVkPrincipalDecay.lean",
+      "sha": "ea71d33a8a3875c327bba545be2a554ab5e3e8c4",
+      "size": 68137
+    },
+    {
+      "path": "Goldbach/DyadicChowlaLitUnconditionalSmoothedPrimeSum.lean",
+      "sha": "51ae607828fcf63ba997840dc46650af41a32976",
+      "size": 14307
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge.lean",
+      "sha": "12bd7e6b5fa7c1109677db51e9f99fa5b1f1b278",
+      "size": 11997
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai01.lean",
+      "sha": "cd55dfd042cb7e1ec870ed5f9bba1236f6e742da",
+      "size": 75190
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai02.lean",
+      "sha": "1fae86a0f4bcd6ab474b526fcc76a2518c8fdf45",
+      "size": 76558
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai03.lean",
+      "sha": "3b9c7339289de24fa9fd14966a0262cad46ff6f5",
+      "size": 76562
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai04.lean",
+      "sha": "8a176d8625717c6d30b892c2f0f5bbd71073fef8",
+      "size": 78068
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai05.lean",
+      "sha": "cb41436c0bcd9406ee6e404a589041de8b177d25",
+      "size": 76322
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai06.lean",
+      "sha": "0528a55e07137c8194c38de013635d09c45fc7c4",
+      "size": 77295
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai07.lean",
+      "sha": "6b1de659c3f1336860f68ea234743e3cd8ff1063",
+      "size": 76732
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai08.lean",
+      "sha": "c778aed64c7fdef92dae3867c03435cd504f00b5",
+      "size": 75562
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai09.lean",
+      "sha": "450320ff06346e3bca41943750fe337fa178fb94",
+      "size": 78138
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai10.lean",
+      "sha": "6541e85a1169f5c028fce71691c3d28fd69f0acb",
+      "size": 77985
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai11.lean",
+      "sha": "995028e229a71489e41476a3f72419048653d826",
+      "size": 78542
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai12.lean",
+      "sha": "f849a57c585c8ad2c7465495e0d3c4276e244a60",
+      "size": 74164
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai13.lean",
+      "sha": "9300022bdaa2162bf35e408f926e9551560223ca",
+      "size": 77343
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai14.lean",
+      "sha": "7dc9a3f7cf1218ef0abcb276a8045682c9a29073",
+      "size": 73956
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai15.lean",
+      "sha": "d0c072ad61bce1eefa929102730e06d019153140",
+      "size": 75832
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai16.lean",
+      "sha": "b92d0be272aacd8ae763652ad74ed45406363f50",
+      "size": 75339
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai17.lean",
+      "sha": "dbe22b6dd4e7ce79210ad3b56a1c662e479353c5",
+      "size": 78460
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai18.lean",
+      "sha": "a2a2f3eced4174c281f916e280b4f08842b658a5",
+      "size": 77657
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai19.lean",
+      "sha": "ca0a63ae903d9e69696867bcfdb463e8ab1b00a0",
+      "size": 76067
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai20.lean",
+      "sha": "23e1c84f75572af504b733a4501cd0b7bba4d9f3",
+      "size": 78735
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai21.lean",
+      "sha": "5184f57aab4398f22414f2db7f6845a8854f6a15",
+      "size": 76903
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai22.lean",
+      "sha": "a6b97433393503b257b12538ccb49f6d19251876",
+      "size": 73377
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai23.lean",
+      "sha": "33a7fc028f0298aa26dd4b4eb544814c260c57c2",
+      "size": 74396
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai24.lean",
+      "sha": "519d3c41d584da79e1ac55b3f2e8522ffb994125",
+      "size": 76836
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai25.lean",
+      "sha": "c19945a077d3e00239ba51f24493f12867901db1",
+      "size": 75636
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai26.lean",
+      "sha": "aeddcf9bdc2654ad259cc2f874307e0a6eb3e387",
+      "size": 76639
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai27.lean",
+      "sha": "eac9449c904f52fb5aaf42a98b8af161fb42243e",
+      "size": 76712
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai28.lean",
+      "sha": "5b34afd4f9ecf9cd00dd85a08adc2bd355d3ae19",
+      "size": 75009
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai29.lean",
+      "sha": "22261f07e163b6dfe797b742307036a4015769fe",
+      "size": 78173
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai30.lean",
+      "sha": "7e3dc71b294bf5b628360de915a9aa9c7d2937e1",
+      "size": 78374
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai31.lean",
+      "sha": "f3b3a2a65fa37003795f47af7def61d017863a61",
+      "size": 77594
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai32.lean",
+      "sha": "96db5cd680d89493136b8533a33199c57716ca72",
+      "size": 77126
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai33.lean",
+      "sha": "13e5f7780c84b230b7aff80e91b593281abe3513",
+      "size": 73694
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai34.lean",
+      "sha": "f02f286f27d37717f09643029be206cda2084203",
+      "size": 74020
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai35.lean",
+      "sha": "9ca5b1fdf2f4084e95d698416b90aa1d83eb6604",
+      "size": 75565
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai36.lean",
+      "sha": "d9ad11614c1f60fdf815e67b7fbcc775c0908638",
+      "size": 74153
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai37.lean",
+      "sha": "43348657413baf04763dd83afd28ba7f8844f1ae",
+      "size": 78164
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai38.lean",
+      "sha": "a7725987bbdeb3175eef011ef500df94b3e4401f",
+      "size": 78065
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/Oai39.lean",
+      "sha": "c44eea31eeae5e6e9ddc0ca1e8c4479202d28fd1",
+      "size": 38070
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/OddPrimeBijection.lean",
+      "sha": "df666b03c4977f5d7f0dc552f3673913530e2ab2",
+      "size": 44248
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/PrimeInputs.lean",
+      "sha": "6311726d2400cd112f1ac2990aab9b0eff983a2c",
+      "size": 28960
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/StridedCentering.lean",
+      "sha": "edf93a670a76fd9bf06d91daf0217efe497f9b67",
+      "size": 46817
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/StridedDeletion.lean",
+      "sha": "ff0b332af0eec454975ce50afa8b299cb8ba3e8c",
+      "size": 17117
+    },
+    {
+      "path": "Goldbach/DyadicChowlaOai007H1BaseBridge/StridedSpectral.lean",
+      "sha": "4d012f9de4cf10190516696f7045787e4fb01747",
+      "size": 62962
+    },
+    {
+      "path": "Goldbach/Estermann1931Mirsky1949SquarefreeQuadraticAndShiftedPrimes.lean",
+      "sha": "8a46a5ce16127de6bb77a69c75a868cee864c2ec",
+      "size": 67031
+    },
+    {
+      "path": "Goldbach/Estermann1931Mirsky1949SquarefreeQuadraticAndShiftedPrimes/Estermann1931.lean",
+      "sha": "8fcc18d77938cfae559c988d4bf352c38d909faf",
+      "size": 84708
+    },
+    {
+      "path": "Goldbach/ExploreB48GaussSumPrimeMajorArcDamping.lean",
+      "sha": "2b9f613e9ecfb243fa37cd9d2d4e89e5e207ebf0",
+      "size": 1057
+    },
+    {
+      "path": "Goldbach/ExploreBdhFixedResidueShiftedPrimeEnergyBound.lean",
+      "sha": "1f0c4d98358a72e89da55b14e5ac0cea276875fa",
+      "size": 1354
+    },
+    {
+      "path": "Goldbach/ExploreLiouvilleParityCancellationToGoldbachGap.lean",
+      "sha": "a32a8d3ff13ebef79a395a02d06a6c6927a0e3ad",
+      "size": 3210
+    },
+    {
+      "path": "Goldbach/ExploreLiouvilleStrictCancellationGoldbachCriterion.lean",
+      "sha": "f0542a51daeb3b9ae37f1d68b282bdbb7d019318",
+      "size": 2614
+    },
+    {
+      "path": "Goldbach/F2tAllSignPatternsEquidist/Part16EndToEndFullSpaceChowla.lean",
+      "sha": "9ac7ab5408bb6d068091f600699a74afd0fb14ec",
+      "size": 52944
+    },
+    {
+      "path": "Goldbach/F2tAllSignPatternsEquidist/Part24b2CompleteChar2Chowla.lean",
+      "sha": "a7df8b6b8f600175859e6df04f7656fc06327067",
+      "size": 86123
+    },
+    {
+      "path": "Goldbach/F2tAllSignPatternsEquidist/Part25c2PointwiseAPChowla.lean",
+      "sha": "15717ed9d9f1c5e7ff3b5d8c716fc92713e11ac3",
+      "size": 56859
+    },
+    {
+      "path": "Goldbach/F2tAllSignPatternsEquidist/Part7EndToEndCosetChowla.lean",
+      "sha": "03dcdfd9617d7e10176e7b471e09a5a58432ded5",
+      "size": 55361
+    },
+    {
+      "path": "Goldbach/F2tChowlaNormalizedCorrelationAudit.lean",
+      "sha": "5172124f1069503a0f6c6d4a3bb03ebb969e57f4",
+      "size": 46107
+    },
+    {
+      "path": "Goldbach/F2tExp2ApBdhChowla.lean",
+      "sha": "b411ec56eefad1213412c2c86a2c1ace842140cd",
+      "size": 37675
+    },
+    {
+      "path": "Goldbach/F2tExp2ApBdhChowla/Part30a0AnfCoreFq.lean",
+      "sha": "eb7c03497c991c39af3f089db11a40427de741c7",
+      "size": 75366
+    },
+    {
+      "path": "Goldbach/F2tExp2ApBdhChowla/Part30aCoreAnfVdCFq.lean",
+      "sha": "0259f8ccd782cbbce19794be19b50888314f8d38",
+      "size": 61202
+    },
+    {
+      "path": "Goldbach/F2tExp2ApBdhChowla/Part30b1Step1OddUnifFq.lean",
+      "sha": "f431ac005072a1ffea2520fb464d22d1a979d728",
+      "size": 87957
+    },
+    {
+      "path": "Goldbach/F2tExp2ApBdhChowla/Part30b2Step1EvenUnifFq.lean",
+      "sha": "3d968d4945af4713d8c9eb8ed19de781c8ff8b08",
+      "size": 64413
+    },
+    {
+      "path": "Goldbach/F2tExp2ApBdhChowla/Part30b3Step2TDualGramFq.lean",
+      "sha": "1cb9bd5d2129ad5865365f8fec8d09d387a0607b",
+      "size": 122875
+    },
+    {
+      "path": "Goldbach/F2tExp2ApBdhChowla/Part30b4AssemblyFq.lean",
+      "sha": "716b986a55e9a4abdc721655b124d79a1ae4c14e",
+      "size": 91433
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla.lean",
+      "sha": "86293e56812214812a293f521a57a6497f4db8dc",
+      "size": 3919
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part11EulerTraceAndResidueCollapse.lean",
+      "sha": "9690ca5668aa3697481f83e433b80eca159c2065",
+      "size": 42748
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part1QuadraticCollapse.lean",
+      "sha": "c542bd31b599c3caaca7e7753d6f420cfde3939f",
+      "size": 29795
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part27a1FrobSplitAndMobiusFq.lean",
+      "sha": "d7b898d150ee99fd20996d8e9569abd630ad1930",
+      "size": 48868
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part27a2AResidueAndLagrangeFq.lean",
+      "sha": "b96a2db49536ae1660a23caedef97ba8033196bc",
+      "size": 65998
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part27a2BStickelbergerGlobalFq.lean",
+      "sha": "b8409f93a503064e1976385300c4dfd3e67d86c6",
+      "size": 53603
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part27a3ALocalPhaseAnd3StepFq.lean",
+      "sha": "caf2c3564668ddc7a700d5650cad0b6c66d84671",
+      "size": 90599
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part27a3BWalshAndCRTFq.lean",
+      "sha": "39df1aaad8141b418e4e74ac751ff8c46ef6d292",
+      "size": 74455
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part27b1ACauchySchwarzAndCongrFq.lean",
+      "sha": "d237248773d460b51cd825f39f9eb1cbe4c9da20",
+      "size": 43840
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part27b1MultiFibreVdCFq.lean",
+      "sha": "1ee5d6fe56cc042e3473c19cbbfdcbb552d606ef",
+      "size": 69276
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part27b2ABinPackAndRankinFq.lean",
+      "sha": "e499d6cbae5f6889b3e585a64957a37bdfebe2e7",
+      "size": 38684
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part27b2BSelbergAndRegime2Fq.lean",
+      "sha": "8e7be61b7c5c9b750b64161d8361a94bbee49027",
+      "size": 111698
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part27b2CFibreFactorFq.lean",
+      "sha": "c0e18781a627c9230465731a7a2a698d6579a309",
+      "size": 50470
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part27b2CSplitAndRegimesFq.lean",
+      "sha": "1d08ac863ae01f2b633b200ff7f01ec7effe3edb",
+      "size": 108468
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part27b2DCompleteChowlaFq.lean",
+      "sha": "3745698ac7dd3c3a230c1044c5e61be0837d2640",
+      "size": 94338
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part29aTDualLocalAndVdCFq.lean",
+      "sha": "5e1762cf97aee233646dc09bfd9ee89c9e4f80b9",
+      "size": 70048
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part29aTDualLocalFactorsFq.lean",
+      "sha": "9c00f353cb9ffb733036c4e076bcaab8b540591b",
+      "size": 63481
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part29bTDualSubBoxAndCRTFq.lean",
+      "sha": "2fe4a863cdb8f912241e1022985d8f78200c3c5b",
+      "size": 115362
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part29c1GoodSetsAndPackingFq.lean",
+      "sha": "c29b33aaf9b22e294bc38dec16be500fca577f5c",
+      "size": 121349
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part29dQuadrantExp2AssemblyFq.lean",
+      "sha": "9ddee0cc7e8fdeec3ee80c6f6501f6b60e2305d5",
+      "size": 127321
+    },
+    {
+      "path": "Goldbach/F2tExp2CorrChar2Chowla/Part29dSplitDecayFq.lean",
+      "sha": "edfe37983a690e3bea380c61217a7531f0baed62",
+      "size": 10619
+    },
+    {
+      "path": "Goldbach/F2tExp2Fibrel1Char2Chowla.lean",
+      "sha": "98c5bfed661e96f25750f02ee4d67912dfbc1dd4",
+      "size": 5300
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq.lean",
+      "sha": "2f4ed23a1f10c5b952b68e8c6d31b5b99e5ed015",
+      "size": 1369
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleActualEvenRow.lean",
+      "sha": "2be850b8cd0a5cd191190a0785efc1dd61ab0bc0",
+      "size": 6893
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleActualRow.lean",
+      "sha": "487c9955e31c6a5aa5c292e6a5c8e3929dbd496e",
+      "size": 6377
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleAffine.lean",
+      "sha": "f83886bed0f60fbdf9e8d32aec5d20d1d7530fe9",
+      "size": 8543
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleCrossEnergy.lean",
+      "sha": "e9b35ef243c021746a96eb4264f0e86d8533ddf4",
+      "size": 3852
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleDegreeAssembly.lean",
+      "sha": "fda7c942ac86015bc3201a17003192cbe7d2497f",
+      "size": 10501
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleDilatedGauge.lean",
+      "sha": "53b347308cb347a529f62c64bca0b7859d0cf206",
+      "size": 18401
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleEvenInput.lean",
+      "sha": "ae27bb71cf6e217600a00953144a9601b89a037a",
+      "size": 3628
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleFibreQuotient.lean",
+      "sha": "03168f3a0e6d36e7a7b8c2db3a2c2207b0793fd4",
+      "size": 8582
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleFibreRows.lean",
+      "sha": "47d63d5044606fcf8f2165414b57a2c90d78cc59",
+      "size": 2147
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleFinalAssembly.lean",
+      "sha": "bf1c3658de8eabf4fc9ec9f5f0fc7eb9bf0acada",
+      "size": 9769
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleFinalInputs.lean",
+      "sha": "612c88f5a4a509d4089c560f67a4386db6f9af88",
+      "size": 3964
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleFinalScale.lean",
+      "sha": "da396cacfd1f2cb94e3edbf7ae34c27e2c627aa2",
+      "size": 1174
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleFixedQuadrant.lean",
+      "sha": "117d49e12c912b99dfa848efb6ecc55534407dc4",
+      "size": 4392
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleFrobeniusMatrix.lean",
+      "sha": "6327fb702669a6a12ba3ce070fce7fc91927071e",
+      "size": 2457
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleFrozenClosure.lean",
+      "sha": "eb320146d89c1cb07e62ee45b869c25748d223e5",
+      "size": 2622
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleFrozenExact.lean",
+      "sha": "7c3ec61172073728d4b1df8cbdfe8cd3931e67b5",
+      "size": 1697
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleGenuineGram.lean",
+      "sha": "8e2dc4c6cb259bbab050f88b4a7bd2009e9fb1c0",
+      "size": 8533
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleGoodFibres.lean",
+      "sha": "06a2404485048b58f9970fa5b4da668903fd9a5f",
+      "size": 6624
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleGram.lean",
+      "sha": "7e8ba646a1dddcb635633e82c2f580928d1323bc",
+      "size": 4088
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleGramAssemble.lean",
+      "sha": "af256b620497b5e770754e09e7201020730222fe",
+      "size": 6943
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleGramBoxes.lean",
+      "sha": "ebec6e6cb8dfa2edc7dfcd69c69de427d4acc302",
+      "size": 5349
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleGramSingle.lean",
+      "sha": "94acd193f08a067cb10ac10ee1fad5f0f073907c",
+      "size": 6650
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleLargeParams.lean",
+      "sha": "1623f2f152fed287f9909e867bd19c539472db76",
+      "size": 6039
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleMaskedPeriod.lean",
+      "sha": "0b5e64278992e22199a14666d2657e77d152162d",
+      "size": 4696
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvillePaddedDensity.lean",
+      "sha": "95e28a67963948f1e36d93d7f784ee7c8cc5dc59",
+      "size": 2817
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvillePowerConvert.lean",
+      "sha": "9831848b50a0f66687fa7d7997cec80241e811b3",
+      "size": 2069
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleQuadrant.lean",
+      "sha": "2a3f6493552b9ca2e5fe185cffd273a8e8b5539b",
+      "size": 2880
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleQuadrantNormalized.lean",
+      "sha": "0ac1cf633812e41afc4780fdccf9de22adc18c4a",
+      "size": 2738
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleRowAssembly.lean",
+      "sha": "c396aa3b9fb8fcab0334575a1b7d0293a9c78898",
+      "size": 5916
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleRowVdC.lean",
+      "sha": "8d63848dd5b09af712e472e81e41cd3628d5abcb",
+      "size": 15470
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleSharpKernel.lean",
+      "sha": "bf271d58cc9d19e7fd91e62c1693a51d8467ff6d",
+      "size": 7886
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleSharpProduct.lean",
+      "sha": "e6dfaf1a391934e3184571c8c4570a77e837b1cd",
+      "size": 5296
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleSharpRegroup.lean",
+      "sha": "888a4de7057a0265cacff345ee1319749275ef4e",
+      "size": 4708
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleSplitModulus.lean",
+      "sha": "acaa24b9231f637280e8c01a6244045a4d13ac34",
+      "size": 2894
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleSquareCore.lean",
+      "sha": "17bddf505ac5940b5367d8bf33701de0bcea4b39",
+      "size": 6589
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleStatement.lean",
+      "sha": "5529b98461027aeee20e9acc7a5977a2e5e293d4",
+      "size": 2058
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleStrongSplits.lean",
+      "sha": "ba7346fb6073a13a408e7de2aaf1d5647e5699b1",
+      "size": 42311
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleTDualGauge.lean",
+      "sha": "3a9704e65a5c00f4c61f5d9bb500c7e3b0eac2ef",
+      "size": 4730
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleTailCount.lean",
+      "sha": "2b4656af5cdfc96c23855550e7976861256aa23f",
+      "size": 8306
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleTruncate.lean",
+      "sha": "ac86ba5f9afd93feeb3cfc94189c673f72116d0d",
+      "size": 2060
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleTruncatedCorrelation.lean",
+      "sha": "0ac06aef1d1c6dba3983c95677e9e16ec5d1419e",
+      "size": 4464
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleTupleBudget.lean",
+      "sha": "7313b9d6d0b5006950707806d0d5ded52d531c77",
+      "size": 3243
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleUnconditional.lean",
+      "sha": "0d961f4879affa672100bcb2a13d55d363c119e8",
+      "size": 374
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleUniformDual.lean",
+      "sha": "704a268b45131274f54868f6414f6a47cdedbc82",
+      "size": 3702
+    },
+    {
+      "path": "Goldbach/F2tExp2LiouvilleChowlaFq/LiouvilleUniformDualBox.lean",
+      "sha": "6f7413179353796c170acae70b16e5bf436ea983",
+      "size": 2885
+    },
+    {
+      "path": "Goldbach/F2tExp2PrimeFibreChowla.lean",
+      "sha": "6a50e62e820fb75a2702e8735ffa639c6d3deddd",
+      "size": 20990
+    },
+    {
+      "path": "Goldbach/F2tExp2QuadAnfSarnak/Upstream/Part27b2DCompleteChowlaFq.lean",
+      "sha": "47c95e698282b5aed71c7954621e1699d050a69e",
+      "size": 92856
+    },
+    {
+      "path": "Goldbach/F2tPart23EvenSlicesExpDecay/Part15dUnconditionalCosetChowla.lean",
+      "sha": "0145f0cbe6fa2f9a80b000dee7db878dce2f24db",
+      "size": 27488
+    },
+    {
+      "path": "Goldbach/F2tPart23EvenSlicesExpDecay/Part16EndToEndFullSpaceChowla.lean",
+      "sha": "cab49cd8580ac3e4d3d0d86b9ce1a01fadb101e4",
+      "size": 64739
+    },
+    {
+      "path": "Goldbach/F2tPart23EvenSlicesExpDecay/Part7EndToEndCosetChowla.lean",
+      "sha": "ab04b7d68e605cc739b9c8d787a00578fac9b083",
+      "size": 60585
+    },
+    {
+      "path": "Goldbach/F2tPart25aShortIntervalMu/C/Part16EndToEndFullSpaceChowla.lean",
+      "sha": "f9a613295836e43b29a8e7e8bfc8ae609123ab8d",
+      "size": 54161
+    },
+    {
+      "path": "Goldbach/F2tPart25aShortIntervalMu/C/Part24b2CompleteChar2Chowla.lean",
+      "sha": "1f4511ca4db796a40759045e093011b9c7d6e40c",
+      "size": 87353
+    },
+    {
+      "path": "Goldbach/F2tPart25aShortIntervalMu/C/Part7EndToEndCosetChowla.lean",
+      "sha": "c3bd54eedf9ebd362cc5d2611bcd30fae84da510",
+      "size": 56709
+    },
+    {
+      "path": "Goldbach/F2tPart25bAnfSarnakMu/Part16EndToEndFullSpaceChowla.lean",
+      "sha": "299ff7eebb01bdd9a874b6d3f4d9cbb6deffb9bf",
+      "size": 52477
+    },
+    {
+      "path": "Goldbach/F2tPart25bAnfSarnakMu/Part24b2CompleteChar2Chowla.lean",
+      "sha": "acbb03bd1d54d6e3ae60cf01477cb39df4f1204d",
+      "size": 84935
+    },
+    {
+      "path": "Goldbach/F2tPart25bAnfSarnakMu/Part7EndToEndCosetChowla.lean",
+      "sha": "16fdff9ce76077fa1b9e4dbe66386131c4de4cd3",
+      "size": 55382
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels.lean",
+      "sha": "f0047b079306bc9323a50d1ce9a8e7432d6ae62f",
+      "size": 10632
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part11EulerTraceAndResidueCollapse.lean",
+      "sha": "b2dd075223f132eeac39916796719ad711b50fbd",
+      "size": 42728
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part12DoubleFrobeniusAndCRTPlancherel.lean",
+      "sha": "eb788a9a4bfd6a728fd39a86024edecfab291951",
+      "size": 57391
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part13StickelbergerMod8Unconditional.lean",
+      "sha": "72c5e1f181273299504d7e9ff4bebd638e0fcf00",
+      "size": 92469
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part14SmoothFactorAndFourRegionAssembly.lean",
+      "sha": "c4faa010fcc1d2f16b1e18427efe2057ebef50b9",
+      "size": 67786
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part15aMod8HenselAndInfCancel.lean",
+      "sha": "2d4f51d5f910e0dde6fce18ee1cc7c18598b3fb8",
+      "size": 66638
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part15bFinitePlaceEulerCollapse.lean",
+      "sha": "4c5c624c93706a68537cce8e258fac2ec7925e4d",
+      "size": 95850
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part15cEulerFactorBridge.lean",
+      "sha": "8a9b574d13b1eedc8424e37bbd940db5190663f3",
+      "size": 49097
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part16EndToEndFullSpaceChowla.lean",
+      "sha": "6212fb8f9885cd58ae92c0981480bcce8ac7d3df",
+      "size": 52792
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part17aPolyStratificationAndCounting.lean",
+      "sha": "09a631dc4c30aee9d9304eebf265ebe0a490fbfe",
+      "size": 82617
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part17bDoubleFrobeniusLocalPhase.lean",
+      "sha": "155476a9ca8e1cb87a6548b3dd0a6e54b21f8fed",
+      "size": 47287
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part17cDoubleFrobeniusGlobalBridge.lean",
+      "sha": "f76e64d73139d847d1ec1aba9650d08fc991591d",
+      "size": 73428
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part17dRegionIIIRegionIVAndFullSpaceUnconditional.lean",
+      "sha": "82fb882e63ec3b260851cf7e80b2eaab56126451",
+      "size": 48697
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part17eRegionIVAndTheorem11Assembly.lean",
+      "sha": "fe24c732bd972569cb1a4c5f6225f94898717b62",
+      "size": 40360
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part17fGlobalPhaseClosure.lean",
+      "sha": "ca759d6f92fe6f7a2b3a743ededfd8f394c4d626",
+      "size": 51940
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part17gRegionIVAndTheorem11Final.lean",
+      "sha": "9ef47bdb7883e3e9beeb36e9733092203a4c8544",
+      "size": 128515
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part18c19a.lean",
+      "sha": "ebe332ae23862d1c2a7199da75c1b54b2f988607",
+      "size": 77348
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part19b1FibreVdCProp3.lean",
+      "sha": "726366f412c7aec15e2794d9aaadae3b73b549e6",
+      "size": 73075
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part1QuadraticCollapse.lean",
+      "sha": "e785510e4125b1205496592342af367463b0e723",
+      "size": 29775
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part20a1OddLocalization.lean",
+      "sha": "62cd32590748603ba6f45efaceb1d954e835f2bd",
+      "size": 47964
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part20a221a1.lean",
+      "sha": "fbacbb6b3e6d4415b769a428dd47c65128e26d8f",
+      "size": 101806
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part22a124a2.lean",
+      "sha": "3dd49b604543a32f77a0dd98dc5cb44eef81dc59",
+      "size": 96443
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part24a125b1.lean",
+      "sha": "ef926bfcf96064b32d1293815ece609f4d9af969",
+      "size": 63947
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part24b1ACauchySchwarzAndCongr.lean",
+      "sha": "a4eb52a6a6fb5f15d5fcb790234f0b3975551fcc",
+      "size": 48150
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part24b1MultiFibreVdC.lean",
+      "sha": "d58209a36a48ed57444cc5497cfdbbdc8f1f7a3a",
+      "size": 68567
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part24b2AB1.lean",
+      "sha": "a38305cce07ce01dcac65b686999f4e4e33360ac",
+      "size": 93785
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part24b2B2C.lean",
+      "sha": "b9c9d2c67a9f1205111f00111cf5f7525d507296",
+      "size": 100298
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part24b2CRegimeBounds.lean",
+      "sha": "3522cbda48e29321bb2eafcfa36106adce65fcea",
+      "size": 47367
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part24b2CSplitAndRegimes.lean",
+      "sha": "e27613b28a5326d652741d6c3a3c7f200ba3106f",
+      "size": 67862
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part24b2CompleteChar2Chowla.lean",
+      "sha": "229ab8b41ad04135e8186c618f368c4558d401d8",
+      "size": 86043
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25a1AffineFibreSlicing.lean",
+      "sha": "39566acd24a79be5f16acf70f7f74047e036a27e",
+      "size": 61335
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25a2Ac1.lean",
+      "sha": "d4b3432fc3dce4f4d723a31ddaf6caa0c63599d7",
+      "size": 81693
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25a2IsotropicShortInterval.lean",
+      "sha": "6ad0b9d402b7351119c07537e4447aa75225366e",
+      "size": 98085
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25b2AMultiFibreVdC.lean",
+      "sha": "6fd457de25f5e14b18bd704934d2ce90a4c462d1",
+      "size": 72830
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25b2ZeroExtraStepQuadSarnak.lean",
+      "sha": "7c134fe2501492dd4e1e1151a7e2231f46d7407f",
+      "size": 60716
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25b3AKwiseSmoothAndVdC.lean",
+      "sha": "7fb5a17dc4404224a6c679280f536fc36cfe863f",
+      "size": 79082
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25b3BExtraRegimeBounds.lean",
+      "sha": "81bd663305a12c6224a68e7fa2725b01db2f04d5",
+      "size": 73556
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25b3Gen26e.lean",
+      "sha": "3ab77b34aa93bdc2fecae785c6ee1dc2500ad7ce",
+      "size": 36248
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25c2AAPSubgroups.lean",
+      "sha": "661aa7069dfa3984c78937fb3ef299184bd3e842",
+      "size": 35280
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25c2AAPVdC.lean",
+      "sha": "8725c7ec9e2012031d8eb2d0ba09694b46c5ecde",
+      "size": 83269
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25c2BAPRegimes.lean",
+      "sha": "169e7c8030001932f4b3c01c18c4bd309a36650c",
+      "size": 77364
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25c2CAPDensities.lean",
+      "sha": "84093c8cc70a6b48da1fcb8eb30da0474d0fbc0e",
+      "size": 93347
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25c2DAPBridge.lean",
+      "sha": "9f5c06973ef96dfb96a3c65166848e84f041696f",
+      "size": 58178
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25c2DAPRegime2.lean",
+      "sha": "e3db7e36e3f3ccad365ba7276c0783f1c47775a0",
+      "size": 51990
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25c2EAPRegimeAssembly.lean",
+      "sha": "2efb6cec952506baeba21e045459ee28739e02b6",
+      "size": 95759
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25c2FAPSliceAndBijections.lean",
+      "sha": "49647170e3afda2ffe099d0cacf5bf60424f85e4",
+      "size": 70573
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25c2PointwiseAPChowla.lean",
+      "sha": "6a54d48a495640ef7376258114e726adb2854fa9",
+      "size": 55581
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25c3AUniformSplit.lean",
+      "sha": "440ce77f03f12836784a7df454d6f069940a2d1a",
+      "size": 69373
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25c3BUniformSlice.lean",
+      "sha": "323eda5ea21b891a5f25a7b754faf0d92e91e79d",
+      "size": 55151
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25c3CUniformRegimes.lean",
+      "sha": "9c26fc391de74b81adb12d860ba653a090c609a7",
+      "size": 84304
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25c3UniformShiftAndBDH.lean",
+      "sha": "bef8a6509cb1d0d65b064d6856f8b5329f97d80f",
+      "size": 62295
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25d12.lean",
+      "sha": "37f185885c6c001cc48da97a6cb35d063e5b404c",
+      "size": 52493
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part25d3PolyGenVonNeumann.lean",
+      "sha": "057f01b5f5a84d443a565263586f08457f6894d8",
+      "size": 80560
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part26abc.lean",
+      "sha": "f7e1b1cb0a883bb2498ab6a023c547b5caf55899",
+      "size": 23421
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part26fno.lean",
+      "sha": "57f46da9fc0de0977cda74d2aca414c782644168",
+      "size": 50462
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part2DoubleFrobenius.lean",
+      "sha": "83776d3899330f4996cdfd7d9afbfa1e66a5fc9c",
+      "size": 29871
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part45Bridge.lean",
+      "sha": "82e1a736c1a33413db1233528bfb06b5224ef46a",
+      "size": 36792
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part7EndToEndCosetChowla.lean",
+      "sha": "ce1ee6c98a15d17f3a1a74d586b8e4d6b9a51f74",
+      "size": 55396
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part810WittRes.lean",
+      "sha": "96ef263b9f68ecd3618d5c829207ac580ec745ae",
+      "size": 52942
+    },
+    {
+      "path": "Goldbach/F2tPart26LiouvilleCrownJewels/Part9KernelMomentAndFullSpace.lean",
+      "sha": "f958168db73c4f7f9c94fe85fc2cd10336623a4e",
+      "size": 50656
+    },
+    {
+      "path": "Goldbach/F2tPart27FqCompleteExp1Chowla.lean",
+      "sha": "2a671416bc34976a094064d3859bc1db15cc73da",
+      "size": 4871
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla.lean",
+      "sha": "0769037112b5a1de1f0b07fc776fccc053807b56",
+      "size": 4340
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part10StickelbergerResultantBridge.lean",
+      "sha": "b1adb5eba23eafc46f9df80b0dff9c60b7c02f1f",
+      "size": 32995
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part11EulerTraceAndResidueCollapse.lean",
+      "sha": "8dc31ba6104327ce3002c2549689784b607badda",
+      "size": 42726
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part12DoubleFrobeniusAndCRTPlancherel.lean",
+      "sha": "45aca16df210516a53e1f978f08500421371ad30",
+      "size": 57389
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part13StickelbergerMod8Unconditional.lean",
+      "sha": "8a59a41164fb70718a73edebeb1e5a73a0aeb04b",
+      "size": 92467
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part14SmoothFactorAndFourRegionAssembly.lean",
+      "sha": "3ac4f1e53ac7da91296dc4ad5795781fe5be5734",
+      "size": 67784
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part15aMod8HenselAndInfCancel.lean",
+      "sha": "e724cce9780b9ae5e781d0eaa7c51b033c074a32",
+      "size": 66749
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part15bFinitePlaceEulerCollapse.lean",
+      "sha": "fa9cf3e20ec95b6ae6c389aa53a7eda79fb9890a",
+      "size": 95964
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part15cEulerFactorBridge.lean",
+      "sha": "39dee68aaff24f505cb2e793bd0279267b21defe",
+      "size": 49205
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part16EndToEndFullSpaceChowla.lean",
+      "sha": "2a8ba9b10511adc5d3ad7c6edded470e4d0ae8ae",
+      "size": 52894
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part17aPolyStratificationAndCounting.lean",
+      "sha": "77e9d2372032b3bc11f903e5d4a853c56a25be8f",
+      "size": 82635
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part17bDoubleFrobeniusLocalPhase.lean",
+      "sha": "337a97b74cbea9f8a2612720e72d8050b0d1f761",
+      "size": 47395
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part17cDoubleFrobeniusGlobalBridge.lean",
+      "sha": "9e1f686281196d4b16a9a54b0299c04eec257453",
+      "size": 73545
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part17dRegionIIIRegionIVAndFullSpaceUnconditional.lean",
+      "sha": "a44d59336a0156c37ded3ee0491db6ad67db930c",
+      "size": 48805
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part17eRegionIVAndTheorem11Assembly.lean",
+      "sha": "cb525ea5b9dc1f995c73ddd5c385704f93218deb",
+      "size": 40471
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part17fGlobalPhaseClosure.lean",
+      "sha": "f76e0a7a9fc0350b45710c3aecc2fba64fb7dfa8",
+      "size": 52063
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part17gRegionIVAndTheorem11Final.lean",
+      "sha": "80e003705115d4ebff54d5ced10c24a3beaed9ba",
+      "size": 128629
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part18cFourNinthsTheorem.lean",
+      "sha": "876d12bc3468a040630a56115a8b5976d57adc12",
+      "size": 13413
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part19aW8LocalBound.lean",
+      "sha": "077bc30ed0884a48e4e523b560d5ceefc1516bdf",
+      "size": 63910
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part19b1FibreVdCProp3.lean",
+      "sha": "8280997ed93647b377b2c3f5d5da1be574625293",
+      "size": 73192
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part1QuadraticCollapse.lean",
+      "sha": "824f41d54fec71b21624f8e3a00958c942ed9244",
+      "size": 29773
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part20a1OddLocalization.lean",
+      "sha": "5d2c29822801371a704ae58a3a3e6e6d980046db",
+      "size": 47971
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part20a2OddFibreVdC.lean",
+      "sha": "307228dfa4915a693934890912a805b69bbd2727",
+      "size": 59677
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part21a1RestrictedBoxAndCompletion.lean",
+      "sha": "f33608000b84fee2b37876add82a61c5e5ce1a5d",
+      "size": 42153
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part22a1HypercubeLocalChar.lean",
+      "sha": "bec222e5fd3fc033f36e01c1e435f43ba3aa9ff9",
+      "size": 50079
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part24a1CubicAnnihilation.lean",
+      "sha": "4562d17c5ed400ae40fd61ad255e4663283a990b",
+      "size": 49207
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part24a2GenKPlusOneWalsh.lean",
+      "sha": "1449109ad18d0edeb0546545a1d38da68cb27ba3",
+      "size": 46625
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part24b1ACauchySchwarzAndCongr.lean",
+      "sha": "1be600d12421d3097b0a07ca7ff37bbdcaeb07bd",
+      "size": 48204
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part24b1MultiFibreVdC.lean",
+      "sha": "32a36feba325b6b864dbd8f22aaade38ce2198bb",
+      "size": 68568
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part24b2ABinPackAndRankin.lean",
+      "sha": "89fccd4b1a83228cafa76489b1628f2040bfaed8",
+      "size": 28786
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part24b2B1SelbergCore.lean",
+      "sha": "29736bd0544217989201415ca0ecccdc445e36a1",
+      "size": 65258
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part24b2B2Regime2Density.lean",
+      "sha": "9d0606599f6a93ac9e312fda7bc9c010aa43b547",
+      "size": 39665
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part24b2CFibreFactorization.lean",
+      "sha": "d2c1fa726fd7094357bcff53202fe1d7a3956621",
+      "size": 60688
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part24b2CRegimeBounds.lean",
+      "sha": "19aba2d7675ee058b243b38fe5d8120fd9542b18",
+      "size": 47384
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part24b2CSplitAndRegimes.lean",
+      "sha": "5f73f36f2245437e1ce32ec8c0d5ff8aacbc989e",
+      "size": 67863
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part24b2CompleteChar2Chowla.lean",
+      "sha": "f20825c91428712e1c3506c0059021c105bd9949",
+      "size": 86044
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part25a1AffineFibreSlicing.lean",
+      "sha": "6026013c9651ee0b35f57874ca7aae8a1e24b0c8",
+      "size": 61366
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part25a2ADensities.lean",
+      "sha": "3753114d1aa34abf23f2fc1f51947c56d744deb3",
+      "size": 61336
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part25a2IsotropicShortInterval.lean",
+      "sha": "11c725c925a72ee8924fb15174213af848637f3e",
+      "size": 98099
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part25c1ModulusDecompAndInjectivity.lean",
+      "sha": "a789e2e48eb545c847651fc22b46993fa3e55c7b",
+      "size": 20327
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part25c2AAPSubgroups.lean",
+      "sha": "de3a3b6a89a8bfa0e4ac48ab58bc48ff75ba2443",
+      "size": 35308
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part25c2AAPVdC.lean",
+      "sha": "4c0790442c5d6cf1a23b0d613830bf85702e449a",
+      "size": 83270
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part25c2BAPRegimes.lean",
+      "sha": "96c3e6636a1dfa79c4927e34743dbddc95391e5f",
+      "size": 77395
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part25c2CAPDensities.lean",
+      "sha": "a2bb24972a97d1c2e7b2971c3962da34033df823",
+      "size": 93348
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part25c2DAPBridge.lean",
+      "sha": "0c3b5b00c5d25201a737c60ef8c676c27b3bb3c4",
+      "size": 58185
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part25c2DAPRegime2.lean",
+      "sha": "d09a5f56b86471e80c35cc283c5a6629c78bae32",
+      "size": 51991
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part25c2EAPRegimeAssembly.lean",
+      "sha": "1060d3999614c6321544aefbfdb9dcfad31fdcf1",
+      "size": 95763
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part25c2FAPSliceAndBijections.lean",
+      "sha": "779d83f34eac22c5b7adb8a1aafe69fde823c582",
+      "size": 70574
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part28a1LiouvilleDecomp.lean",
+      "sha": "79e08ef85dbbf9e398113ba58762364626009021",
+      "size": 27277
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part28b1DilatedLocalEngine.lean",
+      "sha": "520bee8e596056f1e1da81b2ce5d55efdfdb6777",
+      "size": 80464
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part28b2DilatedAPVdC.lean",
+      "sha": "e8bd06cd3dd55914951fd2ce4927f4627824e774",
+      "size": 97120
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part28b3GlobalDilatedMobius.lean",
+      "sha": "a4d6aa43ea9f0bfd4996992b1060bbf2e8d72f73",
+      "size": 100721
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part28cCompleteLiouvilleChowla.lean",
+      "sha": "d780a19569eba8bfec86afaee3bcfe94311ea1f7",
+      "size": 37204
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part2DoubleFrobenius.lean",
+      "sha": "9cd90259a7540f480c881670aa4aa9aeff2dd688",
+      "size": 29869
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part4FullSpaceL1.lean",
+      "sha": "df9e3334b452fa0e05020c2654a7c732ffb18f2f",
+      "size": 21244
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part5Char2PolyBridge.lean",
+      "sha": "6f122175075e7c4416b7ea34b9f59f112da3bf66",
+      "size": 15687
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part7EndToEndCosetChowla.lean",
+      "sha": "d162bb0e91825c2a67ba00786cfea9b167a4c936",
+      "size": 55394
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part8WittHenselMod8.lean",
+      "sha": "21f35bf5e866c6edc6bb6d3cfa60fbfdbb1e4379",
+      "size": 20329
+    },
+    {
+      "path": "Goldbach/F2tPart28CompleteLiouvilleChowla/Part9KernelMomentAndFullSpace.lean",
+      "sha": "4df93f5c3ee1325acf22eac3dd01bdcaad5ab33e",
+      "size": 50654
+    },
+    {
+      "path": "Goldbach/F2tSquareShiftKpointChowla.lean",
+      "sha": "501454aca0cb242f1160ec9a117cb2301d8aa645",
+      "size": 2687
+    },
+    {
+      "path": "Goldbach/F2tUnconditionalKpointChowlaNorm.lean",
+      "sha": "5f5e678d4456f3ef5ac6605f60745224f8bb193e",
+      "size": 3689
+    },
+    {
+      "path": "Goldbach/F2tUnconditionalKpointChowlaNorm/Part11EulerTraceAndResidueCollapse.lean",
+      "sha": "8dc31ba6104327ce3002c2549689784b607badda",
+      "size": 42726
+    },
+    {
+      "path": "Goldbach/F2tUnconditionalKpointChowlaNorm/Part1QuadraticCollapse.lean",
+      "sha": "824f41d54fec71b21624f8e3a00958c942ed9244",
+      "size": 29773
+    },
+    {
+      "path": "Goldbach/F2tUnconditionalKpointChowlaNorm/Part27a1FrobSplitAndMobiusFq.lean",
+      "sha": "11fec655a5f313dc11cdb046e9849f7ae029b13e",
+      "size": 48812
+    },
+    {
+      "path": "Goldbach/F2tUnconditionalKpointChowlaNorm/Part27a2AResidueAndLagrangeFq.lean",
+      "sha": "17d5d0392d0dd9e0bf99fff8f625840bcd13f371",
+      "size": 65699
+    },
+    {
+      "path": "Goldbach/F2tUnconditionalKpointChowlaNorm/Part27a2BStickelbergerGlobalFq.lean",
+      "sha": "fac421976a31f32f051a36167ff7f8bc692ace7f",
+      "size": 53415
+    },
+    {
+      "path": "Goldbach/F2tUnconditionalKpointChowlaNorm/Part27a3ALocalPhaseAnd3StepFq.lean",
+      "sha": "4152b088777fb81cad2d05a27fe99467654672ca",
+      "size": 90444
+    },
+    {
+      "path": "Goldbach/F2tUnconditionalKpointChowlaNorm/Part27a3BWalshAndCRTFq.lean",
+      "sha": "9005259110d9b56d64eb4a0442269ed503c35229",
+      "size": 74388
+    },
+    {
+      "path": "Goldbach/F2tUnconditionalKpointChowlaNorm/Part27b1ACauchySchwarzAndCongrFq.lean",
+      "sha": "8ebe1f9eec347b8701c0972694d893f6ebb8f87f",
+      "size": 43773
+    },
+    {
+      "path": "Goldbach/F2tUnconditionalKpointChowlaNorm/Part27b1MultiFibreVdCFq.lean",
+      "sha": "d5048596715e6feff60e319f54d16a1c2ec7f2fc",
+      "size": 69198
+    },
+    {
+      "path": "Goldbach/F2tUnconditionalKpointChowlaNorm/Part27b2ABinPackAndRankinFq.lean",
+      "sha": "4f0972d8231e300a243acdccac0b80222826f3c6",
+      "size": 38595
+    },
+    {
+      "path": "Goldbach/F2tUnconditionalKpointChowlaNorm/Part27b2BSelbergAndRegime2Fq.lean",
+      "sha": "fef73969e18f3435c019281c86a693a86645e358",
+      "size": 111598
+    },
+    {
+      "path": "Goldbach/F2tUnconditionalKpointChowlaNorm/Part27b2CFibreFactorFq.lean",
+      "sha": "599363f5760dbb6f4119e9d048295e4491b2af0a",
+      "size": 50293
+    },
+    {
+      "path": "Goldbach/F2tUnconditionalKpointChowlaNorm/Part27b2CSplitAndRegimesFq.lean",
+      "sha": "9f9d14b78a6fd91307dcb4927a02a4ee092b0f01",
+      "size": 108346
+    },
+    {
+      "path": "Goldbach/F2tUnconditionalKpointChowlaNorm/Part27b2DCompleteChowlaFq.lean",
+      "sha": "8ad1c5573f7b3cad081e0661bcc1aeaf79bbf124",
+      "size": 94205
+    },
+    {
+      "path": "Goldbach/FiniteRoughFactorPower.lean",
+      "sha": "6d6a54ab1eded55ffa7f069cf43444f6d06a4a6d",
+      "size": 503
+    },
+    {
+      "path": "Goldbach/FiniteWeightedLiouvilleSelector.lean",
+      "sha": "e7a6b370408f24bf5acfbcce4a4667cbbf649611",
+      "size": 1339
+    },
+    {
+      "path": "Goldbach/FixedEvenAdaptiveDivisorSquareMarkerSign.lean",
+      "sha": "dbc0d92dff61e57572188c94d201dbab336fb31f",
+      "size": 9114
+    },
+    {
+      "path": "Goldbach/FixedEvenAdaptiveTripleSharedLabelPrice.lean",
+      "sha": "6fad07a3dd5839322b4619a8b28e3950a5b0140e",
+      "size": 11267
+    },
+    {
+      "path": "Goldbach/FixedEvenClippedSimplexQuadraticIntegralBound.lean",
+      "sha": "41ceeeea578d7838f4b886aad79afb7c7a964038",
+      "size": 9221
+    },
+    {
+      "path": "Goldbach/FixedEvenCyclicConvolutionAdaptiveIntervalBound.lean",
+      "sha": "0a8e399c5c28dd5baefa78f94e8e676352d04234",
+      "size": 11056
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit.lean",
+      "sha": "49d882113f9766dc15c49aa86f82521dc3ddb502",
+      "size": 1685
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/AnalyticToolsSummationAbel.lean",
+      "sha": "b21b644bf15856e1c5f01342a6ec5a373b751bcb",
+      "size": 53625
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/AnalyticToolsSummationEulerMaclaurin.lean",
+      "sha": "25498940a0c0c6ef862b218253d448967a764310",
+      "size": 51903
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BAActual.lean",
+      "sha": "a15f9bf7259c4e0f912ffa9103b745f4686960f8",
+      "size": 6596
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BALink.lean",
+      "sha": "9f7019e3fdf2212bc7e055ddbd61343f635e35ba",
+      "size": 3009
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BAPlane.lean",
+      "sha": "f2aff35b0a36b689f0cbed253617a5897de25a42",
+      "size": 3422
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BCCore.lean",
+      "sha": "621cb524c5e8d12fbbbeaa3d710565252dc167dc",
+      "size": 746
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BCFaces.lean",
+      "sha": "4caea294733332cc4620933c9fd0a328e15d815e",
+      "size": 4761
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BCFubini.lean",
+      "sha": "1108dc3532e84ac25281441660c6dbc1efe6048a",
+      "size": 5331
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BCMeasure.lean",
+      "sha": "fbf84046bb6e7b6dd57fe1839542912270acaf5c",
+      "size": 4797
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BCRecurrence.lean",
+      "sha": "9e39b305e2eb17e25d33476d5ee21a3b7273603b",
+      "size": 2998
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BCSegment.lean",
+      "sha": "1cb78fe4d993d50372c278483ac4781824cb81cf",
+      "size": 1495
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BCSplit.lean",
+      "sha": "11dac679d29d6ef41ee42a75c76ac8e24e985d89",
+      "size": 3937
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BCSymmetry.lean",
+      "sha": "307bda16b7367a571cbd06662be6f99c755c1de1",
+      "size": 2139
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BCValue.lean",
+      "sha": "5ef3cfb04f1a22cb52615122a2c6661a4e8bbe63",
+      "size": 870
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BDData.lean",
+      "sha": "4c8f979a571bb3ce9c344e8d9a7a782c08960f71",
+      "size": 5215
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BDGraph.lean",
+      "sha": "671ba885c2acfbe36fe50fc09447cf4a9f4196db",
+      "size": 4071
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BDSign.lean",
+      "sha": "199c4fc1f970d58b142a1f0e434b5fda38b704fd",
+      "size": 5188
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BSCuts.lean",
+      "sha": "f02e33441acb3da170de8680bf8b93b51c1af545",
+      "size": 4632
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BSDefinitions.lean",
+      "sha": "2870d79a43fbf2a6ea13b594ff4cf2be797f2a48",
+      "size": 3945
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BSOrdered.lean",
+      "sha": "384a11a43139b9c3b1a5f95030faa4e011bb5872",
+      "size": 3071
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BSRegion.lean",
+      "sha": "01c080e0e485c24d61e3f4c7a2ea594be6e84ca1",
+      "size": 4734
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BSResult.lean",
+      "sha": "f9b297aad6fd9424d0f93ab16104df860aa720a3",
+      "size": 1744
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BSSelect.lean",
+      "sha": "801e8dcc2d1f394731573d983c58215db65870f5",
+      "size": 3565
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BSWeight.lean",
+      "sha": "e75d17a909d4ae64f1341ac95a1f44267c42ae2f",
+      "size": 3785
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BTBrun.lean",
+      "sha": "cb74207c297ef4ebc6188153a7666b33b456f925",
+      "size": 5042
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BTClasses.lean",
+      "sha": "d48ed805a20dc441ba34fc42ffe204f559ba7b04",
+      "size": 4761
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BTFee.lean",
+      "sha": "898658e67976f98515fcfac99ec7b8fac3e19721",
+      "size": 3862
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BTFinite.lean",
+      "sha": "7fd7d2b76c20582ecef3816fc09ef3e5ff1b6141",
+      "size": 4825
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BTGrowth.lean",
+      "sha": "067698a646baab0e91e91e2ecb131f204dba1887",
+      "size": 4376
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BTLevel.lean",
+      "sha": "34a4072de6031231706e2bd5f911949ea4d902b5",
+      "size": 3506
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BTLimit.lean",
+      "sha": "377eaac4c4ab7387e27ba611bab8d4367445cd5a",
+      "size": 4175
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BTProduct.lean",
+      "sha": "fa4c8a153a6617cf2bf8f59011250ed0d3f9be78",
+      "size": 4588
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BTResult.lean",
+      "sha": "1e167d784b48290675763c6f07c4c8be4792e504",
+      "size": 3421
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BVC.lean",
+      "sha": "2aad01a53a3ddc08c9906683c3e4eecb39e03dc3",
+      "size": 83909
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BVD.lean",
+      "sha": "68633a54f3198eca034d60b3db63ca9b47f1e9ca",
+      "size": 81145
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BWBound.lean",
+      "sha": "ebdcdfdb670e24ac0259611b18af48f078bef48d",
+      "size": 3213
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BWInterval.lean",
+      "sha": "9a6f1303594d700c7468da9f60f2573ac4130418",
+      "size": 4323
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BWMarks.lean",
+      "sha": "146688efca002a9ba52f9d34029a132f949e3940",
+      "size": 4329
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BWResult.lean",
+      "sha": "6b17fe15779697df6329d0156096dc8a49bd7333",
+      "size": 1626
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BWRows.lean",
+      "sha": "56b54fdb60fd4360e50f1c2d75ed769a54d10abb",
+      "size": 4409
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/FSBlock.lean",
+      "sha": "976a1a252e70189e740dd917f2d045ed58a96f9f",
+      "size": 3887
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/FSCoprime.lean",
+      "sha": "7b23ac0ed0d17bb14acf04b9ff5cc830c0f8485d",
+      "size": 3274
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/FSCost.lean",
+      "sha": "23ee861c2bbc277325f724e823eee05fb5c019b2",
+      "size": 3761
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/FSError.lean",
+      "sha": "b8dd4305f12e0a580a7dfae9a6d0eae372eec3c3",
+      "size": 3724
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/FSFinish.lean",
+      "sha": "e6051c4f09fff9cf8b45217379c664df2cbf5f5c",
+      "size": 1870
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/FSGrid.lean",
+      "sha": "b39b5089e6b0aa2cf59ea40ff1ba5512cb102054",
+      "size": 4662
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/FSJoin.lean",
+      "sha": "cfbfdd5783016f6fb84552ee41b72590d405a514",
+      "size": 4067
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/FSPay.lean",
+      "sha": "39fdb144edef65995fed62fccc3bd8df7bb468d4",
+      "size": 3967
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/FSRadius.lean",
+      "sha": "a1109c012836d51fad1bdda6d23fbde7eae8a13c",
+      "size": 6388
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/FSRectangle.lean",
+      "sha": "98b2eea359d707a9a2158137941dce23980f210f",
+      "size": 2843
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/FSSelberg.lean",
+      "sha": "6a2ca89b9be3c8d08cc661abafb511ee43e28e3d",
+      "size": 96328
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/FactorSimplexCount.lean",
+      "sha": "89e8df9f5fd1c0380e80eeab751c8b6575667fbb",
+      "size": 83845
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/FactorSimplexModel.lean",
+      "sha": "c1145ce6e9eaf5f9d9ce681d5e7b6257ed233003",
+      "size": 9374
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/JBAnalyticLargeSieve.lean",
+      "sha": "b876395909afedb036b799109ca07a4ff94566eb",
+      "size": 45194
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/JBConvBV.lean",
+      "sha": "f17f10df6e3fdb9003367c5047470676944a03fc",
+      "size": 56056
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/JBConvBVAux.lean",
+      "sha": "a9d17cef15c02405635c9dc599fdc1cb654a52a0",
+      "size": 53004
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/JBCore.lean",
+      "sha": "3ce4e72ba72193aa545683b796470873cdc644e8",
+      "size": 58083
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/JBExceptionalModuli.lean",
+      "sha": "fbbd37fd873637033be7da45d151bef95cf90481",
+      "size": 47909
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/JBMultiplicativeLargeSieve.lean",
+      "sha": "e31e926cd55a9cfd417fc36a5a887eacc47e115b",
+      "size": 16557
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/JBPrimeBV.lean",
+      "sha": "6b1cf2ab70cb99542ae47a5c8cf193b78ca1640e",
+      "size": 72682
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/MNBound.lean",
+      "sha": "e49b224188f76da50fa4563625968028645ae859",
+      "size": 3610
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/MNCheck.lean",
+      "sha": "0a04a006501d267f808e16d438d54eedd52dbe46",
+      "size": 1699
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/MNData.lean",
+      "sha": "87e4ddd57043df28db4beb7a170b4f7d29539c04",
+      "size": 2218
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/MNEval.lean",
+      "sha": "93ed589b1b57db945a7e0dac2532fe352c5aaa3f",
+      "size": 2817
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/MNPrimitive.lean",
+      "sha": "17a4e8caddedea9adbb9c7c7774bfe60996e1e2f",
+      "size": 2595
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/MNR2.lean",
+      "sha": "fa8eb337f0e5b0b3748ad5c42440fa941f66e0a6",
+      "size": 951
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/MNR3.lean",
+      "sha": "d0372cb31afa39afae82e6cd65a6182cec2b19ce",
+      "size": 1474
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/MNR4.lean",
+      "sha": "8731a23c676164d18004277f939406d11a19eb8b",
+      "size": 1716
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/MNR5.lean",
+      "sha": "08ac7086c70e160932b52da545fa2680011d29eb",
+      "size": 1700
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/MNR6.lean",
+      "sha": "34cce4b8a4a8ad545dfe2db64cd799934b0bdd37",
+      "size": 1647
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/MNRecip.lean",
+      "sha": "2b1c0e7c9a40b9327fea05f03efa506e709640e6",
+      "size": 1591
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/MNResult.lean",
+      "sha": "c51b60ccfc675f262690fdb0eaec38162817d6c2",
+      "size": 833
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/MNTerms.lean",
+      "sha": "1fad50bc8d72bb7567c2c02cbf2062146818b0d4",
+      "size": 2611
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/PrimeA.lean",
+      "sha": "7e75975079aef2e2a11e577f5ef789cc4240c88f",
+      "size": 87550
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/PrimeB.lean",
+      "sha": "0c1501f856702bea92dc046afc495d0b7aa6c31b",
+      "size": 102665
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/PrimeDistributionChebyshev.lean",
+      "sha": "ad4aeda7147a292965015feb6d1ff4a27db71675",
+      "size": 52979
+    },
+    {
+      "path": "Goldbach/FixedEvenSharedThreeLabelCoverClippedCorners.lean",
+      "sha": "57b77bda0490643f8356d64f33522ccb79905d03",
+      "size": 6907
+    },
+    {
+      "path": "Goldbach/Fouvry1984ShiftedPrimeLargestPrimeFactorTwoThirds.lean",
+      "sha": "86f807dd0c31546ee767dba13d9e7a26e5ee0823",
+      "size": 83786
+    },
+    {
+      "path": "Goldbach/GouReciprocalRatiosChowla.lean",
+      "sha": "f5c6c1018483f4a9617e6a3384f08472f29d9572",
+      "size": 1712
+    },
+    {
+      "path": "Goldbach/GouReciprocalRatiosChowla/Assembly.lean",
+      "sha": "dd7ec252ba04fe9e4df1726e06f5a3b0b7d3baf5",
+      "size": 56431
+    },
+    {
+      "path": "Goldbach/GouReciprocalRatiosChowla/Kernel.lean",
+      "sha": "9508486477b85c760308092b0b9dbbbdefdba0c3",
+      "size": 71176
+    },
+    {
+      "path": "Goldbach/GouReciprocalRatiosChowla/MellinShift.lean",
+      "sha": "803b9e6ba49a57bc125706ccfb9f9ffd5f173afa",
+      "size": 62010
+    },
+    {
+      "path": "Goldbach/GouReciprocalRatiosChowla/Oscillatory.lean",
+      "sha": "b4bae09099d9c8c99ade2db0308a71fca559f80d",
+      "size": 79375
+    },
+    {
+      "path": "Goldbach/GouReciprocalRatiosChowla/PairIntegral.lean",
+      "sha": "475860b1156d97e9324dd27d25accf2eec2affd9",
+      "size": 81447
+    },
+    {
+      "path": "Goldbach/GouReciprocalRatiosChowla/SpectralBound.lean",
+      "sha": "74590d67a03aa3feaf47af44d6b8b14867f34f8d",
+      "size": 71016
+    },
+    {
+      "path": "Goldbach/GouReciprocalRatiosChowla/SpectralTotal.lean",
+      "sha": "2aa9a828b2dc509948cc046ea4c5c39a2ac9fc6f",
+      "size": 60153
+    },
+    {
+      "path": "Goldbach/GouReciprocalRatiosChowla/ZetaInv.lean",
+      "sha": "22f6f639baa27cfefe679a471bae4fa0604cc6fd",
+      "size": 34354
+    },
+    {
+      "path": "Goldbach/Green2024SarkozyShiftedPrimesPowerSaving.lean",
+      "sha": "ba962e9f85df796ec851cc844fe3d58c58c14101",
+      "size": 2202
+    },
+    {
+      "path": "Goldbach/Green2024SarkozyShiftedPrimesPowerSaving/DensityEstimate.lean",
+      "sha": "e01610aa3941fb41528637c12ebfa365a24810d9",
+      "size": 94737
+    },
+    {
+      "path": "Goldbach/Green2024SarkozyShiftedPrimesPowerSaving/ExplicitFormula.lean",
+      "sha": "f1cf389de5a4f71599d0e4951b4834e5b12bcb34",
+      "size": 82633
+    },
+    {
+      "path": "Goldbach/Green2024SarkozyShiftedPrimesPowerSaving/FourierTools.lean",
+      "sha": "23ad34e1432b4d347e20085b2429f40b828a21fc",
+      "size": 85373
+    },
+    {
+      "path": "Goldbach/Green2024SarkozyShiftedPrimesPowerSaving/MinorArcs.lean",
+      "sha": "0e133b710f34913f1dbd36d1b73ee9236e36538f",
+      "size": 82672
+    },
+    {
+      "path": "Goldbach/Green2024SarkozyShiftedPrimesPowerSaving/ShiftedPrime.lean",
+      "sha": "eca3ce62cb070f963f22250dad58b499af138003",
+      "size": 94483
+    },
+    {
+      "path": "Goldbach/Green2024SarkozyShiftedPrimesPowerSaving/ZeroDetection.lean",
+      "sha": "1eb5f606d3b019022e73e9a985e32cb96e36dd37",
+      "size": 85902
+    },
+    {
+      "path": "Goldbach/Huxley2003GaussCircleAndDirichletDivisor131over416/SparseMoment.lean",
+      "sha": "6002dd6486bd5ae237603f33a7795f94bcd998a0",
+      "size": 72444
+    },
+    {
+      "path": "Goldbach/KcOmegaTargetMobiusPair/LiouvilleTop.lean",
+      "sha": "e36fc8438f43c3c1ed21362dfe36a43baf1b63fd",
+      "size": 90846
+    },
+    {
+      "path": "Goldbach/KcRadicalChowlaLiouville.lean",
+      "sha": "47979ec5e0e884933ebf02f893b5de4207972973",
+      "size": 105707
+    },
+    {
+      "path": "Goldbach/KcRadicalChowlaMoebius.lean",
+      "sha": "2a200a948fb2eca25c21e174ecb6ff7b91adc46c",
+      "size": 100990
+    },
+    {
+      "path": "Goldbach/KcRadicalLiouvilleOnPrimes.lean",
+      "sha": "2075caa6931011f36f65c500d922c501f8f5e9b4",
+      "size": 4120
+    },
+    {
+      "path": "Goldbach/KcRadicalLiouvilleOnPrimes/Cone.lean",
+      "sha": "65f6d21a78f1bf3b7f7ef755560aae5b147be587",
+      "size": 91798
+    },
+    {
+      "path": "Goldbach/KcRadicalLiouvilleOnPrimes/Leaf.lean",
+      "sha": "ce8dedbfdff185af9542dd6bac5ca93c21493f7e",
+      "size": 13522
+    },
+    {
+      "path": "Goldbach/KcShiftLem22RoughMoebiusCharacter.lean",
+      "sha": "99b1ae61b27e92e56c9ef2f60068c3bf95b828e8",
+      "size": 30587
+    },
+    {
+      "path": "Goldbach/KcTargetThm14Liouville.lean",
+      "sha": "b75f74123fb8c0970d647e97db3a4c47c98a7bf1",
+      "size": 3884
+    },
+    {
+      "path": "Goldbach/KcTargetThm14Liouville/Cone.lean",
+      "sha": "1a5dd34f032c402de8844d667e19099cf9425ab5",
+      "size": 91794
+    },
+    {
+      "path": "Goldbach/KcTargetThm14Liouville/Leaf.lean",
+      "sha": "e46ad417896fa197f1bcac01ed3fd5cf4f83f46e",
+      "size": 13522
+    },
+    {
+      "path": "Goldbach/KcTargetThm15TwoLiouville.lean",
+      "sha": "11d57b86eee7a0bd4a2f7bed7118a5fe2b72c0c1",
+      "size": 105616
+    },
+    {
+      "path": "Goldbach/KcTargetThm16Interval/Inputs/RoughMoebius.lean",
+      "sha": "51497fbbd6c789ef11581714746d0d6d78378330",
+      "size": 46279
+    },
+    {
+      "path": "Goldbach/Li2025ShiftedPrimeLargestFactor0Part679.lean",
+      "sha": "4feb5a3b1601db37b18683be92c91032169f6743",
+      "size": 7357
+    },
+    {
+      "path": "Goldbach/Li2025ShiftedPrimeLargestFactor0Part679/Cofactor.lean",
+      "sha": "4c59b5b96f7ecb41de222c25855cffb87ea289e6",
+      "size": 2391
+    },
+    {
+      "path": "Goldbach/Liouville1844AlgebraicIrrationalityExponent.lean",
+      "sha": "5c66f7fd13239bdcbe323d74e2dd18b2b7117533",
+      "size": 1575
+    },
+    {
+      "path": "Goldbach/LiouvilleDilationBessel.lean",
+      "sha": "7b712e440c2c54e74152e7623470340e705b4708",
+      "size": 11312
+    },
+    {
+      "path": "Goldbach/LiouvilleMultipleAverage.lean",
+      "sha": "ab8aba4723ea80a74e6d572f245fa39b10b4e737",
+      "size": 1882
+    },
+    {
+      "path": "Goldbach/LiouvilleReflectedMoments.lean",
+      "sha": "9fc75f42ea5c0fba3eaa575b2cbd431451a3572e",
+      "size": 2096829
+    },
+    {
+      "path": "Goldbach/LiouvilleShiftedPrimes.lean",
+      "sha": "a605de577a344492846b6b147c5941cbdcd8b817",
+      "size": 25664
+    },
+    {
+      "path": "Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla.lean",
+      "sha": "21a8ba7d59f791506185121f4ad3b5248d485e75",
+      "size": 1427
+    },
+    {
+      "path": "Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Base.lean",
+      "sha": "8a705737ca814cbceaf232a65084c5c6f5b69319",
+      "size": 5825
+    },
+    {
+      "path": "Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Blk1GrhArith.lean",
+      "sha": "e7b206c0c99e1178ecd3cb2b451eec668eba245c",
+      "size": 22612
+    },
+    {
+      "path": "Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Blk2Scales.lean",
+      "sha": "068fce0209f118b0935d3f7f7f1be66027f5c4ac",
+      "size": 34723
+    },
+    {
+      "path": "Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Blk3Sieve.lean",
+      "sha": "27baf77e1ee54f274f196511544af58a58468ada",
+      "size": 56107
+    },
+    {
+      "path": "Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Blk4G3.lean",
+      "sha": "998b7de281a9ddd056fb470da41313f8a23cb0f7",
+      "size": 46251
+    },
+    {
+      "path": "Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Blk5Parseval.lean",
+      "sha": "95d6e9ab56f558828b2eeffdca63262714d2f68f",
+      "size": 120740
+    },
+    {
+      "path": "Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Blk6aRamare.lean",
+      "sha": "df2b05caa9adcd0e253664b466ac8040d3470d4a",
+      "size": 74938
+    },
+    {
+      "path": "Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Blk6bCoreBig.lean",
+      "sha": "a68f9552a6efb8934437ffa23a0b648c84d78fca",
+      "size": 115881
+    },
+    {
+      "path": "Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Blk6cGlue.lean",
+      "sha": "d9b18528344263528522f4499d3c5fa500e67582",
+      "size": 33944
+    },
+    {
+      "path": "Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Blk7Fourier.lean",
+      "sha": "ef380657c013f0ea612d890896524feb8403ebe2",
+      "size": 50384
+    },
+    {
+      "path": "Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Blk8Minor.lean",
+      "sha": "13bfaf400191d214d2222a5403d47cfde0eaeffe",
+      "size": 82453
+    },
+    {
+      "path": "Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Blk9Major.lean",
+      "sha": "0d61ac422ffe7408b1b85104484093ea9c8829d7",
+      "size": 91102
+    },
+    {
+      "path": "Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/MainProof.lean",
+      "sha": "9db548019ff4fff8dec046392531e7c65c210518",
+      "size": 56209
+    },
+    {
+      "path": "Goldbach/MoebiusShiftedPrimesLargeShift.lean",
+      "sha": "10f72fbd8306de4e16ca30a0dde151659f019f00",
+      "size": 2074827
+    },
+    {
+      "path": "Goldbach/MoebiusShiftedPrimesSubexpShift.lean",
+      "sha": "8a277e4823a98d927b22ca280bc52084621b2582",
+      "size": 694124
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns.lean",
+      "sha": "ab98e1aaec7cca893155bb0e59dc8a4e1c5c71d4",
+      "size": 882
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/BohrAndFourierComplexity.lean",
+      "sha": "115ff97dc8d25e12ee5b2e3c296b1e5258923762",
+      "size": 38819
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/BohrAndFourierComplexityAux.lean",
+      "sha": "a907cf4930d418a22885be960f23d23738ef5228",
+      "size": 38392
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/Bridge.lean",
+      "sha": "4ae9480f4302a0c2f220ce2dc1126355fb9f0f11",
+      "size": 23915
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/Core.lean",
+      "sha": "e4d88c3d5ae54712fbe779743bb18f2a5be704cb",
+      "size": 30669
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/CutSmallTransference.lean",
+      "sha": "d10be499703ae245c0af1cb9be8013da7ab0f269",
+      "size": 27243
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/CutSmallTransferenceBase.lean",
+      "sha": "33522494edb611dffa54096854adf2caf835ca83",
+      "size": 23199
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/CutSmallTransferenceChangeVar.lean",
+      "sha": "adf2fb21de7f621428c2581e420881329d3454b8",
+      "size": 29986
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/CutSmallTransferenceCube.lean",
+      "sha": "04e1329917cffa03858238c2816e2b89820c39e3",
+      "size": 34288
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/CutSmallTransferenceDenseModel.lean",
+      "sha": "e4246977531a358439c1d18c360b38928b184bb4",
+      "size": 16485
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/CutSmallTransferenceDenseModelAux.lean",
+      "sha": "4042209048d29e9d9bc2eb968975bfbfe2db8466",
+      "size": 33074
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/CutSmallTransferenceGowers.lean",
+      "sha": "7595dd4fc52ee9ea345e70b3004108e504cbc9a7",
+      "size": 38022
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/CutSmallTransferenceMajorant.lean",
+      "sha": "6b1ec0a41b51f9aeba6d6eea79518491cab62d9b",
+      "size": 25568
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/EntropyFunctionalEq.lean",
+      "sha": "c4ffd48062376c01a819f74c513271f568d9596f",
+      "size": 31364
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/EntropyFunctionalEqAux.lean",
+      "sha": "53bd212eb085b39bdbe78e97f96c7810eb8964ba",
+      "size": 29774
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/EntropyFunctionalEqBase.lean",
+      "sha": "55084f1ad6ff3177596843b77ec435f159d26f6c",
+      "size": 42440
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/EntropyFunctionalEqEntropy.lean",
+      "sha": "f30839f529eff17a11be1cc55fc1b0f449b399e5",
+      "size": 27893
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/EntropyFunctionalEqParity.lean",
+      "sha": "6699cf7593d25a54c3edb9290cf0f4ae5dd25123",
+      "size": 43791
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/EntropyFunctionalEqPrep.lean",
+      "sha": "f9d8b84ac6311b7b1debd3e604a28dc8753db6f0",
+      "size": 28274
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/EntropyFunctionalEqReindex.lean",
+      "sha": "9c0ee1fc8f6838f59d63e8013353191ecf9bb88f",
+      "size": 28810
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/EntropyFunctionalEqStep.lean",
+      "sha": "cccf568e75794d047c2f0126a1fcccbbe8586206",
+      "size": 16364
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/EntropyFunctionalEqThm.lean",
+      "sha": "f4ec6cd5df52286523b74eadb54c9c9808c600cd",
+      "size": 43278
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/GrhRoughModel.lean",
+      "sha": "003fd6f2feb4eb4988b3f11d4485d8771b800952",
+      "size": 1428
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/GrhRoughModelBrun.lean",
+      "sha": "8d365fe0ea9539290d3eda62d42a5b2eca5082a1",
+      "size": 18664
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/GrhRoughModelCore.lean",
+      "sha": "37612f018d9ffaeb7d818af84268867fdcf2bae9",
+      "size": 33715
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/GrhRoughModelDensity.lean",
+      "sha": "cff32ac0e1778a3c47208a39fb1bab935daed6ad",
+      "size": 21488
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/GrhRoughModelEuler.lean",
+      "sha": "a3760483b0585a61f87d31e57675a925a82606a1",
+      "size": 33933
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/GrhRoughModelExpScale.lean",
+      "sha": "fb5aaf4311b655cf0debdc4067e1f7db055c53b3",
+      "size": 30405
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/GrhRoughModelLattice.lean",
+      "sha": "828266c26a793192f34386f5c88504a63089331e",
+      "size": 27989
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/GrhRoughModelMajor.lean",
+      "sha": "0ec6058f07799ce28f57590e85e858a0448a5c9a",
+      "size": 18269
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/GrhRoughModelMajorLambda.lean",
+      "sha": "46f51355e90506fc323d7390e656d53447d548a8",
+      "size": 21188
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/GrhRoughModelMajorSieve.lean",
+      "sha": "a4396912134d27384788d20784f49b0c64d2947d",
+      "size": 26460
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/GrhRoughModelMinor.lean",
+      "sha": "fce9ef3996f80391318b5a5ffeb5ed65ea078576",
+      "size": 24263
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/GrhRoughModelPrimes.lean",
+      "sha": "be12ec49555b5f9dad1734a25c7a735a8a59b76b",
+      "size": 33368
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/GrhRoughModelSieve.lean",
+      "sha": "da51344568bb6301372c90111c2397cd1439737b",
+      "size": 28944
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/GrhRoughModelTuple.lean",
+      "sha": "4e328abfc01968c69adbc108d499fb04d16d24ec",
+      "size": 24254
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/GrhRoughModelU3.lean",
+      "sha": "a1c04e728f1f99b611034f17d2674d97cb34bcc8",
+      "size": 38423
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReduction.lean",
+      "sha": "506c8d5bab7d83eeaeed9568b14bb29c0de6f82d",
+      "size": 784
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionAnalytic.lean",
+      "sha": "e2f0cddbbaad7c6f68f9bb83c961e84aa6ed4cd7",
+      "size": 34956
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionBootstrap.lean",
+      "sha": "0dc516704434750313a52c91e16cd7c8f41aa9a7",
+      "size": 30609
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionBox.lean",
+      "sha": "b69a33d4ee920bb8817f339b1921dd90b42c2d33",
+      "size": 33293
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionCase1.lean",
+      "sha": "889b1aa7ef63f0916aa1bc8cb4a59aa6b4f49ae9",
+      "size": 19538
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionCase2.lean",
+      "sha": "f07f126c1c0da7f93f97b751c824ec508b4e1d52",
+      "size": 18214
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionClear.lean",
+      "sha": "a672895d8356d5d47e4cbc51dc499886735ae635",
+      "size": 18044
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionConv.lean",
+      "sha": "1749dcf93e39fb38dee4453cbff8d69072fb8878",
+      "size": 32686
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionCore.lean",
+      "sha": "82fd5a06e8c13e4f92ce4be83504584dca0c677a",
+      "size": 58452
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionCs4.lean",
+      "sha": "79fb5c6162f4f6b6bf3f4801ebdcc569bee19b76",
+      "size": 34922
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionDensity.lean",
+      "sha": "466a8af6269d889ab7905e9c8c5ce80e71b9bdeb",
+      "size": 15317
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionDiff4.lean",
+      "sha": "da229994a7e4967c139455e86555e057f29f8ff3",
+      "size": 14631
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionEngineI.lean",
+      "sha": "b9249f7a5d2886ea3e93fa6f9511b4ff00b2c552",
+      "size": 12759
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionEngineII.lean",
+      "sha": "23e27b43eb24e45c82fe01ddce638559f38edece",
+      "size": 40002
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionFourVar.lean",
+      "sha": "4037e826f83ae809fc0243fbd2af5e272643ebae",
+      "size": 29652
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionKz.lean",
+      "sha": "536cb225bc1fae1cb0914700ba7ad9693b7b93b1",
+      "size": 38583
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionLattice.lean",
+      "sha": "11eaaf1d1f829f6cbdfaae51f039a7fd865a8a0a",
+      "size": 27465
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionPipe.lean",
+      "sha": "d17c6a5d6f7438e037795efa7ece1b0d8e623ad9",
+      "size": 31307
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionPropagate.lean",
+      "sha": "83d99a23689a191a9336df6ee632a93b96969b56",
+      "size": 36990
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionReduce.lean",
+      "sha": "65e5651fe0d10ca757b241535101427dbe7070ac",
+      "size": 24016
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionShift.lean",
+      "sha": "8dc9f65c535a74e07d05dd55e9f60e9d390cb3d9",
+      "size": 11723
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionSplit.lean",
+      "sha": "6497c1f05c16dc2db405d1fd55260bdac0d04a67",
+      "size": 23604
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionTypeI.lean",
+      "sha": "7bfb7d81bdb1fceac057fe4176302a918f2d5294",
+      "size": 23726
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/OneStepReductionTypeII.lean",
+      "sha": "30fa9fda7bd10c34a2766d20cdc41848811de3e2",
+      "size": 34047
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/TypeITypeIIBi.lean",
+      "sha": "882d965e192f360043e554745655e0a2a372fe48",
+      "size": 26178
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/TypeITypeIIBiAux.lean",
+      "sha": "c08ef9d72cc2ea3f0a92c778b1aadea99fbc6bea",
+      "size": 28865
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/TypeITypeIIBohr.lean",
+      "sha": "4d45e51ba22c42490dcc951a305543befa18906a",
+      "size": 21349
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/TypeITypeIIQuad.lean",
+      "sha": "9a43a7e85b7310f7f14a79beac7998b9b20ff9fc",
+      "size": 21597
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/TypeITypeIIVaughan.lean",
+      "sha": "6e8b711690341876b0155a85158eb73c74d46548",
+      "size": 38267
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/TypeITypeIIWeyl.lean",
+      "sha": "65cab49c9998084d8df1d53d636db84c0c684dcd",
+      "size": 27357
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/TypeITypeIIWeylAux.lean",
+      "sha": "60c069f09a22af7a5e773cbd395d32ad824ec5d4",
+      "size": 35238
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/U3InverseBohr.lean",
+      "sha": "633724c6470f8657dc4b1f07fb0fca9058830e2b",
+      "size": 50534
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/U3InverseBsg.lean",
+      "sha": "afd482573da48a60920dcdc56a5c7d348d29721a",
+      "size": 23350
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/U3InverseEnergy.lean",
+      "sha": "19601302382a88d0a83af40f0224374a04175f54",
+      "size": 35060
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/U3InverseLinear.lean",
+      "sha": "ca72eec8747e67a72287fb6cf4eff56424cf0e47",
+      "size": 44066
+    },
+    {
+      "path": "Goldbach/MrtTaoTeravainen2018LiouvilleThreePointSignPatterns/U3InverseSymmetry.lean",
+      "sha": "f10c403e215b057240985e00e824dbce565f75dc",
+      "size": 52895
+    },
+    {
+      "path": "Goldbach/Pillai1929Erdos1935TotientValueDistribution/ShiftedPrime.lean",
+      "sha": "06807a0e8d3fbfaf556e9639f42b971c9218e4f9",
+      "size": 66633
+    },
+    {
+      "path": "Goldbach/PortBinaryPolyLiouvilleCrtDegreeWeightSum.lean",
+      "sha": "f827f9eee48444bba470de21709fcb3ed5b57f18",
+      "size": 3105
+    },
+    {
+      "path": "Goldbach/PortBinaryPolyLiouvilleSquareDivisor.lean",
+      "sha": "2828bc70f7554f8edc6384b2ae0ca7f1c28df2f7",
+      "size": 23044
+    },
+    {
+      "path": "Goldbach/PortCharTwoShiftedPrimeDegreeBandDensity.lean",
+      "sha": "16a86386a0c0f2ec1eccd483b083cc7484a7ba5d",
+      "size": 1370
+    },
+    {
+      "path": "Goldbach/PortCorradiReflectedLiouvilleAllTargets.lean",
+      "sha": "e678158004148938900518a1ad591d4d65ce7b66",
+      "size": 9930
+    },
+    {
+      "path": "Goldbach/PortCorradiReflectedLiouvilleGcdSplit.lean",
+      "sha": "998544614583b0ec80ac552695ceeed532fb8df7",
+      "size": 3063
+    },
+    {
+      "path": "Goldbach/PortCorradiRoughSquarefreeLiouvilleExcision.lean",
+      "sha": "201049fe1187411c97104cc1c84c7a137876a70b",
+      "size": 5406
+    },
+    {
+      "path": "Goldbach/R20ZmodChowlaSumsetCardFixed.lean",
+      "sha": "a3f3017785a219fb7c0a3939d1276ab729853b7e",
+      "size": 517
+    },
+    {
+      "path": "Goldbach/Red2RoughMobiusLeastFactorStrict.lean",
+      "sha": "5ec9d3808e50d76458ad8473553ea5ddbb72086c",
+      "size": 8723
+    },
+    {
+      "path": "Goldbach/RedARoughFactorFiberShadow.lean",
+      "sha": "0990bf4f1ae94ca731d5410074bfcc4a9f64c957",
+      "size": 115597
+    },
+    {
+      "path": "Goldbach/RedBRoughThreeDamping.lean",
+      "sha": "4d3c4321c53a91d0535898e1af34402b2d924739",
+      "size": 1691
+    },
+    {
+      "path": "Goldbach/RedRoughFifthWindowRemainder.lean",
+      "sha": "6f1a750cc45ccbc6c6251ec537920d8baf655f45",
+      "size": 1360
+    },
+    {
+      "path": "Goldbach/RedTeamALiouvilleFamilyShadow.lean",
+      "sha": "d2c9d7d4cd71633b5b56db3904fa2dcb46277207",
+      "size": 98825
+    },
+    {
+      "path": "Goldbach/Richert1969WeightedSieveP3ShiftedPrime.lean",
+      "sha": "7be81820de6388f7beeba823ff416a39267c0fd5",
+      "size": 2055
+    },
+    {
+      "path": "Goldbach/RoughFifthBridge.lean",
+      "sha": "f895072ef1761664890bb982cca4b1f7ae37179f",
+      "size": 5513
+    },
+    {
+      "path": "Goldbach/RoughFifthMass.lean",
+      "sha": "9960cad303aaa1851fecf7cbd3cfa39abf3d7d63",
+      "size": 1978347
+    },
+    {
+      "path": "Goldbach/RoughFifthSemiprimeFirstBand201.lean",
+      "sha": "c9ee3dbf1ed171c0a86822033880b99b56207716",
+      "size": 935
+    },
+    {
+      "path": "Goldbach/RoughFifthSemiprimeFirstBand201/Core.lean",
+      "sha": "1339c02134b6171d4dfe2bdb4ec8edbba2d6d052",
+      "size": 21415
+    },
+    {
+      "path": "Goldbach/RoughFifthSemiprimeFirstBand201/Dep001.lean",
+      "sha": "3b6a620cb61e31276d66dab95631d29eae329f8a",
+      "size": 53837
+    },
+    {
+      "path": "Goldbach/RoughFifthSemiprimeFirstBand201/Dep002.lean",
+      "sha": "55a36ebe31aeefc4d137a4aca18c5f7e77098bd2",
+      "size": 111851
+    },
+    {
+      "path": "Goldbach/RoughFifthSemiprimeSecondBand202.lean",
+      "sha": "6e3d51111a1304308682ecfa516d47111da86667",
+      "size": 17338
+    },
+    {
+      "path": "Goldbach/RoughFifthSquareError.lean",
+      "sha": "de3ff3af11c97483115a76fb38310b69649e3b05",
+      "size": 3940
+    },
+    {
+      "path": "Goldbach/RoughFifthThreePrimeFirstBand20002.lean",
+      "sha": "9fc893728349b1cccb227f7f8fff6f790e82be56",
+      "size": 30723
+    },
+    {
+      "path": "Goldbach/RoughThirdBand203.lean",
+      "sha": "00735dad1956dd77da2ea2e3a4040c406b429ab6",
+      "size": 19902
+    },
+    {
+      "path": "Goldbach/ShiftedPrimeSquareLayers.lean",
+      "sha": "5f7f434668b6c6439d4038665f75a953b8602e72",
+      "size": 2052259
+    },
+    {
+      "path": "Goldbach/SynthB48LittlewoodS1WindowSuperlogDamping.lean",
+      "sha": "d1ff5ca3a3235a2a39744d4ce04e3374f857b1a5",
+      "size": 3905
+    },
+    {
+      "path": "Goldbach/SynthShiftedPrimeChenUpperConstantViaBtHybrid.lean",
+      "sha": "2314dd0232af0d7959c92fe5a43fd11efa59ff8c",
+      "size": 1802
+    },
+    {
+      "path": "Goldbach/SynthShiftedPrimeRichertKuhnGoldbachP2Density.lean",
+      "sha": "967a232cf94e5b1042832072fa9cc18b77998495",
+      "size": 4830
+    },
+    {
+      "path": "Goldbach/SynthTuranKubiliusOutlierPruningForShiftedPrimes.lean",
+      "sha": "f57ee7283404d2d9958da472afbe5718c8402651",
+      "size": 2310
+    },
+    {
+      "path": "Goldbach/Tao2016LogAveragedTwoPointChowla.lean",
+      "sha": "ce1324926b62fe4f034365bd17af5fbc47c93f37",
+      "size": 17913
+    },
+    {
+      "path": "Goldbach/Tao2016LogAveragedTwoPointChowla/Assembly.lean",
+      "sha": "73a8b77907f6b682f372c6b06dbebb75788fb670",
+      "size": 87690
+    },
+    {
+      "path": "Goldbach/Tao2016LogAveragedTwoPointChowla/Entropy.lean",
+      "sha": "e47b735e2120d987136bb2badd714a5ca7b40970",
+      "size": 46764
+    },
+    {
+      "path": "Goldbach/Tao2016LogAveragedTwoPointChowla/FourierAverage.lean",
+      "sha": "e3e4aa917d2af821ab3bb9f9cd724f192db4aeb4",
+      "size": 68002
+    },
+    {
+      "path": "Goldbach/Tao2016LogAveragedTwoPointChowla/LogMeasure.lean",
+      "sha": "79504ea4b1310096caaa3633b3f783f5713c77ab",
+      "size": 37709
+    },
+    {
+      "path": "Goldbach/Tao2016LogAveragedTwoPointChowla/PrimeSupply.lean",
+      "sha": "91be870a1d1b946ff2748deaf1cb0ebd05492d93",
+      "size": 23787
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla.lean",
+      "sha": "3767200af8d73e81c914340cb7cdfa62d5554da8",
+      "size": 844
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofAbelianCornerCover.lean",
+      "sha": "f7f789b07812eeb41f132911e4e2c837514dda1a",
+      "size": 39487
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofAllClosedLayerFaceLifts.lean",
+      "sha": "653773f905277a7c8bd87ea5f8d2fd904c4d5c30",
+      "size": 30092
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofAllOrderCharacteristicFactor.lean",
+      "sha": "76a4442efeb40fd1211c5225c5ce010d67bf78ab",
+      "size": 32999
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofArbitraryCosetOrbitStatistics.lean",
+      "sha": "b87367d7f0f31c540b6a98b0994b72e944a8b140",
+      "size": 29146
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofBirkhoffLp.lean",
+      "sha": "71ee414dfc64583f7e82570cbf4ee2ebd0f61ad8",
+      "size": 34040
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofCircleMotionOperator.lean",
+      "sha": "e966c090d83b418a81c2b990997e7c9f9d2cac08",
+      "size": 26239
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofClosedCentralCosetLaw.lean",
+      "sha": "32b90476c7fc71f17cd82f2b8f7b580d3af85a59",
+      "size": 28148
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofCocompactMulticharacterRadical.lean",
+      "sha": "24de5093ec73f68fb228f3161cdae93884d0ba7f",
+      "size": 32281
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofCommonParallelBlockLift.lean",
+      "sha": "5d1dcb13f5150055de532c9d60aee512894d5487",
+      "size": 30599
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofCompactFiberUniqueErgodicity.lean",
+      "sha": "1019d01c7ff4f4e092bf649bfb94953c7505abd8",
+      "size": 31313
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofCompactLatticeProjection.lean",
+      "sha": "c54dc90a56247b714ebf7ae0cba7028c41ef5726",
+      "size": 30156
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofCompactLatticeWitness.lean",
+      "sha": "cc69d2553b1bc5f24beb224aaa6228151d2a6196",
+      "size": 32057
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofCompactOrbitTopology.lean",
+      "sha": "66cfe9bfb1b409a1cf94b60d4b058bfe31742ac8",
+      "size": 32994
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofCompactUnitaryCharacters.lean",
+      "sha": "aeed50b9a08de7dea0433cd61805216f050d354c",
+      "size": 31958
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofCompatibleTorusStages.lean",
+      "sha": "b35e70cb1658edc626b07501022bb53be9a0178c",
+      "size": 28098
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofComponentPhaseDescent.lean",
+      "sha": "4543d4fb4d6c52a3cc34a741f7baf2c734ccbef3",
+      "size": 33534
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofComponentTypeInvariance.lean",
+      "sha": "3dbede603e7531a2ad29debbc87cd17221397fd3",
+      "size": 30960
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofConditionalCoordinates.lean",
+      "sha": "8ff65f28b65116c053f0f06847c32d6b5fdeba17",
+      "size": 36614
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofCoordinateWeakOrbitCodes.lean",
+      "sha": "e9a8e06b7079879ebbb952fe410733fd97dd241b",
+      "size": 34202
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofCornerFactorMaps.lean",
+      "sha": "898377d5934fcced051ea053c7fabb8d3342599b",
+      "size": 34210
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofCriticalLiftNormalizers.lean",
+      "sha": "e28b196474eb73d7ea44936968e8199fa2572771",
+      "size": 40059
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofCubeBlockGeometry.lean",
+      "sha": "dde0778d4f3e8a13e11bf7ef9ddf1a9b2761e2dc",
+      "size": 34730
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofCubeEdgeTranslation.lean",
+      "sha": "9a8f87cb7dc6af29460495b0f6904d5fc10a845f",
+      "size": 30120
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofCubePolynomialReadout.lean",
+      "sha": "3e47d190496a58d2d2cef303bbe4b010d61ed145",
+      "size": 31643
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofDiagonalCubeSideMotions.lean",
+      "sha": "2a7e0bd619dd7acfa247bfc30612b7f8a62cdebb",
+      "size": 34448
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofDilationComparison.lean",
+      "sha": "cc094c007440a7a950281162144899427e03fdb6",
+      "size": 38801
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofDilationMixtureEnergy.lean",
+      "sha": "ff41eca410195d91ee9c5e0833b771892e05ce96",
+      "size": 29908
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofDilationStructure.lean",
+      "sha": "3d3e46ae883ceb84bb5f80ca1cd114e48f383526",
+      "size": 42523
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofDyadicEntropy.lean",
+      "sha": "55c6f5cc33f2354b15e46d6313d802e765426e0e",
+      "size": 40412
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofErgodicEigenlines.lean",
+      "sha": "35a0fd437421ef8e50eccfd0e897a00641272ceb",
+      "size": 26541
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofExt.lean",
+      "sha": "856f83b9fb60df651a3a51e977c1258c86f0ec28",
+      "size": 88560
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofFiniteCharacterQuotient.lean",
+      "sha": "ce8d54a3c2f5dd3b11c52b41e7711502574ee7ba",
+      "size": 37349
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofGaugedVerticalCorner.lean",
+      "sha": "18a66406615f4c35b1c0f72dd0f88caee6dda847",
+      "size": 39381
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofGoodWindows.lean",
+      "sha": "9c217693bb6573c92abf9bd5d8f4669bb48813a4",
+      "size": 39062
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofHaarCoordinateCover.lean",
+      "sha": "6db0f9dfd26f46c69db793790d53f83803a166cf",
+      "size": 36316
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofHigherVerticalDifferences.lean",
+      "sha": "1830aea65ea0ad785a1d0303f895aec038649ca8",
+      "size": 47219
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofHilbertWindows.lean",
+      "sha": "5cf8feb084043b47265d427f20ff97695a55e8e5",
+      "size": 29932
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofHorizontalReductionInheritance.lean",
+      "sha": "b6eeabc788b2a4afe5824d79c3b9f2e323ad5a39",
+      "size": 29194
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofIntegrableCorner.lean",
+      "sha": "05d2aef86c5e5c366727d48e3245ac2795cddd59",
+      "size": 43542
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofInvariantFiberPhaseDescent.lean",
+      "sha": "9a1afdda554da7f33ee57dd85b89289ca3c76951",
+      "size": 26016
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofInvariantKernelOperator.lean",
+      "sha": "13f168763a23ffc724dfeb09be7a10be4a1798c4",
+      "size": 36566
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofInvariantProductTests.lean",
+      "sha": "1751963ea477a99291a3e1eeefdcfaa3183eaf24",
+      "size": 30021
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofJointCutObservation.lean",
+      "sha": "a70787b2d40423099f8573b3267821fec5ff56af",
+      "size": 30416
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofJointL2Representative.lean",
+      "sha": "f59f2684052b268885457e7db542f81c098a2709",
+      "size": 33513
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofKernelEquivariance.lean",
+      "sha": "ba68ce4a15ab26fca788545090b6f3ec36caa40b",
+      "size": 32775
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofLocallyCompactRotationLift.lean",
+      "sha": "da3ecde36f2060d5521e714a61655c1e230df23e",
+      "size": 29075
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofMarkedCubeAxes.lean",
+      "sha": "44dcacae5927255459d7f7df463391705066a851",
+      "size": 34423
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofMaskedCubeGroupActions.lean",
+      "sha": "71bf320408f51f1a16b33c2b787f878b19f86e20",
+      "size": 29258
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofMeanApproximation.lean",
+      "sha": "9919f05f0e7f7ac93f0357898bab39990f97340d",
+      "size": 35635
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofMeanDecorrelation.lean",
+      "sha": "ea72c579186a711a1f6ee9039fe3fb8561bcabca",
+      "size": 65355
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofMeasurableClosedFiberSelection.lean",
+      "sha": "fc7ba497ac679c93cc396769ba89c4032d39f538",
+      "size": 36628
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofMeasuredPhaseMotionTopology.lean",
+      "sha": "491ddea7a921a228ccdd6fb4d4854ec8f24982e3",
+      "size": 27106
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofModuleOrbits.lean",
+      "sha": "c95bb23cda409dc24525b26c95308860fb9e965d",
+      "size": 57276
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofOddArithmeticFromToralOrbits.lean",
+      "sha": "f1ff91b035f31a5e772e5022759abad9d1daa640",
+      "size": 20608
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofOpenOrbitReduction.lean",
+      "sha": "eebc037ab03081035552e6f1fb2c8f0816b86f34",
+      "size": 32671
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofPairLimitCentralSymmetry.lean",
+      "sha": "4dbac877d71e245b0a1dbd6af99b4a9d8794b06a",
+      "size": 31175
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofParrySkewErgodicity.lean",
+      "sha": "a45e608a2e64e4bfed7b42b6cb24421ac0d8d7c5",
+      "size": 28816
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofPoweredPairLawInvariance.lean",
+      "sha": "68947cfea9fdb790d6ae4896796ee4242e9c8eb8",
+      "size": 25490
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofPureRotationDifferences.lean",
+      "sha": "dcc078bfdf6667ea5c0409969e643489218e2373",
+      "size": 27705
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofQuadraticAbelianExtension.lean",
+      "sha": "20b8879bc0a3e718bda289d031d7efed9f50f669",
+      "size": 37280
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofQuadraticCommutators.lean",
+      "sha": "1242341a22dd7307c9c8ca56c5d88bbd1cca5896",
+      "size": 40951
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofQuadraticFiniteBaseCocycles.lean",
+      "sha": "70501e23f9ce59923bf154a1af09a85540ef8d5a",
+      "size": 27976
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofRebasedCornerProjections.lean",
+      "sha": "85371c9cb11e3946bc9ae99c2a4d269335d9e74c",
+      "size": 31767
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofRecoverableFactor.lean",
+      "sha": "f5dc7992b4f73e1905fdc3d0bfe40c55fc0284ad",
+      "size": 36187
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofRectangleTests.lean",
+      "sha": "412a79b85aaffb8a68c91369ba158e0cedf8e7f0",
+      "size": 36889
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofRefineTorusModel.lean",
+      "sha": "e92bf843739cb4f7a5bc836d26f628bee05f6b54",
+      "size": 26826
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofRelativeCompactOrbitModel.lean",
+      "sha": "79cd2d4dd012d9b08bd6bc46b45a4a1a95992167",
+      "size": 35192
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofRelativeSquare.lean",
+      "sha": "1eaf37cbfc1c0d7a14f0bd2be1ee742ff041ae10",
+      "size": 37624
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofRestrictedPairCosetOrbits.lean",
+      "sha": "6947c8ff0de1005df3940b3d6bda607241ef63ef",
+      "size": 27609
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofRestrictedVerticalPairLimits.lean",
+      "sha": "2bd7f33c80e3f12f11508b5210182cfd082c77e8",
+      "size": 29729
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofRotationLiftGroup.lean",
+      "sha": "4ec5a49ea7fba79df801e059d514436eb19a9e59",
+      "size": 26742
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofRotationLiftSmallKernel.lean",
+      "sha": "a75334d38d9e5928c63b35e5dfa322c983199b9c",
+      "size": 27270
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofSignedSquareCoboundary.lean",
+      "sha": "9cdb2a7624f5ea05bf259794a027614fd237a660",
+      "size": 27801
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofSmallCentralSection.lean",
+      "sha": "ca8511381e47adec3c0e48074dd1c040ed01f1ff",
+      "size": 33852
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofSpatialHaarHomogeneousModel.lean",
+      "sha": "445daddbee01368f523a58348c6ed36cec504b73",
+      "size": 21806
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofSquareCharacterModes.lean",
+      "sha": "4b21f7b225279e35c42155b21c3047d67b7c352f",
+      "size": 31021
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofSquareTypeRootInduction.lean",
+      "sha": "179442a56a11797649d710582da100adea38dd2e",
+      "size": 28799
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofStationaryPairPowers.lean",
+      "sha": "9f3947eb56d6fbbf9a87b25c03c6f415d2ae072f",
+      "size": 26945
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofStrictFactorCocycles.lean",
+      "sha": "feaf0bf391b8aa075ee6266c26ed9f8cc37f23d8",
+      "size": 32042
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofSynchronizedCommutators.lean",
+      "sha": "a07ce6afe2b450e2fa38745a96254978289fc917",
+      "size": 31003
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofTorusMonomialLocalSection.lean",
+      "sha": "c0d8e06a1868ef46d220f631f873921ee675c548",
+      "size": 26769
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofTowerFiniteStage.lean",
+      "sha": "96272e740f2c417a2abe97c6f701e3732bee2f27",
+      "size": 42937
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofTripleModels.lean",
+      "sha": "cf74aab2140e53636ba45375e1c15ed3f0ab6eae",
+      "size": 34610
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofTripleObservationTransport.lean",
+      "sha": "6493fd4bd8992d49640c2c9ed70e6d3d3a5f2213",
+      "size": 24516
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofTwistedProductCoboundary.lean",
+      "sha": "8ecb882455cc5f267e67fa458204e30717fd6b38",
+      "size": 31124
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofVerticalPhaseSubgroups.lean",
+      "sha": "aa13822969ec91da64a693fc4859a8df21fe6edb",
+      "size": 31531
+    },
+    {
+      "path": "Goldbach/TaoTeravainen2018OddOrderLogAveragedChowla/ProofWeakDualOrbitModel.lean",
+      "sha": "ee3803eb663a9d4595267aece3f0251791e56700",
+      "size": 33206
+    },
+    {
+      "path": "Goldbach/Titchmarsh1930DivisorProblemShiftedPrimes.lean",
+      "sha": "1d7c3cff85cd8953c3134fdff56f441bac0688cd",
+      "size": 119123
+    },
+    {
+      "path": "Goldbach/WeakChen17693SmallFactorTail/Bjs/Core/ShiftedPrimes.lean",
+      "sha": "a251940385c4d2b4530a3043619e43433e159f73",
+      "size": 5300
+    },
+    {
+      "path": "Goldbach/WeakChen17693SmallFactorTail/RI/PresievedRosser.lean",
+      "sha": "2b980aead2808b8b1c9c9d4712f46f5a3b0789cc",
+      "size": 10358
+    },
+    {
+      "path": "Goldbach/WorstNumeratorQuadraticMean/Goldbach19/DampedAbel.lean",
+      "sha": "afd20865a77ec61fb03cf15e80b41fdca4ea27cd",
+      "size": 4306
+    },
+    {
+      "path": "Goldbach/WorstNumeratorQuadraticMean/Goldbach19/DampedArc.lean",
+      "sha": "665940ba279b642d8afe345657e249533f0ae802",
+      "size": 8155
+    },
+    {
+      "path": "Goldbach/WorstNumeratorQuadraticMean/Goldbach19/DampedEnergy.lean",
+      "sha": "42c2d54aee1cd6c2fc50cb09f978c8b2a8e75db7",
+      "size": 3769
+    },
+    {
+      "path": "Goldbach/WorstNumeratorQuadraticMean/Goldbach19/DampedKernel.lean",
+      "sha": "5c7604220fb80feac0b8f7c0403a5841ff2a99b2",
+      "size": 5642
+    },
+    {
+      "path": "Goldbach/WorstNumeratorQuadraticMean/Goldbach19/DampedPrefix.lean",
+      "sha": "0ee596aec86cb088df661d507e9ad0ba7b4593ca",
+      "size": 3494
+    },
+    {
+      "path": "Goldbach/WorstNumeratorQuadraticMean/Goldbach19/DampedShift.lean",
+      "sha": "22c901c56c32659a0bb874113a11aa38d88fb276",
+      "size": 9177
+    },
+    {
+      "path": "Goldbach/WorstNumeratorQuadraticMean/Goldbach19/DampedShort.lean",
+      "sha": "c56e5722351421009685d8569190fb0a6757078f",
+      "size": 4701
+    },
+    {
+      "path": "HashCollisionLab/QuadraticAdaptiveCost.lean",
+      "sha": "47f023b39a67c47496ab4a24803b28f88a6b13c0",
+      "size": 927
+    },
+    {
+      "path": "NegMoments/MertensLiouvilleRhClosure.lean",
+      "sha": "d01ae20df71d7d253355c1a1afcb8fa4cf8c68dc",
+      "size": 44618
+    },
+    {
+      "path": "QuadraticPrimes/LiouvilleRed3FactorDistribution.lean",
+      "sha": "5f8f9ba6399003a09ac6044ef33b7b71bbdfc596",
+      "size": 1884837
+    },
+    {
+      "path": "SieveParity/BesselKuznetsovTransformDecay.lean",
+      "sha": "1c034ec626f2d63bfb2fe61bfec090382f023aa7",
+      "size": 26629
+    },
+    {
+      "path": "SieveParity/FordDivisorParityGrhClosure.lean",
+      "sha": "26681e386bdde4c3749f89f95dff2e85e9c7fd48",
+      "size": 991424
+    },
+    {
+      "path": "SieveParity/HeckeMobiusSplittingAndSquaring.lean",
+      "sha": "ac713c4e60ee102ba5eae3e21e07500c1aa01258",
+      "size": 24153
+    },
+    {
+      "path": "SieveParity/KloostermanCrtMultiplicativity.lean",
+      "sha": "e10bf2bf0797fe20444ef27a039db26d673b54bc",
+      "size": 7629
+    },
+    {
+      "path": "SieveParity/KloostermanGeneralWeilBound.lean",
+      "sha": "b6c3bd854beea8d6fbe1f71bcf5cadf4179a683a",
+      "size": 220226
+    },
+    {
+      "path": "SieveParity/KloostermanPrimePowerWeil.lean",
+      "sha": "9d04c6656215ecee7f6e702f158a7dc804431f68",
+      "size": 215550
+    },
+    {
+      "path": "SieveParity/KuznetsovGeometricSecondMoment.lean",
+      "sha": "adeaf522375e73b71440b3571a18767339fccd92",
+      "size": 65119
+    },
+    {
+      "path": "SieveParity/OldformGramSpectralFloor.lean",
+      "sha": "6f0281d22377c3873e8eea91e1d34ec2e266e5e9",
+      "size": 13363
+    },
+    {
+      "path": "SieveParity/PeterssonKloostermanTailEnvelope.lean",
+      "sha": "f1f55ff15ed57af7e1deb8cc119063056c46d4bb",
+      "size": 40323
+    },
+    {
+      "path": "SieveParity/SignedTitchmarshGrhClosure.lean",
+      "sha": "fad046be2b0d8a082ede4c257ee609be1bf450c9",
+      "size": 882521
+    },
+    {
+      "path": "SieveParity/U4PurePrimeCapSplit.lean",
+      "sha": "47192e35f180e2dcc13c086e7ef299e7c56348b0",
+      "size": 3670
+    },
+    {
+      "path": "SieveParity/W18RealChenHb3Type1Closure.lean",
+      "sha": "b8c5479b758354600b4371ddb1476be470c04a1f",
+      "size": 17731
+    },
+    {
+      "path": "SieveParity/Z9UnconditionalType1Clearance.lean",
+      "sha": "4e7e9621b5247bbf2146ee5e1563bcdcb62eac59",
+      "size": 22327
+    },
+    {
+      "path": "SieveParity/Z9UnconditionalType1Clearance/DivisorMoments.lean",
+      "sha": "e305ef6b91f8bd6f6be795de5a4991e328edcf06",
+      "size": 73026
+    },
+    {
+      "path": "SieveParity/Z9UnconditionalType1Clearance/LargeSieveCore.lean",
+      "sha": "309f8752f8fc2f21dd2abad14e186cf3ec2af48f",
+      "size": 155172
+    },
+    {
+      "path": "SieveParity/Z9UnconditionalType1Clearance/OmittedEulerSW.lean",
+      "sha": "743fdeb50555cafca9e2f472a9eaff8b06c58ae7",
+      "size": 80960
+    },
+    {
+      "path": "SieveParity/Z9UnconditionalType1Clearance/Stratification.lean",
+      "sha": "4f10c1a699e7b54362d04e54f6af016ef2594807",
+      "size": 119737
+    },
+    {
+      "path": "Tfc/Tf022Part01/ClippedHolder.lean",
+      "sha": "1189390f307b783b06250c73d2108d7fc2ec6c2f",
+      "size": 2589
+    },
+    {
+      "path": "TwinPrimes/BalancedSemiprimeWindowLoss.lean",
+      "sha": "04afba8954a0917f4e24aeb560b09bc3505edf9a",
+      "size": 28339
+    },
+    {
+      "path": "TwinPrimes/BalancedSwitchBand0568.lean",
+      "sha": "209524150bddc07209a1710586640e52bcac24f6",
+      "size": 3691
+    },
+    {
+      "path": "TwinPrimes/BlueBalancedSwitchLower.lean",
+      "sha": "f157fcf150040aec018f956feeeec90c385db1b9",
+      "size": 11148
+    },
+    {
+      "path": "TwinPrimes/BlueBalancedSwitchUpper.lean",
+      "sha": "0b4fe6503145d8b48198d0bbda2f22c8c7fca6d0",
+      "size": 2177
+    },
+    {
+      "path": "TwinPrimes/Char2ChowlaCubicFiveNinths.lean",
+      "sha": "75c95e07f513032115a87f0beac9546f333aecb5",
+      "size": 4062
+    },
+    {
+      "path": "TwinPrimes/Char2ChowlaCubicFiveNinths/EvenDeg.lean",
+      "sha": "2fa7bd6c4ccbe01bf0d7cf35e39c568005223bb6",
+      "size": 90866
+    },
+    {
+      "path": "TwinPrimes/Char2ChowlaCubicFiveNinths/Moments.lean",
+      "sha": "9eeee68970a2eaef051b65344bcd4cb8b8fed330",
+      "size": 52312
+    },
+    {
+      "path": "TwinPrimes/Char2ChowlaCubicFiveNinths/OddDeg.lean",
+      "sha": "8a2706aae71d8eac5373727575a1704763592669",
+      "size": 29709
+    },
+    {
+      "path": "TwinPrimes/Char2ChowlaGowersHypercubeBridge.lean",
+      "sha": "acd7d7a554c51fb9da7812b646ae7de89fa35a83",
+      "size": 22410
+    },
+    {
+      "path": "TwinPrimes/Char2ChowlaLcmDivisorMajorant.lean",
+      "sha": "304c243fb115a07efb83dc2804b0152b292af03d",
+      "size": 37142
+    },
+    {
+      "path": "TwinPrimes/DeepSieveSignedMargin.lean",
+      "sha": "146e32d24af984606f14b170024d1c74ce21ebfa",
+      "size": 4161
+    },
+    {
+      "path": "TwinPrimes/F2tPrimePowerLiouvilleLaws.lean",
+      "sha": "c27232c41256889b2344eeb6ed52c21d44a66931",
+      "size": 128963
+    },
+    {
+      "path": "TwinPrimes/F4TraceEvalLiouvilleLaw.lean",
+      "sha": "02c1e957f04d017c7919bf6c693be4cb49c86cb1",
+      "size": 70402
+    },
+    {
+      "path": "TwinPrimes/F4tTwoPointLiouvilleLaw.lean",
+      "sha": "212e2592e7827b302885ef0ff2f556feff5607d2",
+      "size": 79718
+    },
+    {
+      "path": "TwinPrimes/FifthRootRoughPrimeMass.lean",
+      "sha": "2163b7dc5880114553c3fc8a19236beebbce0af9",
+      "size": 31737
+    },
+    {
+      "path": "TwinPrimes/FqF3tFrobeniusDiffTwoPointChowla.lean",
+      "sha": "74aded023da28647050bf75e2e24b57f2fae542e",
+      "size": 2270
+    },
+    {
+      "path": "TwinPrimes/FqF3tFrobeniusDiffTwoPointChowla/Bilinear.lean",
+      "sha": "867f7c26de0f5de07e0a08d02b7bbcaa52622945",
+      "size": 18048
+    },
+    {
+      "path": "TwinPrimes/FqF3tFrobeniusDiffTwoPointChowla/Characters.lean",
+      "sha": "f413ca2286e5d018ff3cd29757b9672221b0707e",
+      "size": 27133
+    },
+    {
+      "path": "TwinPrimes/FqF3tFrobeniusDiffTwoPointChowla/Comparison.lean",
+      "sha": "44c390499e1e3df8eb36fb671b7c9aa64ff26681",
+      "size": 26867
+    },
+    {
+      "path": "TwinPrimes/FqF3tFrobeniusDiffTwoPointChowla/Conclusion.lean",
+      "sha": "79c7953b3aef61ba42bbefd96fdda220a1a6c2b1",
+      "size": 10530
+    },
+    {
+      "path": "TwinPrimes/FqF3tFrobeniusDiffTwoPointChowla/Dilation.lean",
+      "sha": "4ae131be14f2057e986868b3c2c690f5598554b4",
+      "size": 28722
+    },
+    {
+      "path": "TwinPrimes/FqF3tFrobeniusDiffTwoPointChowla/GraphBound.lean",
+      "sha": "d3203ceb87360917a980ca845c4d344b235195f8",
+      "size": 23277
+    },
+    {
+      "path": "TwinPrimes/FqF3tFrobeniusDiffTwoPointChowla/Monic.lean",
+      "sha": "90583e7e3b8aedd080da29b9a0a60be44c760695",
+      "size": 5340
+    },
+    {
+      "path": "TwinPrimes/FqF3tFrobeniusDiffTwoPointChowla/PrimeBands.lean",
+      "sha": "65797887dc125ef214aa1144cd5ecf367c213ea0",
+      "size": 25356
+    },
+    {
+      "path": "TwinPrimes/FqF3tFrobeniusDiffTwoPointChowla/PrimeGraph.lean",
+      "sha": "edd8ec3dc6dbf3694742a8bf501562477f53f961",
+      "size": 26336
+    },
+    {
+      "path": "TwinPrimes/FqF3tFrobeniusDiffTwoPointChowla/Residues.lean",
+      "sha": "76305383301f2c1601e79168ae083fd27c45baca",
+      "size": 20375
+    },
+    {
+      "path": "TwinPrimes/FqF3tFrobeniusDiffTwoPointChowla/TraceBound.lean",
+      "sha": "ca5785ddbc1a3679e2a7274935a2c6bfb7f63024",
+      "size": 14740
+    },
+    {
+      "path": "TwinPrimes/FqF3tFrobeniusDiffTwoPointChowla/Walks.lean",
+      "sha": "61b1a318fcfb3f8b2b9d2971ea328bf96e977357",
+      "size": 14376
+    },
+    {
+      "path": "TwinPrimes/FqGeneralPrimePowerLiouville.lean",
+      "sha": "9c6b8da2d29e2104b44c66d1ade0c96d48ee0937",
+      "size": 116943
+    },
+    {
+      "path": "TwinPrimes/FqLiouvilleAdditiveCharSqrt.lean",
+      "sha": "f06f10309097c1442c0ea0618c7afb98942203a6",
+      "size": 37119
+    },
+    {
+      "path": "TwinPrimes/FqLiouvilleConstantTermCosetLaw.lean",
+      "sha": "0e621ab599f0f05dac3082f5deffeb51df3d3dec",
+      "size": 110352
+    },
+    {
+      "path": "TwinPrimes/FqLiouvilleCosetVariance.lean",
+      "sha": "c27232c41256889b2344eeb6ed52c21d44a66931",
+      "size": 128963
+    },
+    {
+      "path": "TwinPrimes/FqLiouvilleDegreeTotalLaw.lean",
+      "sha": "0e621ab599f0f05dac3082f5deffeb51df3d3dec",
+      "size": 110352
+    },
+    {
+      "path": "TwinPrimes/FqLiouvilleSquareDivisorExpansion.lean",
+      "sha": "c27232c41256889b2344eeb6ed52c21d44a66931",
+      "size": 128963
+    },
+    {
+      "path": "TwinPrimes/FqMixedTwoParamLiouvilleLaw.lean",
+      "sha": "42e3f5e1641c888be20c81c2f787296be8a773c2",
+      "size": 119181
+    },
+    {
+      "path": "TwinPrimes/FqMoebiusInverseLiouvilleSieve.lean",
+      "sha": "9c6b8da2d29e2104b44c66d1ade0c96d48ee0937",
+      "size": 116943
+    },
+    {
+      "path": "TwinPrimes/FqOddCharLiouvilleVarianceExact.lean",
+      "sha": "9c6b8da2d29e2104b44c66d1ade0c96d48ee0937",
+      "size": 116943
+    },
+    {
+      "path": "TwinPrimes/FqPrimePowerLiouvilleStratumLaw.lean",
+      "sha": "0e621ab599f0f05dac3082f5deffeb51df3d3dec",
+      "size": 110352
+    },
+    {
+      "path": "TwinPrimes/FqTrilinearMixedLiouvilleLaw.lean",
+      "sha": "0e621ab599f0f05dac3082f5deffeb51df3d3dec",
+      "size": 110352
+    },
+    {
+      "path": "TwinPrimes/Gaps12Part16RoughLiouvilleSameWeight.lean",
+      "sha": "6714275f1d7419b19501b3f772c0cb0770942872",
+      "size": 6331
+    },
+    {
+      "path": "TwinPrimes/Gaps184SingleEndpointWeightedExtraction.lean",
+      "sha": "d707a79e5bb120bcb655a458616688fa802c521f",
+      "size": 5888
+    },
+    {
+      "path": "TwinPrimes/GouQualitativeRatiosPrimePairs.lean",
+      "sha": "aaeb2aa1b1ca5bed691b5730fc7e6161ee67b5ca",
+      "size": 2916
+    },
+    {
+      "path": "TwinPrimes/GouQualitativeRatiosSquareIntervals.lean",
+      "sha": "d36fe90db264dfa9bb2e7cf744fd84468ed73545",
+      "size": 3260
+    },
+    {
+      "path": "TwinPrimes/GouQualitativeRatiosSquareIntervals/DyadicBlock.lean",
+      "sha": "6f003b36ffeebedc09f1518c1ebbb56e2e944ed5",
+      "size": 85391
+    },
+    {
+      "path": "TwinPrimes/GouQualitativeRatiosSquareIntervals/DyadicCauchy.lean",
+      "sha": "40cf85b452033e8ee98d68c0b24062c1f4104af9",
+      "size": 105693
+    },
+    {
+      "path": "TwinPrimes/GouQualitativeRatiosSquareIntervals/MainTheorem.lean",
+      "sha": "241922dfc83e63ffbb7ae7275234d9a05909ddb4",
+      "size": 100919
+    },
+    {
+      "path": "TwinPrimes/GouQualitativeRatiosSquareIntervals/MellinAmplitudes.lean",
+      "sha": "507f82161c83755f017c78dc1bd8d6d440a54afa",
+      "size": 78375
+    },
+    {
+      "path": "TwinPrimes/GouQualitativeRatiosSquareIntervals/PerronShift.lean",
+      "sha": "7587eadb92bdd94556849800df1e2f109cb46048",
+      "size": 86312
+    },
+    {
+      "path": "TwinPrimes/GouQualitativeRatiosSquareIntervals/RatiosDeriv.lean",
+      "sha": "8ae4da56653fc87019fe7ad6ee3542907f25aeed",
+      "size": 53470
+    },
+    {
+      "path": "TwinPrimes/GouQualitativeRatiosSquareIntervals/RatiosDerivQual.lean",
+      "sha": "0ea031340cd7b78e115db1628e262ca6de735145",
+      "size": 115032
+    },
+    {
+      "path": "TwinPrimes/GouQualitativeRatiosSquareIntervals/ZetaBounds.lean",
+      "sha": "65b21774abb81375e0eb0fecfd90c527ae503994",
+      "size": 51636
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts.lean",
+      "sha": "b5192f6eaec917f0449c89c3d40a251ca59f46f7",
+      "size": 2485
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/ArithmeticContour.lean",
+      "sha": "1c5779ec68cdeac6ae30b8e0a5769731627f3b4f",
+      "size": 5700
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/CompactMellin.lean",
+      "sha": "1419a4df2ad9c67968e70dd9d7aaa2b3d6a34609",
+      "size": 11617
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/ContourBase.lean",
+      "sha": "2160853ee046cc99435388dc298754548ef440f5",
+      "size": 15193
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/CosineMellin.lean",
+      "sha": "95e7c92f0f8b71e04c67b878c5395c263eab3652",
+      "size": 16061
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Defs.lean",
+      "sha": "18d9150872e567b58bc476e5bd326b4fc324e902",
+      "size": 5254
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Detector.lean",
+      "sha": "6165272f775686374d5b06fabcac1a71951f0e3d",
+      "size": 3649
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Energy.lean",
+      "sha": "1ae8e5636fdcf6f4f9271a9e2aa74e15534bf05a",
+      "size": 17709
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/ExtractKernels.lean",
+      "sha": "8c3d09c8da54b47e7d2fd5615bf10254a7f40588",
+      "size": 24456
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/ExtractKernelsAux1.lean",
+      "sha": "8d010684aa71d9f721aa05d855893aec005b145a",
+      "size": 16316
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/ExtractKernelsAux2.lean",
+      "sha": "540c9562836499ca077bdec8eb14e4edb23e9c75",
+      "size": 24413
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Extraction.lean",
+      "sha": "8ac8cc54c4c333531e905f536c5487effb88eb47",
+      "size": 7172
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/ExtractionAux1.lean",
+      "sha": "5c0067221efdc8e366a240aa5febd1c6725bd365",
+      "size": 15802
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/ExtractionModel.lean",
+      "sha": "5e35ee05fdd020b60019d31c6aaacb778461d963",
+      "size": 8037
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/FourierSum.lean",
+      "sha": "927a3cb9b6d54e6da7c9d09f888f043d62dc58e5",
+      "size": 4249
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Isolation.lean",
+      "sha": "47bd9dcabdeb218b5435fd730b1e42fec10c22d0",
+      "size": 3622
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/LobeModel.lean",
+      "sha": "b5f19cfb33c2ecd3c9ab5cbf366186a706c318e4",
+      "size": 2351
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/MellinPairing.lean",
+      "sha": "e15b308fbbc4677941eebb1438ce07b182c44bcd",
+      "size": 8296
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Model.lean",
+      "sha": "901544a3c73729b88946a0500fe4c7eb8324a2f6",
+      "size": 8420
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/ModelEvaluation.lean",
+      "sha": "3aef7e2a69555f7c4ecca9a2ac1cac21b932ad56",
+      "size": 7019
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/MomentError.lean",
+      "sha": "3278abe04ade4911600c4f7b67b10152f321efdd",
+      "size": 7427
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/MovingWindow.lean",
+      "sha": "c26309b3880f2d746799b7e28ab9ca3ad9aae8a9",
+      "size": 9756
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/OddShift.lean",
+      "sha": "8780b6e03b6d8c81aadb1813d46cae3b827803c7",
+      "size": 7013
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/PCfun.lean",
+      "sha": "13c10474af3a62835ee02c7b43e9b025c521b3ac",
+      "size": 11390
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/PCfunAux1.lean",
+      "sha": "0f1e08b936bff45911322f082480ce1a26d6c002",
+      "size": 12396
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/PairFormula.lean",
+      "sha": "b91d7a26c63b29fb583e6576727a464b3e94a610",
+      "size": 6144
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Physical.lean",
+      "sha": "25867dffb5a6b6c7ad03604d0971eeabf7fedcbc",
+      "size": 32582
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/PolynomialIntegral.lean",
+      "sha": "e4e716a36d81c05eb0a3a574bf46a7bfe4dfe225",
+      "size": 6432
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/SharpAssembly.lean",
+      "sha": "7db5fce06793303bfabbf4ff54c1a30fbb988157",
+      "size": 3483
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/ShiftedPair.lean",
+      "sha": "b65cfb6c19aadaa591e501e807c207658669f7be",
+      "size": 4893
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/SingularSeries.lean",
+      "sha": "94bba7b27aaa2c4eabc3e5e06040e1fbf034346b",
+      "size": 13898
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Stirling.lean",
+      "sha": "ca1eaed182197b3598c55a0ecdfe57ca16ffdd93",
+      "size": 2611
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/StirlingAux1.lean",
+      "sha": "8f5b51c3d6feae3ad2b64240f5e50854060f1100",
+      "size": 23131
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/StirlingAux2.lean",
+      "sha": "8d1aa57f48aae91f88a72dc300ce6b3c84443f5c",
+      "size": 18263
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/StirlingAux3.lean",
+      "sha": "9fb88004b268131483ea8b8ea42f78368d915cc3",
+      "size": 11786
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/SwapIntegral.lean",
+      "sha": "5a0b7b7e6b054f3a1e6b10fc6a1a00fc0617c406",
+      "size": 3009
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/TimeWeight.lean",
+      "sha": "54be31fc141b2b0b8d2b0743e099abd9feabae4f",
+      "size": 5452
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Translation.lean",
+      "sha": "7db645d8767824d372d104bcad3b5225be5a949b",
+      "size": 1920
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/WeightedBlocks.lean",
+      "sha": "9810d60c2443f83c27dc507f32e9cfc1744b7996",
+      "size": 19258
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/WindowBounds.lean",
+      "sha": "b5b52aa9da8821240c94b6a6a1a8bef5e79af2b3",
+      "size": 5798
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/WindowTransform.lean",
+      "sha": "85bc29c2a7705e300bbd88fe701e63413ced8bfd",
+      "size": 5115
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/AnalyticToolsComplexAnalysisBorelCaratheodory.lean",
+      "sha": "a61c27edee0425c567e445c9039f7bd4b5a70423",
+      "size": 47745
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/AnalyticToolsComplexAnalysisJensen.lean",
+      "sha": "ca59a3b46f1e267e92a1c46ae8af1da5ba54a417",
+      "size": 20224
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/AnalyticToolsComplexAnalysisPhragmenLindelof.lean",
+      "sha": "28a36f1df23b45e21c01a666a0f5d5f94b853845",
+      "size": 76773
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/AnalyticToolsEntireFunctionsHadamardFactorization.lean",
+      "sha": "4c34a675f6342585ed76484abb6341b178e08de0",
+      "size": 40105
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/AnalyticToolsEntireFunctionsHadamardFactorizationA.lean",
+      "sha": "232277a6c1f21d359a1ff72adf0a6d9ee0109403",
+      "size": 88721
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/AnalyticToolsEntireFunctionsOrder.lean",
+      "sha": "30edf3d186ec94f1544c0cee935571842f071e19",
+      "size": 51331
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/AnalyticToolsGammaBasic.lean",
+      "sha": "c4e2b6947dd71c9120424e34579b55dd20290b58",
+      "size": 60532
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/AnalyticToolsGammaInfiniteProducts.lean",
+      "sha": "9872b390bd19c30efd29a4b71ddccd232774d575",
+      "size": 32629
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/AnalyticToolsGammaStirling.lean",
+      "sha": "b11c9889d351fc68a5f0a2af971325571e71b5c4",
+      "size": 87089
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/AnalyticToolsSummationEulerMaclaurin.lean",
+      "sha": "91ecbb322a8db0b7cd53c6c653b3917c436f756b",
+      "size": 52656
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/AnalyticToolsTransforms.lean",
+      "sha": "66cc7555eab3e6b4385524977f3e6ae7dd9c7838",
+      "size": 20212
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/DirichletSeriesConvergence.lean",
+      "sha": "e1f5e74882524fe859fa1332569ac38680805ec9",
+      "size": 53093
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/DirichletSeriesEulerProduct.lean",
+      "sha": "28a4b7034c21dc16936dc2d3e1abe3992b74c6e9",
+      "size": 37849
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/DirichletSeriesOperations.lean",
+      "sha": "762c86850f4c4bd976c5e327f92495533b1a0528",
+      "size": 40396
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/DirichletSeriesPerron.lean",
+      "sha": "dd0b7ef9e9742ece880881bb94bbeab5a1d432d0",
+      "size": 59741
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/DirichletSeriesPerronA.lean",
+      "sha": "0dcaba07fc86c5b71d806b23340e2894fa937783",
+      "size": 67068
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/DirichletSeriesVerticalOrder.lean",
+      "sha": "1cc12abec11199e01976c6163ff073a364193d1b",
+      "size": 86950
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/RiemannZetaFunctionalEquation.lean",
+      "sha": "e97a5b919db64ba7b9269065d57347f0cc96290b",
+      "size": 73981
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/RiemannZetaHadamardProduct.lean",
+      "sha": "aad25fd4d0f5df1d81e08fa4bea1a825bfbebe73",
+      "size": 84215
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/RiemannZetaPoleAndBounds.lean",
+      "sha": "ea8af2e21e7b679b14b4573a468aefb28d371c36",
+      "size": 115684
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/RiemannZetaPoleAndBoundsA.lean",
+      "sha": "3197fa3796237c656beb8ea66aa674e5f85f4fcc",
+      "size": 15390
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/Zeta/RiemannZetaRiemannHypothesis.lean",
+      "sha": "0b400131f928367f31d2d859878d37f215237d77",
+      "size": 112890
+    },
+    {
+      "path": "TwinPrimes/GouRatiosFixedShifts/ZetaBounds.lean",
+      "sha": "b1fbd043654e0d830105f7e2126b25c48884b8ee",
+      "size": 17645
+    },
+    {
+      "path": "TwinPrimes/LeeRatiosFixedShiftCorrelation.lean",
+      "sha": "6d3f0ff5d7c6021d2d06a7b60b44f818e6a9452c",
+      "size": 3268
+    },
+    {
+      "path": "TwinPrimes/LeeRatiosPrimeCountEndpoint.lean",
+      "sha": "a9435276ec20f4d22d65a0ad01f571ec88e896ab",
+      "size": 3230
+    },
+    {
+      "path": "TwinPrimes/LeeRatiosPrimeCountEndpoint/FourierWeights.lean",
+      "sha": "73e027b2cefb4b58df3a849de56f6227669cc433",
+      "size": 85477
+    },
+    {
+      "path": "TwinPrimes/LeeRatiosPrimeCountEndpoint/MellinShiftRH.lean",
+      "sha": "8803340b583e7d009173675a42bf2de746c14ce7",
+      "size": 59478
+    },
+    {
+      "path": "TwinPrimes/LeeRatiosPrimeCountEndpoint/PolyMellin.lean",
+      "sha": "e8d7e34084ab1ac5cc48f796248f0017095ee684",
+      "size": 52301
+    },
+    {
+      "path": "TwinPrimes/LeeRatiosPrimeCountEndpoint/RatiosMainTerms.lean",
+      "sha": "414f2ad133b594153a574218a7c2d09411cad449",
+      "size": 82233
+    },
+    {
+      "path": "TwinPrimes/LeeRatiosPrimeCountEndpoint/RatiosMoment.lean",
+      "sha": "1e60c67afafcd0e876d1f84ac33b720ab4a4a2a5",
+      "size": 98119
+    },
+    {
+      "path": "TwinPrimes/LeeRatiosPrimeCountEndpoint/SingularInversion.lean",
+      "sha": "7ca01b3961f96006ffe19ed6308f15d2459b1748",
+      "size": 110007
+    },
+    {
+      "path": "TwinPrimes/LeeRatiosPrimeCountEndpoint/UnsmoothEndpoint.lean",
+      "sha": "de72b170c2349831f6da6efe0b9e25f1b3199394",
+      "size": 102763
+    },
+    {
+      "path": "TwinPrimes/LeeRatiosSmoothedCorrelation.lean",
+      "sha": "770a445f3701e36487ff4d53aa5c8f9180a3b9b1",
+      "size": 3177
+    },
+    {
+      "path": "TwinPrimes/LeeRatiosSmoothedRhError.lean",
+      "sha": "079f1952ae7f8112a90f550de9778fd9a91bc298",
+      "size": 3154
+    },
+    {
+      "path": "TwinPrimes/LeeRatiosZeroFreeStrip.lean",
+      "sha": "d955ae006ef49cec6a157fd4471ac97c35582dd4",
+      "size": 2094
+    },
+    {
+      "path": "TwinPrimes/LiouvilleShiftTwoMoments.lean",
+      "sha": "6d77755ce9bf5a196f050eb97aea38b69e610af6",
+      "size": 2073517
+    },
+    {
+      "path": "TwinPrimes/PrimeGap186Kloosterman2Correlation/PurityWeights.lean",
+      "sha": "5a17532d766b822456def5bcd53ab9763f137fe0",
+      "size": 12666
+    },
+    {
+      "path": "TwinPrimes/PrimeGap186Kloosterman2Correlation/TwoChainWeights.lean",
+      "sha": "1453377b876ee9f0d632a1984bc68142e01a1e86",
+      "size": 4280
+    },
+    {
+      "path": "TwinPrimes/RatiosConditionalEndpoint.lean",
+      "sha": "46f763a3688b85e4e433885ce52cfdaadcbd5afb",
+      "size": 31811
+    },
+    {
+      "path": "TwinPrimes/RedARatiosGapTwoWeightSeparation.lean",
+      "sha": "9c8e2e1d467229e1df2deeca53c3dab2147a5ec2",
+      "size": 4510
+    },
+    {
+      "path": "TwinPrimes/RedBDampedPeakIntegralFloor.lean",
+      "sha": "3e16c5584b81d32a5e9235d9d40c121f8f6b4f91",
+      "size": 18039
+    },
+    {
+      "path": "TwinPrimes/RedBFiniteTwinsDampedCurvature.lean",
+      "sha": "403f4891fed66f003201d33254ba529ecabc4c98",
+      "size": 23223
+    },
+    {
+      "path": "TwinPrimes/RedTeamSplitSwitchUpper/DispWeightedMain.lean",
+      "sha": "bd0cd2cded7f39da042863515abcac0a24e745ad",
+      "size": 3809
+    },
+    {
+      "path": "TwinPrimes/SiftedCorrelation.lean",
+      "sha": "f8bf381cda7963718a779723246d49173107168d",
+      "size": 1633
+    },
+    {
+      "path": "TwinPrimes/SwitchThroughSquareRoot/VaughanCombine.lean",
+      "sha": "f13f8af8c7400123880de3eca09ee34c05de78e4",
+      "size": 77091
+    },
+    {
+      "path": "TwinPrimes/SwitchThroughSquareRoot/VaughanTypeI.lean",
+      "sha": "331a4955af25ed039ac8e250e8fc3cebb0e8211f",
+      "size": 65083
+    },
+    {
+      "path": "TwinPrimes/SwitchThroughSquareRoot/VaughanTypeII.lean",
+      "sha": "5585902da578553e6c05148c1c7335e692ba42f3",
+      "size": 83800
+    },
+    {
+      "path": "TwinPrimes/SwitchThroughSquareRoot/VaughanTypeIIAux.lean",
+      "sha": "839dd3e6d99a3ed7debc591a925fabcdded63f41",
+      "size": 82305
+    },
+    {
+      "path": "TwinPrimes/TimeWeights.lean",
+      "sha": "3b7dd856ffc4ac1235b8f9baa53183770475bdc9",
+      "size": 545
+    },
+    {
+      "path": "TwinPrimes/VaughanActualShortTermBudget.lean",
+      "sha": "23ead7bbbce1bc55ffd6739cbea9a3c8500a6048",
+      "size": 30820
+    },
+    {
+      "path": "TwinPrimes/VaughanFullRowEnergySpike.lean",
+      "sha": "542836cca33977a0fd60a233f28133718700cc23",
+      "size": 14655
+    },
+    {
+      "path": "TwinPrimes/VaughanLargeCellsMatchingCover.lean",
+      "sha": "c5d766031016bf5db2d8b04b00c87f9c8cd46fcd",
+      "size": 27792
+    },
+    {
+      "path": "TwinPrimes/VaughanMobiusSampledMeanIdentity.lean",
+      "sha": "791b0a6e238ed43247821169e59faccea3269fdc",
+      "size": 2188
+    },
+    {
+      "path": "TwinPrimes/VaughanPerronHalfIntegerBound.lean",
+      "sha": "7469f4c3a3c9ec0fec51b1e4e6acc535b10347a9",
+      "size": 6112
+    },
+    {
+      "path": "TwinPrimes/VaughanPerronWeightedRectangleError.lean",
+      "sha": "b7604889f5b1e52a45eccbca74bd277cd7664144",
+      "size": 34131
+    },
+    {
+      "path": "TwinPrimes/VaughanProductBackgroundObstruction.lean",
+      "sha": "312d43a084351b70f5455d2a68c9a63914f8ebb9",
+      "size": 17452
+    },
+    {
+      "path": "TwinPrimes/VaughanRectangularTwistUniform.lean",
+      "sha": "fbe264222b223615a449238a9b49610498bd3e4c",
+      "size": 17584
+    },
+    {
+      "path": "TwinPrimes/VaughanSingletonSquareKernel.lean",
+      "sha": "282c9e3b98cd976c8e26c0a87afb2afaa93ba694",
+      "size": 12031
+    },
+    {
+      "path": "TwinPrimes/VaughanWeightedHitTail.lean",
+      "sha": "b91600c169a32ebcc45993117f52a2a6e73f6cfd",
+      "size": 12214
+    }
+  ]
+}

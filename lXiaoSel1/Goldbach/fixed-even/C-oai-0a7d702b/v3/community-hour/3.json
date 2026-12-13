@@ -1,0 +1,705 @@
+[
+  {
+    "id": "3",
+    "title": "两种移动剩余类及已展开行检验",
+    "type": "母题",
+    "grade": "困难",
+    "need": [
+      "3.2",
+      "3.3",
+      "3.4"
+    ],
+    "old": [],
+    "target": "在下述谱输入及序列假设下，同时给出 3.2 整数剩余类的任意对数节省、3.3 三个双斜率盒的幂节省以及 3.4 两种行权检验。所有结论逐个 $N$，跟随各子题的量词。",
+    "use": "共同难点是第二次求和后对任意短序列、一项大乘数和不同尖点同时保常数。3.1 把分析部分独立出来，3.2 和 3.3 分别负责送入该估计，3.4 才加入真实行权。",
+    "test": "必须分清 $1/\\varphi(qs)$ 与 $1/s$ 两种中心，以及 $x/a$ 与 $xB$ 两种基准。缺少任何一个匹配时仅保留对应下级结论。",
+    "check": "已纸验",
+    "source": [
+      "round2/moving-dispersion.md",
+      "round2/mixed-cusp.md",
+      "round2/pair-dispersion-corrected.md",
+      "round2/pair-dispersion-weight.md"
+    ]
+  },
+  {
+    "id": "3.1",
+    "title": "可变大指标的混合尖点估计 M",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "3.1.1",
+      "3.1.2",
+      "3.1.3",
+      "3.1.4"
+    ],
+    "old": [],
+    "target": "设 $D=ru$ 平方自由，$(r,u)=1,\\ r>1,\\ A\\ge1,\\ (A,D)=1$。$V,K,C\\ge1,\\ Y=4\\pi\\sqrt{AVK}/(C\\sqrt r)\\le x^{o(1)}$。$W$ 光滑且支撑在固定正紧盒，$M_{15}$ 为总阶不超过十五的各偏导及函数的最大上确界。对任意复列 $a$ 及 $|b_k|\\le1$，两列均不随运行模数 $c$ 改变，两种符号均有\n\\[\n\\left|\\sum_{n,k>0}a_n b_k\\!\\sum_{u\\mid c,(c,r)=1} W(n/V,k/K,c/C)S(An\\bar r,\\pm k;c)\\right|\n\\ll x^{o(1)}M_{15}C\\sqrt r\\|a\\|_2\\sqrt K\n \\sqrt{1+\\sqrt A/D}\\sqrt{1+VK/D}(1+C^2r/(AVK))^\\theta .\n\\]",
+    "use": "按 3.1.1 把模数和放到两个不同尖点，分别用 3.1.3 与 3.1.4，最后用 3.1.2 求和。谱高 $R$ 的二次增长对四次衰减可求和，低谱至 $1+Y$ 仅损失次幂，例外谱保持原始几何尺度。",
+    "test": "允许 $(nk,AD)>1$。删除 $r>1$ 会出现同尖点对角，任意 $b_{c,k}$ 也不在命题内。外部纸面输入见原文及审稿 §1，未把旧论文审阅当作本次拆题审阅。",
+    "check": "已纸验",
+    "source": [
+      "round2/mixed-cusp.md",
+      "round2/audit-mixed-cusp.md"
+    ]
+  },
+  {
+    "id": "3.1.1",
+    "title": "双陪集的模数及光滑变量分离",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [],
+    "target": "取 $rr'-ub=1$ 及 $\\sigma=\\left(\\begin{smallmatrix}1&b\\\\u&rr'\\end{smallmatrix}\\right)\\operatorname{diag}(\\sqrt r,1/\\sqrt r)$。从 $\\infty$ 到 $1/u$ 的模数恰为 $\\gamma=c\\sqrt r,\\ u\\mid c,\\ (c,r)=1$，相应和等于 $S(m\\bar r,n;c)$。写 $\\alpha=n/V,\\ \\beta=k/K,\\ \\zeta=4\\pi\\sqrt{Ank}/\\gamma,\\ z=\\zeta/Y$。对 $\\sqrt{\\alpha\\beta}W(\\alpha,\\beta,\\sqrt{\\alpha\\beta}/z)/z$ 的前两变量取 Fourier 变换得到 $\\phi(\\zeta)$，满足 $\\max_{j\\le5}Y^j\\|\\phi^{(j)}\\|_\\infty\\ll\\mathcal A=M_{15}(1+|\\xi|)^{-3}(1+|\\xi'|)^{-3}$，支撑 $\\zeta\\asymp Y$。",
+    "use": "双陪集代表的左上、左下、右下项为 $a\\sqrt r,c\\sqrt r,d\\sqrt r$，行列式给 $rad\\equiv1\\bmod c$，左右平移正好按模 $c$ 遍历单位 $d$。依据 KY §2.2–2.3 与 JEMS 定理 3.5。因 $\\sqrt{\\alpha\\beta}/z=c/C$，迹公式外因子恰为 $C\\sqrt r$。",
+    "test": "两个变换变量分别分部三次，另五次紧盒微分，总阶至多十一。指数相位必须可拆为两个模一因子，不容许额外随 $c$ 变化的字符。",
+    "check": "已纸验",
+    "source": [
+      "round2/mixed-cusp.md",
+      "round2/audit-mixed-cusp.md"
+    ]
+  },
+  {
+    "id": "3.1.2",
+    "title": "双符号 Bessel 变换在零谱参数附近的一致界",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [],
+    "target": "给定支撑 $\\zeta\\asymp Y$ 及 3.1.1 的五阶界，KY JEMS (3.18)–(3.20) 的通常谱与全纯谱变换模长均 $\\ll\\mathcal A(1+|\\log Y|)\\min(1,((1+Y)/(1+R))^4)$，$R=|\\tau|$ 或全纯权。例外参数 $\\tau=\\pm i\\lambda,\\ 0\\le\\lambda\\le7/64$ 时界为 $\\mathcal A(1+|\\log Y|)(1+Y^{-7/32})$ 的常数倍。",
+    "use": "先将测试函数在 $dy/y$ 下与 $e^{-wy}$ 积分，$\\Re w\\ge0$ 时得到 $\\mathcal A\\min(1,(Y|w|)^{-1})$。正号用 $K_{2i\\tau}(\\pm iy)$，负号把 $K$ 积分移至 $\\Im v=\\pi/2$，分别积 $\\cosh v$ 及 $|\\sinh v|$ 所给包络。谱高大时移 Bessel 算子两次。",
+    "test": "小 $y$ 时用阶导数控制 $J_{2\\lambda}-J_{-2\\lambda}$ 除以 $\\sin(\\pi\\lambda)$，$K$ 积分在 $\\log(2/y)$ 分段。大 $y$ 由 Schläfli 公式控制阶导。若留下 $1/\\lambda$ 或把 $Y$ 换成短序列尺度则未达到目标。",
+    "check": "已纸验",
+    "source": [
+      "round2/mixed-cusp.md",
+      "round2/audit-mixed-cusp.md"
+    ]
+  },
+  {
+    "id": "3.1.3",
+    "title": "旧形式恢复与本原层两列的联合界",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "3.1.3.1",
+      "3.1.3.2",
+      "3.1.3.3"
+    ],
+    "old": [
+      79,
+      80
+    ],
+    "target": "按原文 §3 的归一，截到 $R\\ge2$ 的尖点谱，去掉 Bessel 变换后逐形式取两列内积之积的绝对值求和，界为\n\\[\n (xR)^\\epsilon R^2\\|a\\|_2\\sqrt K\\sqrt{1+\\sqrt A/D}\\sqrt{1+VK/D}\n\\]\n的常数倍。Maass 列用 $\\sqrt yK_{i\\tau}(2\\pi |n|y)$ 的系数并除以 $\\cosh(\\pi\\tau)$ 作配对，全纯列用 $\\sqrt{(\\kappa-1)!/(4\\pi)^{\\kappa-1}}\\, n^{-(\\kappa-1)/2}\\psi_F(n)$。",
+    "use": "由 3.1.3.3 对本原级 $d\\mid D$ 与独立膨胀因子 $i,j\\mid D/d$，损失 $(d/D)\\sqrt{ij}$。3.1.3.2 消去第二列的 $\\sqrt j$，再对 3.1.3.1 两式作 Cauchy。除去公共因子后的平方成本\n\\[\n\\frac{d^2 i}{D^2}(1+\\sqrt A/d)(1+VK/(ijd))\n\\le(1+\\sqrt A/D)(1+VK/D)\n\\]\n由四项展开和 $di\\le D,j\\ge1$ 给出。",
+    "test": "须覆盖 $i\\ne j$、$d=D$、负指标的奇偶符号以及可能含坏素数的 $h$。不能把依赖于谱形式的权乘进同一大筛序列。",
+    "check": "已纸验",
+    "source": [
+      "round2/mixed-cusp.md",
+      "round2/audit-mixed-cusp.md"
+    ]
+  },
+  {
+    "id": "3.1.3.1",
+    "title": "同一本原层的单项与短和二次输入",
+    "type": "复用",
+    "grade": "困难",
+    "need": [],
+    "old": [],
+    "target": "令 $w_F$ 为第一 Fourier 系数模方，Maass 时再除以 $\\cosh(\\pi\\tau_F)$。对本原层 $d$、$z\\mid A$、$R\\ge2$，包含例外谱的截断满足 $\\sum_F w_F|\\lambda_F(A/z)|^2\\ll_\\epsilon(xR)^\\epsilon(R^2+\\sqrt A/d)$。对与 $F$ 无关且支撑 $h\\ll VK/(ij)$ 的序列 $D_h$，另有 $\\sum_Fw_F|\\sum_hD_h\\lambda_F(h)|^2\\ll_\\epsilon(xR)^\\epsilon(R^2+VK/(ijd))\\|D\\|_2^2$。",
+    "use": "Pascadi v3 引理 G、H 在无穷尖点给出两式。把非负本原平方嵌入该层全谱。单项有 $(A/z,d)=1$，第二式分二倍区间，不要求 $(h,d)=1$。",
+    "test": "两种归一与全纯权截断按原文 §3 对读。不能把第二式直接用于长指标 $Ah$，那样会改变 $A$ 的幂。",
+    "check": "已纸验",
+    "source": [
+      "round2/mixed-cusp.md",
+      "round2/audit-mixed-cusp.md"
+    ]
+  },
+  {
+    "id": "3.1.3.2",
+    "title": "已有 Hecke 提取与约数范数的实施条件",
+    "type": "复用",
+    "grade": "中等",
+    "need": [],
+    "old": [
+      79,
+      80
+    ],
+    "target": "若 $\\lambda(i)\\lambda(j)=\\sum_{w\\mid(i,j),(w,d)=1}\\lambda(ij/w^2)$ 对所有正指标成立，$(A,d)=1$，则 $\\lambda(Am)=\\sum_{z\\mid(A,m)}\\mu(z)\\lambda(A/z)\\lambda(m/z)$。给 $\\alpha_l=a_{izl},\\beta_v=b_{jv}$，余项的系数 $D_h=\\sum_{(w,d)=1,l'v'=h}\\alpha_{wl'}\\beta_{wv'}$ 支撑 $h\\ll VK/(ijz)$，$\\|D\\|_2\\ll x^{o(1)}\\|a\\|_2\\sqrt{K/j}$。",
+    "use": "#79 在固定 $z$ 前按莫比乌斯求和提取大指标，再在每个 $z$ 上接 #80。对单个 $w$ 先用 $\\tau(h)$ 次 Cauchy，再对 $w$ 用三角不等式与 Cauchy，得到两列的约数加权范数。",
+    "test": "只在有界第二列计 $j$ 倍数的密度。取第一列为单个 $iz$ 倍数的点质量即知不能另省 $1/\\sqrt{iz}$。#79 的 Hecke 关系是前提，来自新形式理论。",
+    "check": "已纸验",
+    "source": [
+      "round2/mixed-cusp.md",
+      "resume2232/community-map.json"
+    ]
+  },
+  {
+    "id": "3.1.3.3",
+    "title": "不同尖点下的膨胀因子置换",
+    "type": "复用",
+    "grade": "困难",
+    "need": [],
+    "old": [],
+    "target": "设 $D$ 平方自由。对本原级 $d\\mid D$ 的归一新形式，其 $D$ 级旧空间正交基可由 $i\\mid D/d$ 的膨胀表示，各系数模长 $\\ll x^{o(1)}\\sqrt{I(d)/I(D)}$，$I(q)=q\\prod_{\\ell\\mid q}(1+1/\\ell)$。$W_r$ 对 $\\ell\\mid r,\\ell\\mid d$ 给原符号，对 $\\ell\\mid r,\\ell\\mid D/d$ 切换膨胀因子中 $\\ell$ 的有无。",
+    "use": "KY JEMS 第 247–248 页及引理 3.7。无穷尖点归一系数变为 $\\sqrt i\\,1_{i\\mid n} R_F(n/i)$。因 $(A,D)=1$，$i\\mid An$ 与 $i\\mid n$ 等价。两列独立展开，逐形式把系数绝对值提到序列之外。",
+    "test": "仅有旧空间 Gram 正定性不推出第二尖点的置换。若假设两列必须共用同一 $i$ 则丢掉交叉项。",
+    "check": "已纸验",
+    "source": [
+      "round2/mixed-cusp.md",
+      "round2/audit-mixed-cusp.md",
+      "publication13/evidence/official-all.json"
+    ]
+  },
+  {
+    "id": "3.1.4",
+    "title": "Eisenstein 列的匹配素数与二次成本",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [],
+    "target": "对任意两个尖点，记 $H\\mid D$ 为其分母在整除性上一致的素数之积，$J=D/H$。取 $m\\ne0,|\\tau|\\le R$。归一化连续列满足 $|\\Phi_{\\mathfrak a\\mathfrak b}(m,1/2+i\\tau)|\\ll_\\epsilon(xR)^\\epsilon (H,m)/\\sqrt{DH}$。由此两列截断总成本 $\\ll_\\epsilon(xR)^\\epsilon R\\|a\\|_2\\sqrt K\\sqrt{VK}/D$。",
+    "use": "由 KY 定理 2.7，从 $J^{-z}\\sum_{H\\mid c,(c,J)=1}S(0,m;c)c^{-2z}$ 起步。$w=2z$，一般 Euler 因子为 $(1-\\ell^{-w})\\sum_{0\\le j\\le v_\\ell(m)}\\ell^{j(1-w)}$，在 $H$ 处减一，在 $J$ 处换一。先提 $1/\\zeta(w)$ 再延拓到 $\\Re w=1$，$\\ell\\mid H,\\ell\\nmid m$ 每个省 $1/\\ell$。",
+    "test": "用 $(A,H)=1$ 和 $\\sum_{n\\asymp V}(H,n)^2\\ll VH\\tau(H)$，故两列范数平方分别至多次幂乘 $V/D,K/D$。尖点数为约数级，零谱参数取连续极限，两种符号相同。",
+    "check": "已纸验",
+    "source": [
+      "round2/mixed-cusp.md",
+      "round2/audit-mixed-cusp.md"
+    ]
+  },
+  {
+    "id": "3.2",
+    "title": "整数移动剩余类的双线性差",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "3.2.1",
+      "3.2.2",
+      "3.2.3",
+      "3.2.4"
+    ],
+    "old": [
+      76,
+      77,
+      78
+    ],
+    "target": "任取正整数 $A\\asymp x$。在 $.14868\\le t\\le.156,\\ .500001\\le d\\le.547,\\ .5-t/2-.00002\\le p\\le.438$，要求 $(qs,A)=1,\\ P^-(n)\\ge x^{.0676}$，允许 $|\\gamma_q|\\le\\tau(q)^{C_0}$。对任意固定 $B_0,D_0>0$ 及导子不超过 $L^{B_0}$ 的本原非主特征，设 $\\sum_n\\alpha_n\\chi(n)\\ll_{B_0,D_0}P L^{-D_0}$。则对每个固定 $C_1>0$，\n\\[\n\\left|\\sum_{q,s,n,m}\\gamma_q\\nu_s\\alpha_n\\beta_m\n \\left(1_{qs\\mid mn-A}-\\frac{1_{(mn,qs)=1}}{\\varphi(qs)}\\right)\\right|\\ll_{C_1}xL^{-C_1}.\n\\]",
+    "use": "3.2.1 处理真正主特征，3.2.2 和 3.2.3 转化成 3.2.4 的谱平方。两次开方后非中心项仍省正幂，导子小的部分限制了总节省。",
+    "test": "额外短因子可收入 $\\gamma_q$，不能使其依赖 $s$。要求 $\\alpha$ 的条件对实际区间截断成立，不能从任意有界列推出。",
+    "check": "已纸验",
+    "source": [
+      "round2/moving-dispersion.md",
+      "round2/audit-moving-dispersion.md",
+      "round2/mixed-cusp.md",
+      "round2/moving-budget.md"
+    ]
+  },
+  {
+    "id": "3.2.1",
+    "title": "中心项在复合模数及小导子处的还原",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      41,
+      63
+    ],
+    "target": "截掉 $|\\gamma_q|>L^B$ 并归一之后，记 $\\Delta_q$ 为 3.2 的内层差改成模 $q$，$B_s=1_{(n,s)=1}(1_{qs\\mid mn-A}-1_{q\\mid mn-A}/s)$。原和等于 $B_s$ 的相同加权和加上 $(\\sum_s\\nu_s/s)\\sum_q\\gamma_q\\Delta_q+O(x^{1-t+o(1)})$。其中 $\\sum_q\\gamma_q\\Delta_q\\ll_C xL^{-C}$ 对任意固定 $C$ 成立。",
+    "use": "截断损失由 $\\sum|\\cdot|\\ll x\\tau(qs)/(qs)$ 的单模估计及调和约数矩给 $xL^{-B+O_{C_0}(1)}$。$s\\mid q$ 时两中心精确相同，否则按 $s\\mid mn$ 分开，单位密度差为 $1/(s(s-1)\\varphi(q))$。分解 $q=bd'$，非主特征由导子 $d'>1$ 诱导，保留 $(n,b)=(m,b)=1$。",
+    "test": "小导子中去掉 $(n,b)=1$ 只损失 $O(Px^{-.0676}L)$，再用已假设的特征和界。大导子 $d'\\asymp U$ 在每个固定 $b$ 上用本原乘法大筛得到 $O(\\sqrt{PM(P+U^2)(M+U^2)}/U)$，另容许对数。用 $U\\ll x^{.39832}$ 和 $\\sum1/\\varphi(b)\\ll L^2$ 合并。不设 $(b,d')=1$。",
+    "check": "已纸验",
+    "source": [
+      "round2/moving-dispersion.md",
+      "round2/audit-moving-dispersion.md",
+      "publication13/evidence/official-all.json"
+    ]
+  },
+  {
+    "id": "3.2.2",
+    "title": "辅助素数、第一次平方与外层计数",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "3.2.2.1",
+      "3.2.2.2"
+    ],
+    "old": [
+      76
+    ],
+    "target": "每个 $P$ 盒仅选一个 $(e,A)=1$ 的素数 $e\\asymp E=Px^{-.401}$，去掉 $e\\mid q$ 和 $n\\mid A$。对剩余 $B_s$ 和作 Cauchy，外层代价 $QME$，第一平方目标 $X_1=MP^2/(QE)$。光滑扩大后的平方 $\\mathcal X$ 满足\n\\[\n\\mathcal X\\ll x^{o(1)}\n\\left(PM+X_1/T+\\frac M{QT^2}(P^2T/E)^{1/2}\\sup_\\xi Z^{1/2}\\right)+O(x^{-10}),\n\\]\n其中 $Z$ 如 3.2.3。",
+    "use": "先删 $e\\mid q$，单模估计给 $x^{1+o(1)}/E$。删 $n\\mid A$ 只损失 $x^{o(1)}(M+QT)$，避免扩大后出现 $mn=A$。按 $q,m,n\\bmod e$ 作第一次平方，相同 $n$ 用 $|mn-A|$ 约数界。其余满足 $n-y=qef$，$F<x^{.0676}$ 且 $(ny,qe)=1$ 保证 $(n,y)=1$。若 $i=s$，双命中要求 $s\\mid f$，其余三项合计 $\\ll X_1/T$。",
+    "test": "在第二次 Cauchy 之前先数 $n\\equiv y\\bmod e$，$f$ 只取 $(n-y)/e$ 的有符号约数，故成本 $x^{o(1)}P^2T/E$，没有 $F$。$QME X_1=(PM)^2$。只在第二次平方为非负后才自由放大 $f$。",
+    "check": "已纸验",
+    "source": [
+      "round2/moving-dispersion.md",
+      "round2/audit-moving-dispersion.md",
+      "round2/moving-budget.md"
+    ]
+  },
+  {
+    "id": "3.2.2.1",
+    "title": "整数分支沿用双中心全频变换",
+    "type": "复用",
+    "grade": "中等",
+    "need": [],
+    "old": [
+      76
+    ],
+    "target": "对正 $q,i,s,n,y$，$(i,s)=(n,y)=(n,qi)=(y,qs)=1,\\ n-y=q\\delta$。令 $Xyi\\equiv A\\delta\\bmod ns$。则 $\\mu=(A+qiX)/n$ 为两重命中的唯一类代表模 $qis$，两中心之积对 $m\\bmod qis$ 的正号未归一化 Fourier 和在 $i\\mid h$ 或 $s\\mid h$ 时为零，否则为 $e_{ns}(hX)e_{qisn}(hA)$。",
+    "use": "这里以 #76 的原题接口为复用项，其快照仍开放。独立纸证是先将第一式乘 $q$，得 $y(A+qiX)\\equiv An\\bmod qns$。由 $(y,n)=1$ 得整除，再约去 $n$ 得第二命中。两模数最小公倍数是 $qis$。展开两中心，在解类上分别有 $1,s,i,is$ 个代表，字符和归一后给 $(1-1_{s\\mid h})(1-1_{i\\mid h})e_{qis}(h\\mu)$。",
+    "test": "实际代入 $\\delta=ef$，允许 $is\\mid q$，频率零也消去。此处没有 $b$ 分母和额外行条件。不能依此认定平台题已解。",
+    "check": "已纸验",
+    "source": [
+      "resume2232/community-map.json",
+      "round2/moving-dispersion.md"
+    ]
+  },
+  {
+    "id": "3.2.2.2",
+    "title": "移动实相位的统一 Fourier 分离",
+    "type": "工具",
+    "grade": "中等",
+    "need": [],
+    "old": [],
+    "target": "对固定光滑紧支撑 $U$，$z=q/Q,\\ v=n/P,\\ w=i/T,\\ w'=s/T,\\ y_0=h/H_0$，在前四变量的正紧盒乘固定光滑截断。对任意有界 $\\kappa$，函数\n\\[\n (zww')^{-1}\\widehat U(y_0/(zww'))e(\\kappa y_0/(zww'v))\n\\]\n的五变量 Fourier 变换有一致 $L^1$ 界。双斜率分支 $\\kappa=A/(bMP)$ 可将归一斜率 $a/B,b/B$ 同时列为光滑变量。",
+    "use": "每阶偏导对 $y_0$ 至多引入固定多项式，Schwartz 衰减控制所有所需积分。对每个频率变量分部两次即得乘积可积包络。故 $h,i$ 的系数可以独立于 $q,n,y,f$。整数分支取 $\\kappa=A/(MP)$，真实相位可为常量级，不能换成一。",
+    "test": "取最小整数 $Y_0\\ge1$ 使 $\\sup_{|z|>Y_0}|z^2\\widehat U(z)|\\le x^{-30}$。Schwartz 衰减给 $Y_0=x^{o(1)}$。标准支撑取 $H=20H_0Y_0$，放大支撑时相应增大常数。单中心非零频用 $M/(QT)\\gg x^\\epsilon$。第二次变换同理截断。不得对极小差 $(n-y)/(ef)$ 求导。",
+    "check": "已纸验",
+    "source": [
+      "round2/moving-dispersion.md",
+      "round2/pair-dispersion-corrected.md",
+      "round2/pair-dispersion-weight.md"
+    ]
+  },
+  {
+    "id": "3.2.3",
+    "title": "第二平方的准确模数、符号与层差",
+    "type": "组合",
+    "grade": "中等",
+    "need": [
+      "3.2.3.1"
+    ],
+    "old": [
+      77
+    ],
+    "target": "固定 $|\\xi(h,i)|\\le1$。$Z$ 为对 $s,f,n,y$ 的和，权 $\\Psi_1(n/P)\\Psi_2(y/P)$ 为固定非负光滑上包络，$(s,Ae)=1,\\ n\\equiv y\\bmod e,\\ (n,e)=1,\\ (y,ns)=1$。被加项为 $|\\sum_{i,h,(i,Aesn)=1}\\xi(h,i)e_{ns}(Ahef\\,\\overline{yi})|^2$。令 $C=PT$。展开后每个 $\\Delta\\ne0$ 的 $y,n$ 和等于\n\\[\n\\frac P{eC}\\sum_{k\\in\\mathbb Z}e_e(k\\bar s)\n \\left(\\sum_{s\\mid c,(c,r_0)=1}-\\sum_{se\\mid c,(c,r_0)=1}\\right)\n \\frac Cc\\Psi_1(c/(sP))\\widehat\\Psi_2(kP/(ec)) S(Af\\Delta\\bar r_0,k;c).\n\\]",
+    "use": "先在 $c=ns$ 且 $(c,e)=1$ 的支撑应用 3.2.3.1，再把右边相同的表达式延拓到 $e\\mid c$，两次求和在新增处抵消。$|k|\\le ET x^{o(1)}$ 外的尾可忽略。",
+    "test": "扩张不能新增 $(n,s)=1$ 或 $(y,i)=1$ 条件。检验 $k$ 取负值、$f\\Delta$ 非单位、$i=i'$ 非零差及 $e\\mid c$ 延拓处的相消。",
+    "check": "已纸验",
+    "source": [
+      "round2/moving-dispersion.md",
+      "round2/audit-moving-dispersion.md"
+    ]
+  },
+  {
+    "id": "3.2.3.1",
+    "title": "第二轮完整剩余类的未平移版本",
+    "type": "复用",
+    "grade": "中等",
+    "need": [],
+    "old": [
+      77
+    ],
+    "target": "设 $c=ns,\\ (eii',c)=1$。对任意整数 $A,f,h,h',k$，有\n\\[\n\\sum_{\\substack{y\\bmod ec,\\ y\\equiv n\\bmod e\\\\(y,c)=1}}\n e_c(Aef(h\\overline{iy}-h'\\overline{i'y}))e_{ec}(ky)\n =e_e(k\\bar s)S(Af\\Delta\\bar r_0,k;c).\n\\]",
+    "use": "#77 正是此式，用 $y\\equiv ev\\bmod c$ 将双逆项中的 $e$ 消去，CRT 剩余相位与 $n$ 无关。",
+    "test": "允许 $e=1$。双斜率需先改动支撑和相位，见 3.3.2。",
+    "check": "已纸验",
+    "source": [
+      "resume2232/community-map.json",
+      "round2/moving-dispersion.md"
+    ]
+  },
+  {
+    "id": "3.2.4",
+    "title": "两条谱长度和全层净节省",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "3.1",
+      "3.2.3",
+      "3.2.4.1"
+    ],
+    "old": [
+      78
+    ],
+    "target": "对 3.2.3 的 $Z$，令 $Z_0=P^2T^3/E,\\ \\epsilon_e=p-.401,\\ B_*=(2p+t-1)_+$。依次取 $\\Delta=0$、$k=0$ 且 $\\Delta\\ne0$、互异素数非零频平方、重复素数非零频平方，相对 $Z_0$ 的四个幂次上界为\n\\[\n2p+t-\\epsilon_e-1,\\quad 2p+d+2t-\\epsilon_e-2,\\quad\np+d+3t-1.5+B_*+\\vartheta(1-p-d),\\quad 2p+2d+2t-2.5+B_*.\n\\]\n故任取 $0<\\eta<.005$ 有 $Z\\ll_\\eta Z_0x^{-\\eta}$。",
+    "use": "零行列式按原平方计得 $FH/T$。零频对固定 $m_0=Af\\Delta$ 先用 $(m_0,sn)\\le(m_0,s)(m_0,n)$，再对 $s$ 求和，得 $FH^2/(PT)$。非零频取 $K_0=ET,\\ V_0=FHT,\\ V_1=FH$。M 的 $r=r_0,\\ u=s$ 或 $se$，$AV_iK_0\\asymp C^2 r_0$。",
+    "test": "整数脚本逐角给 $-1/200,-151/500,-3/256,-93/500$。后两数先开方再与前两项比较。若不在零频对 $s$ 求和，只能用 $FH^2/P$，仍有 $-.146$ 的余量。",
+    "check": "已试算",
+    "source": [
+      "round2/mixed-cusp.md",
+      "round2/audit-mixed-cusp.md",
+      "round2/moving-budget.md",
+      "community-hour/3-check.py"
+    ]
+  },
+  {
+    "id": "3.2.4.1",
+    "title": "碰撞计数从单乘子转到带斜率差的乘子",
+    "type": "工具",
+    "grade": "中等",
+    "need": [],
+    "old": [
+      78
+    ],
+    "target": "设 $2H<\\min(i,i')$。按 $V\\asymp|gf\\Delta|\\ge1$ 合并单位界系数，$g=1$ 或 $0<|g|\\ll R$，前者取 $R=1$。对每个 $r_0,s$ 只合并原标签 $g,f,h,h',i,i'$，则互异、重复两种情形的 $\\sum_{r_0,s}\\|a\\|_2^2$ 分别至多 $x^{o(1)}T^3\\min(RFH^2,V)$ 和 $x^{o(1)}T^2H^2\\min(RFH,V)$。",
+    "use": "#78 给 $g=1$ 的有符号乘子纤维界。一般先按 $gf$ 合并，非零乘积有至多两倍约数个有符号拆法。素数互异时模 $i,i'$ 分别还原 $h,h'$，顺序至多两种。重复时一个差至多对应 $2H$ 对。再取支持长度和总输入数两个界中较小者。",
+    "test": "不能给重复项使用互异项的单射。$\\Delta=0$ 当且仅当 $i=i',h=h'$，需在应用有符号约数界前另计。",
+    "check": "已纸验",
+    "source": [
+      "round2/mixed-cusp.md",
+      "round2/pair-dispersion-corrected.md",
+      "resume2232/community-map.json"
+    ]
+  },
+  {
+    "id": "3.3",
+    "title": "修复分母后的双斜率色散",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "3.3.3",
+      "3.3.4",
+      "3.3.5"
+    ],
+    "old": [
+      76,
+      77
+    ],
+    "target": "取 $(ab,N)=1,\\ A=N(b-a),\\ a\\mid q,\\ (qs,bA)=1,\\ P^-(n)\\ge x^{.02}$。令\n\\[\n D_{a,b}=\\sum_{q,s,n,m}\\gamma_q\\lambda_s\\alpha_n\\beta_m\n (1_{qs\\mid bnm-A}-s^{-1}1_{q\\mid bnm-A}).\n\\]\n以下每档都有 $\\delta>0$。固定斜率时 $|D_{a,b}|\\ll x^{1-\\delta}/a$，两组分组时 $\\sum_{a,b}|D_{a,b}|\\ll x^{1-\\delta} B$。固定时各列可随斜率对变化，分组时每个 $b$ 需共用同一个 $\\lambda_s$，包括零延拓后的支撑，且 $(s,N)=1$。",
+    "use": "固定斜率保留 $a\\mid n-y$。分组时将 $g=b-a$ 放到首列并保留每个 $b$，数组可在第一轮 Cauchy 前吸收斜率对的符号。两法分别用 3.3.3 的第一次平方、3.3.4 的第二次平方及 3.3.5 的谱界。",
+    "test": "固定档 $u\\in[.149,.150]$。分组档下界 $u_0>0$ 任取固定值，节省可依赖它。不得把分组结论改为对每一对都省相同幂。",
+    "check": "已试算",
+    "source": [
+      "round2/pair-dispersion-corrected.md",
+      "round2/audit-pair-dispersion-corrected.md",
+      "community-hour/3-check.py"
+    ]
+  },
+  {
+    "id": "3.3.1",
+    "title": "分母与附加行除数共存的四同余提升",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      76
+    ],
+    "target": "正整数 $a,b,D,j,i,s,n,y$，整数 $N,f,l$。令 $q'=aD,\\ q=q'j,\\ c=bns,\\ A=N(b-a),\\ n-y=qf,\\ sl\\equiv1\\bmod b,\\ z=y-nsl$。设\n\\[\n(i,s)=(b,qis)=(j,Dis)=(n,y)=(n,qi)=(y,qs)=(f,b)=1.\n\\]\n可解 $ziU\\equiv Af\\bmod c,\\ cDiV\\equiv N\\bmod j$。任意一对解给整数\n\\[\n\\mu=\\frac{A+qiU+q'icV}{bn}.\n\\]\n这里 $x$ 为整数未知量。同时满足 $nx\\equiv yx\\equiv N\\bmod aj,\\ bnx\\equiv A\\bmod q'i,\\ byx\\equiv A\\bmod q's$ 的 $x$ 恰为 $\\mu\\bmod qis$。",
+    "use": "$z\\bmod ns$ 等于 $y$，$z\\bmod b$ 等于 $-qf$，故 $zi$ 为单位。$cDi$ 亦在模 $j$ 下可逆。写 $X=jU+cV,\\ T_*=A+q'iX$。由 $zT_*\\equiv An(1-sl)\\bmod q'c$ 可约 $z$ 得 $bn\\mid T_*$。加回 $nslT_*$ 给 $yT_*\\equiv An\\bmod q'ns$，约 $n$ 即得第二斜率。$b(n\\mu-N)=a(DiX-N)$ 给行条件。任意两解之差被 $q'i,q's,aj$ 整除，其最小公倍数为 $qis$。",
+    "test": "本地提案同号。共 13,336 个合法组合，含 $b^2\\mid n$ 的 426 个、$is\\mid D$ 的 2,370 个、$(j,A)>1$ 的 5,250 个。另验 2,528 个 $b\\mid f$ 的拒绝情形。#76 对 $bn,by$ 要求互素，$b>1$ 时直接代入必失败。",
+    "check": "已试算",
+    "source": [
+      "round2/pair-dispersion-corrected.md",
+      "round2/pair-dispersion-weight.md",
+      "round2/audit-pair-dispersion-weight.md",
+      "resume2232/community-map.json",
+      "community-hour/3-check.py",
+      "community-hour/proposals/3.json"
+    ]
+  },
+  {
+    "id": "3.3.2",
+    "title": "平移单位类的任意权字符传输",
+    "type": "工具",
+    "grade": "中等",
+    "need": [],
+    "old": [
+      77
+    ],
+    "target": "正整数 $J,b,n,s$，$c=bns,\\ (J,c)=(b,s)=1$，$sl\\equiv1\\bmod b$。任意 $k\\in\\mathbb Z$、复权 $W$，方括号为最小非负剩余，$z=y-nsl$。则\n\\[\n\\sum_{\\substack{y\\bmod Jc,\\ y\\equiv n\\bmod J\\\\ (z,c)=1}}\n W([z]_c)e_{Jc}(ky)\n =e_{Jb}(k\\bar s)\\sum_{v\\bmod c}^{*}W([Jv]_c)e_c(kv).\n\\]",
+    "use": "取 $u_*$ 为 $s$ 模 $Jb$ 的逆元。$y\\equiv Jv+nsu_*\\bmod Jc$ 双射到所需的 $y$ 类，因为 $(y-nsu_*)/J$ 唯一确定 $v\\bmod c$，且 $u_*-l$ 为 $b$ 的倍数，故 $z\\equiv Jv\\bmod c$。指数拆开即得。取单位上 $W(v)=e_c(Af\\Delta\\overline{r_0v})$ 给出 $e_{Jb}(k\\bar s)S(Af\\Delta\\overline{Jr_0},k;c)$。",
+    "test": "本地提案同号。整数检查遍历 215,932 个单位类，逐项核清相位分母，故覆盖所有正负频率。$J=1$ 仍保留 $e_b(k\\bar s)$。#77 处理未平移双逆权，不能直接把 $z$ 当 $y$。",
+    "check": "已试算",
+    "source": [
+      "round2/pair-dispersion-corrected.md",
+      "round2/audit-pair-dispersion-corrected.md",
+      "resume2232/community-map.json",
+      "community-hour/3-check.py",
+      "community-hour/proposals/3.json"
+    ]
+  },
+  {
+    "id": "3.3.3",
+    "title": "第一次平方中保留基模与删除坏差商",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "3.3.1",
+      "3.2.2.2"
+    ],
+    "old": [
+      76
+    ],
+    "target": "取 3.3 的盒并令 $j=1,D=q/a$，或取 3.4 的盒在 3.4.1 的清理条件下用 $q=aDj$。将 $n$ 的 $(n,s)=1$ 放进中心。第一次 Cauchy 的代价及平方目标分别为固定 $(QM/a,MP^2/(aQ))$、分组 $(BQM,BMP^2/Q)$，允许次幂因子。$n=y$、$b\\mid f$ 的非零差、$i=s$ 三项相对目标分别至多 $x^{o(1)}Q/P,x^{o(1)}/b,x^{o(1)}/T$。余项只保留 3.3.1 给出的双命中非零频。",
+    "use": "先按 $D,j,m$ 及必要的斜率作平方。共同的基模类为单位，迫使 $n-y=qf$。因 $b\\nmid A$，$bnm-A\\ne0$，可用约数界计单个 $n$。非零差 $|f|\\ll P/Q<P^-(n)$ 令 $(n,y)=1$。每个 $q$ 中 $b\\mid f$ 的非零差至多 $O(P^2/(bQ))$ 对，乘 $O(M/Q)$ 个 $m$ 即可。等素数双命中要求 $s\\mid f$。其余用 $M/(QT)\\gg x^\\epsilon$ 和 3.2.2.2。",
+    "test": "插入 $(n,s)=1$ 仅伤中心，逐 $D,j,s$ 代价 $O(s^{-1}(P/s+1)(M/Q+1))$。先删 $b\\mid f$，保留 $b\\mid n$ 或 $b\\mid y$ 的行。若 $j>1$ 不能把 $q'$ 全改为 $q$ 并沿用剩余类 $A$。",
+    "check": "已纸验",
+    "source": [
+      "round2/pair-dispersion-corrected.md",
+      "round2/audit-pair-dispersion-corrected.md",
+      "round2/pair-dispersion-weight.md",
+      "round2/audit-pair-dispersion-weight.md"
+    ]
+  },
+  {
+    "id": "3.3.4",
+    "title": "在非负平方上拆行相位并固定第二斜率",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "3.3.2",
+      "3.3.3"
+    ],
+    "old": [
+      77
+    ],
+    "target": "固定时 $J=a$，分组时 $J=1$。第二次 Cauchy 之前的外项数及相应平方目标 $Z_*$ 分别为固定 $(P^2T/a,P^2T^3/a)$、分组 $(BP^2T,BP^2T^3)$，许次幂因子。若 $j\\asymp x^\\ell$，第二平方可用 $O(x^{2\\ell})$ 个无附加字符的平方控制。每个平方对 $f,s,n,y$ 光滑扩张，保留 $y\\equiv n\\bmod J,(n,J)=1,(z,c)=1$。双逆交叉项在 $y$ 上变为\n\\[\n\\frac P{Jc}\\sum_{k\\in\\mathbb Z}\\widehat\\Psi_2(kP/(Jc))e_{Jb}(k\\bar s)\n S(Af\\Delta\\overline{Jr_0},k;c),\\qquad (Jr_0,c)=1,\\quad c=bns .\n\\]",
+    "use": "给定非零差，$D,j,f$ 至多有约数级选择。外层 Cauchy 后才按 $(j,l_*)$ 分组，其中 $l_*\\equiv N\\overline{cD}\\bmod j$，把 $e_j(hl_*\\bar i)$ 放入 $\\xi(h,i)$，再去掉定义 $l_*$ 的条件。给定 $j,n,y,f,a$，原 $D$ 唯一，故最多付 $\\sum_{j\\asymp x^\\ell} j$。固定时保留 $(i,bAsn)=1,i\\ne a$。分组时保持每个 $b$，放宽 $0<|g|=|b-a|\\le2B$，$A=Ng$，因 $i,s>2B$，只需 $(i,Nsn)=1$。",
+    "test": "实相位的斜率部分先按 3.2.2.2 分离。$g$ 放进首列需要共用 $\\lambda_i$。保留 $b$ 后才可将 $e_{Jb}(k\\bar s)$ 置于第二列，不能让它依赖变化的 $c$。",
+    "check": "已纸验",
+    "source": [
+      "round2/pair-dispersion-corrected.md",
+      "round2/pair-dispersion-weight.md",
+      "round2/audit-pair-dispersion-weight.md"
+    ]
+  },
+  {
+    "id": "3.3.5",
+    "title": "统一频段和附加行因子的谱成本",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "3.1",
+      "3.2.4.1",
+      "3.3.4"
+    ],
+    "old": [
+      78
+    ],
+    "target": "令 $\\rho=0$ 为固定、$\\rho=1$ 为分组，$f_*=p-d+t,\\ h_*=p+d+t-1,\\ m_*=2p+t+\\rho u-1$。$U_i=(.5-(3-i)t-(3-\\rho)u/2)_+$，\n$D_0=p+d+6t-2+(3-\\rho)u,\\ D_1=2p+2d+4t-3+(3-\\rho)u$。相对 $Z_*$ 的两种零项和两种非零项平方的指数分别至多\n\\[\n\\begin{array}{ll}\n m_*+2\\ell,&\\rho u+f_*+2h_*-p+2\\ell,\\\\\n D_0+U_0+(1-\\rho)\\vartheta u+\\max(\\vartheta(1-p-d),m_*)+4\\ell,&\n D_1+U_1+(1-\\rho)\\vartheta u+(m_*)_++4\\ell .\n\\end{array}\n\\]",
+    "use": "令 $C=BPT,\\ K_0=JBT,\\ R=B^\\rho,\\ V_i=RFHT^{1-i}$。在 M 取 $r=Jr_0,\\ u_{\\rm sp}=bs$。固定时用 $A_{\\rm sp}=|A|,\\ |f\\Delta|$，分组时用 $A_{\\rm sp}=N,\\ |gf\\Delta|$。符号分开。$C^2r/(A_{\\rm sp}V_iK_0)$ 分别可比 $B/|b-a|$ 和一。零项由 $RFH/T$ 与 $RFH^2/P$ 再计行因子。",
+    "test": "角点脚本先检查 $0<f_*<.02$ 或 $.04$、$0<h_*<t,\\ \\ell<t$，再对四个分段仿射凸函数逐角取最大。$d=d_0+\\ell$ 在取角前代入。表中后两列已平方，行因子损失是 $4\\ell$。",
+    "check": "已试算",
+    "source": [
+      "round2/pair-dispersion-corrected.md",
+      "round2/audit-pair-dispersion-corrected.md",
+      "round2/pair-dispersion-weight.md",
+      "round2/audit-pair-dispersion-weight.md",
+      "community-hour/3-check.py"
+    ]
+  },
+  {
+    "id": "3.4",
+    "title": "实际行权下的单边已展开检验",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "3.4.1",
+      "3.4.2",
+      "3.4.3",
+      "3.4.4",
+      "3.3.5"
+    ],
+    "old": [
+      32,
+      41
+    ],
+    "target": "对所有整数行 $r\\ge1$，设 $u_r=\\log_x(x/r),\\ \\mathcal P_r=(x/(2r),x/r]\\cap\\mathbb P,\\ m_r=|\\mathcal P_r|$，略去空行。取有序互异 $a,b\\in\\mathcal P_r,\\ v=N-ar,\\ w=N-br$。要求 $D\\asymp x^{d_0-u-t},\\ P^-(n),P^-(m),P^-(D)\\ge x^{.04}$。盒中序列按 3.3 的斜率依赖规则，$\\gamma$ 此时以 $D$ 为变量。取\n\\[\n\\mathcal E(H)=\\sum_r\\frac{H(r)}{m_r}\n\\sum_{a\\ne b\\in\\mathcal P_r}\\frac{\\log v}{S_N}\n\\sum_{nm=v}\\alpha_n\\beta_m\n\\sum_{D,s}\\gamma_D\\lambda_s(1_{Ds\\mid w}-1_{D\\mid w}/s).\n\\]\n可合并 $O(L^{C_1})$ 个盒，原始六元组在盒间重叠数一致有界，界与阻尼无关。分组 Selberg 行权满足 $|\\mathcal E(H)|\\ll_k x^{1-\\delta_k}$，固定 Jordan 行权满足 $\\limsup_{N\\to\\infty,\\ 2\\mid N}|\\mathcal E(H)|/\\Pi\\ll(1+\\sigma)^{20}e^{-.0005\\sigma}$。",
+    "use": "3.4.1 化到附加行条件，3.4.2 分开不能简单抹去的阶梯形分母，3.4.3 提供短除数，3.3.5 控制其全部代价。只有未截断 Jordan 结论再需 3.4.4。",
+    "test": "第一行每个带号 $k\\ge2$ 固定。第二行先固定充分大的 $\\sigma$，再让 $N$ 趋于无穷，不允许 $\\sigma$ 随 $N$ 增长。只有第一边有 $\\log v/S_N$。#32 和 #41 均不含第二边的条件中心。",
+    "check": "已纸验",
+    "source": [
+      "round2/pair-dispersion-weight.md",
+      "round2/audit-pair-dispersion-weight.md",
+      "round2/scale-pairs.md",
+      "round2/jordan-first-pairs.md"
+    ]
+  },
+  {
+    "id": "3.4.1",
+    "title": "由真实行变为模数重叠的两组命中",
+    "type": "工具",
+    "grade": "中等",
+    "need": [],
+    "old": [],
+    "target": "在 $u_r\\ge\\eta>0$ 固定、行算术因子为 $\\sum_{j\\mid r,\\ j\\le x^\\tau}\\omega_j,\\ |\\omega_j|\\le\\tau_{\\rm div}(j)^{C_0}$ 且 $\\tau_{\\rm div}$ 表示约数个数时，可在总量 $x^{1-\\delta_\\eta}$ 误差内插入 $(ab,N)=(nm,N)=(aDs,bA)=(j,abNDs)=1,\\ s\\ne a$。真正命中化为 $v\\equiv N\\bmod aj,\\ bv\\equiv A\\bmod aDs$。中心去掉最后的 $s$，保留 $1/s$。$j\\asymp x^\\ell$ 时取 $d=d_0+\\ell$。",
+    "use": "$bv-A=aw$ 给出严格等价，即使 $a\\mid D$。每盒有 $O_\\eta(1)$ 个斜率素数整除 $N$，每对至多 $O(x/B)$ 行。若 $v$ 与 $N$ 或 $Ds$ 与 $A$ 在命中时有共同大素数，后者也整除 $v$，逐个得到一条 $r$ 的剩余类，费用 $O(x/(a\\ell')+1)$，$\\ell'\\ge x^{.04}$。$b\\mid w$ 不可能。",
+    "test": "$s=a$ 的命中固定 $r\\bmod a$，中心处异常 $s\\mid abA$ 只损失 $x^{o(1)}/T$。$j$ 与斜率不互素则 $a\\mid r$ 或 $b\\mid r$，与 $N,D$ 互素由前面条件推出。$s>x^\\tau$。不加 $(j,A)=1$。",
+    "check": "已纸验",
+    "source": [
+      "round2/pair-dispersion-weight.md",
+      "round2/audit-pair-dispersion-weight.md"
+    ]
+  },
+  {
+    "id": "3.4.2",
+    "title": "阶梯分母与两个移动素数区间的共同 Fourier 包络",
+    "type": "工具",
+    "grade": "中等",
+    "need": [],
+    "old": [],
+    "target": "在 $u_r\\ge\\eta>0$ 固定时，对每个斜率对将两素数区间指示、行区间、$1/m_r$、$\\log v/S_N$ 和有界单调行因子相乘。作为整数 $v$ 上的函数，它可在 $\\log(v/x)$ 上精确展开，模长包络为 $O_\\eta(L^3/B)\\min(1,|h|^{-1},x/h^2)$，零频取第一项。总和 $O_\\eta(L^4/B)$。",
+    "use": "两计数端点各单调，$m_r$ 变差 $O(B)$，素数定理给 $m_r\\gg B/L$，故倒数变差 $O(L^2/B)$。按相邻整数的对数中点延拓为阶梯函数，用半径 $c_0/x$ 的核平滑，离散值保持不变。二阶导的积分至多原变差乘 $O(x)$，给三档包络。",
+    "test": "固定周期上 $v=nm$ 的每个频率分成 $n,m$ 的两个单位权，斜率标量吸收入 $\\alpha_n$。共用的 $\\lambda_s$ 不得变化。固定档对 $O(B^2)$ 个斜率求和，分组档整体乘该包络，两者都回到 $x$ 的基准。",
+    "check": "已纸验",
+    "source": [
+      "round2/pair-dispersion-weight.md",
+      "round2/audit-pair-dispersion-weight.md"
+    ]
+  },
+  {
+    "id": "3.4.3",
+    "title": "两种具体权代入短除数接口",
+    "type": "复用",
+    "grade": "中等",
+    "need": [],
+    "old": [
+      39,
+      66
+    ],
+    "target": "写 $R=x^{\\beta/2}, G(R)=\\sum_{d\\le R}\\mu(d)^2/\\varphi(d), c_d(r)=\\sum_{e\\mid(d,r)}e\\mu(d/e)$。$W_k=(\\sum_{d\\le R}\\mu(d)c_d(r)/(\\varphi(d)G(R)))^2$ 可展开为 $j\\mid r,\\ j\\le x^\\beta$ 的平方自由系数，绝对值 $\\le3^{\\omega(j)}$。Jordan 算术因子可用 $\\omega_j=\\mu(j)e^{-\\sigma\\log_x j}\\chi(\\log_x j)$ 截断，光滑 $\\chi$ 在 $[0,.0015]$ 为一，在 $.003$ 后为零，取值在 $[0,1]$。",
+    "use": "Selberg 线性系数绝对值由 $(e/\\varphi(e))\\sum_{d\\le R/e,(d,e)=1}\\mu^2(d)/\\varphi(d)\\le G(R)$ 给出，因为 $de'$ 对各 $e'\\mid e$ 互不重复。平方按最小公倍数合并。Jordan 由有限乘积展开。",
+    "test": "$\\beta\\le.0207875,\\ 2\\beta\\le.041575$。第零和第一带不适用。#39、#66 仅比较上筛接口，具体半径和合并后的权在所引本地纸稿。",
+    "check": "已纸验",
+    "source": [
+      "round2/audit-pair-dispersion-weight.md",
+      "round2/ford-variance.md",
+      "round2/scale-pairs.md",
+      "round2/jordan-first-pairs.md",
+      "resume2232/community-map.json"
+    ]
+  },
+  {
+    "id": "3.4.4",
+    "title": "单对数检验的短行及 Jordan 截断余量",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [],
+    "target": "沿 3.4 的固定档，对 $0<\\eta<.01$ 固定，$0<u_r\\le\\eta$ 的原检验绝对贡献除以 $\\Pi$ 后 $\\ll\\sigma(1+\\sigma)(\\eta+1/L)$。$u_r>\\eta$ 时 3.4.3 的截断余量在同一基准下 $\\ll \\eta^{-2}(1+\\sigma)^{20}e^{-.0015\\sigma}$。",
+    "use": "粗糙性与重叠数使 $n,m,D,s$ 的绝对成本至多常数乘 $1_{P^-(v)\\ge x^{.04}}$，中心的 $\\sum1/s$ 在整段素数区间仍有界。先对 $b$ 求和消去 $m_r$。再对 $y=ar$ 应用下列两根上筛，第一段取 $e=a$ 并用 $1-e^{-\\sigma u_r}\\le\\sigma\\log(2a)/L$。",
+    "test": "取 $\\eta=e^{-.0005\\sigma}$ 后两项都有所需指数。再乘一个未经控制的对数、删去粗糙性或让盒重叠随 $\\sigma$ 增长都会破坏该转移。只声明这一种检验，不声称已证真正素数对。",
+    "check": "已纸验",
+    "source": [
+      "round2/pair-dispersion-weight.md",
+      "round2/audit-pair-dispersion-weight.md",
+      "round2/ford-compact.md"
+    ]
+  },
+  {
+    "id": "3.5",
+    "title": "独立试题　超出已校正盒的分组估计",
+    "type": "开放",
+    "grade": "研究级",
+    "need": [],
+    "old": [],
+    "target": "只取 3.3 的宽分组定义及共用 $\\lambda_s$ 规则，在单点 $p=1/3,\\ d=.50005,\\ t=.168,\\ u=.150$ 能否对某个固定 $\\delta>0$ 得 $\\sum_{a,b}|D_{a,b}|\\ll x^{1-\\delta}B$？",
+    "use": "修复后的平方中，行列式零的指数为 $-23/1500$，零频和重复素数也省幂。互异素数平方比最坏指数却为 $68287/384000>0$。所以保留为开放题。3.5.1 是替代性充分试题，不作为已完成的拆解或必需子题。",
+    "test": "要反驳结论本身需给出无限多个尺度与符合全部独立性要求的列，排除每个固定幂节省。一个错误的相位公式或一个正的上界指数不够。",
+    "check": "待核",
+    "source": [
+      "round2/pair-dispersion-corrected.md",
+      "round2/audit-pair-dispersion-corrected.md",
+      "community-hour/3-check.py"
+    ]
+  },
+  {
+    "id": "3.5.1",
+    "title": "只在危险频段保留行列式来源的有号和",
+    "type": "开放",
+    "grade": "研究级",
+    "need": [],
+    "old": [],
+    "target": "固定 3.5 单点，记 $C=BPT,\\ V_*=BFHT,\\ K_*=BT$。对 $V\\asymp |gf\\Delta|,\\ K\\asymp|k|$ 的一个带符号二倍块，设\n\\[\n\\mathcal B_b(V,K)=\\frac P C\\sum_{g,f,s,i\\ne i',h,h'}\\!\\xi_b(h,i)\\overline{\\xi_b(h',i')}\n\\sum_{k\\ne0}e_b(k\\bar s)\\sum_{\\substack{bs\\mid c\\\\(ii',c)=1}}\n \\frac Cc\\Psi_1(c/(bsP))\\widehat\\Psi_2(kP/c)\n S(Ngf\\Delta\\overline{ii'},k;c).\n\\]\n$0<|g|\\le2B$，$s,i,i'$ 互异且与 $N$ 互素，$(b,N)=1$，其余按 3.3.4 的频段，$\\xi_b$ 为任意单位界列。令 $v=\\log_x V,\\ k_*=\\log_x K,\\ Y_*=u+f_*+2h_*$，\n\\[\n E_*=2t+k_*+\\min(Y_*,v)-2p+\\vartheta(\\log_x(V_*K_*)-v-k_*).\n\\]\n仅当 $E_*\\ge-.001$，能否得 $\\sum_b|\\mathcal B_b(V,K)|\\ll x^{E_*/2-.09+o(1)}BP^2T^3$？",
+    "use": "该点单项、长度两个谱损失均为次幂，3.3.5 给出的分块平方指数为 $E_*$。低于阈值的块已省幂。若其余块统一多省 $.09$，就超过 $68287/768000$ 的最坏未平方缺口。要求仅对真正由两频率和行列式生成的首列，不推广到任意序列。",
+    "test": "验收须同时处理两种 $k$ 符号和 $gf\\Delta$ 符号，列不得依赖 $c$。不能删掉 $e_b(k\\bar s)$，单个固定 $b$ 的上界需把 $O(B)$ 次求和成本计入分组预算。未找到足够抵消。",
+    "check": "待核",
+    "source": [
+      "round2/pair-dispersion-corrected.md",
+      "community-hour/3-check.py"
+    ]
+  },
+  {
+    "id": "3.5.2",
+    "title": "斜率相位的有界可分表示必须付出的代价",
+    "type": "工具",
+    "grade": "中等",
+    "need": [],
+    "old": [
+      18,
+      19
+    ],
+    "target": "固定 $s$，取 $H_b\\ge1$ 个不同的整数 $b\\in(B,2B]$ 与 $s$ 互素。$k$ 连续取 $K$ 个整数。若 $e_b(k\\bar s)=\\sum_\\nu u_\\nu(b)v_\\nu(k)$，则\n\\[\n\\sum_\\nu\\|u_\\nu\\|_\\infty\\|v_\\nu\\|_\\infty\n \\ \\ge\\ \\sqrt{\\frac{H_b K}{K+4B^2(1+\\log H_b)}}.\n\\]\n若各项误差不超过 $\\epsilon<1$，右边再乘 $1-\\epsilon$。",
+    "use": "取矩阵 $T_{bk}=e_b(k\\bar s)$。既约频率的圆周间距至少 $1/(4B^2)$。每一侧第 $j$ 个近邻的行内积绝对值不超过 $2B^2/j$，由几何和得 $TT^*$ 每行绝对和不超过分母。将表示式与 $T$ 作 Frobenius 内积，左侧至少 $(1-\\epsilon)H_bK$，单个张量贡献至多 $\\sqrt{H_b K}\\|T\\|_{\\rm op}\\|u_\\nu\\|_\\infty\\|v_\\nu\\|_\\infty$，移项即得。",
+    "test": "3.5 的 $K\\asymp BT$ 且 $t>u$，取素数 $b$ 时 $H_b\\asymp B/L$，故单独分离该相位需至少 $x^{u/2-o(1)}$。只排除逐点低总成本的可分替换，不排除耦合谱和中的抵消。#18、#19 估实矩阵的其他矩，不能直接给出本式。",
+    "check": "已纸验",
+    "source": [
+      "round2/pair-dispersion-corrected.md",
+      "round2/audit-pair-dispersion-corrected.md",
+      "resume2232/community-map.json"
+    ]
+  },
+  {
+    "id": "3.5.3",
+    "title": "旧分母代表与两组扩域的失效点",
+    "type": "排除",
+    "grade": "简单",
+    "need": [],
+    "old": [
+      76
+    ],
+    "target": "否定在 3.3 的第一轮不作平移、直接令 $X=Af\\overline{yi}\\bmod bns$ 就能整除 $bn$ 的通则。撤回用这条公式和无相位合并推得的旧分组范围。",
+    "use": "取 $N=26,a=5,b=7,q=55,i=19,s=23$。$(n,y)=(1,166)$ 时旧 $X=17$，分子模 $bn$ 为二，修复后 $X=86,\\mu=12846$。$(311,421)$ 时旧 $X=17671$，余数为 $933$，修复后 $X=24824,\\mu=11916$。",
+    "test": "整数脚本复现。旧窄分组 $p=1/3,d=.500002,t=.16670,u=.1663$ 已有 $D_0>.165$。反驳针对公式及原证明路径，扩大范围的估计本身仍待证。",
+    "check": "已反驳",
+    "source": [
+      "round2/pair-dispersion.md",
+      "round2/pair-dispersion-corrected.md",
+      "round2/audit-pair-dispersion-corrected.md",
+      "community-hour/3-check.py"
+    ]
+  },
+  {
+    "id": "3.5.4",
+    "title": "旧题与 ABL 所能承担的范围",
+    "type": "排除",
+    "grade": "中等",
+    "need": [],
+    "old": [
+      63,
+      76,
+      77,
+      79,
+      80
+    ],
+    "target": "排除把旧目录的五变量分式估计、标准同尖点和、素数分布条款直接等同于 3.1 或 3.2。保留家族 2 对其特定四标记问题的独立使用。",
+    "use": "Assing–Blomer–Li 定理 2.3 的分式为 $e_{s_Ac_A}(a n_A\\overline{r_A d_A})$，$c_A,d_A$ 光滑且允许任意 $b(n_A,r_A,s_A)$。其平方预算含 $|a|^{7/32}$ 加权项及 $D_A^2N_AR_A$，末项不能额外除以 $S_A$。它未直接给出不同尖点、两列任意系数、已完成 $k$ 和的 M。",
+    "test": "旧目录 moving-residue-kloosterman-249over448 的素数分布部分要求良好分解，moving-residue-twf-153over256 要求全体三段分解。已有 moving-residue-prime-bilinear-dispersion 的水平在平方根以下。单尖点、对角几何二阶矩、固定 Gaussian 变换、Gram 正定及单模数双线性和均未补足此处的输入。",
+    "check": "已纸验",
+    "source": [
+      "scout/audit-four-mark-alternative.md",
+      "publication13/evidence/official-all.json",
+      "round2/mixed-cusp.md"
+    ]
+  },
+  {
+    "id": "3.5.5",
+    "title": "已展开检验不能覆盖真正双素数",
+    "type": "排除",
+    "grade": "简单",
+    "need": [],
+    "old": [
+      32,
+      41
+    ],
+    "target": "排除把 3.4 直接解释成 $\\sum_r H(r)m_r^{-1}\\sum_{a\\ne b}1_{\\mathbb P}(v)1_{\\mathbb P}(w)\\log v\\log w/S_N^2$ 的估计，或宣称上述分组区间已覆盖全部因子分拆。",
+    "use": "若 $v$ 为素数，它没有所需 $n,m$ 的正幂分拆。若 $w$ 为素数，盒中 $1<D<Ds<w$，两项都为零。即便先把第一边拆成指数 $(.31,.32,.37)$ 的三因子，$u\\ge.149,d\\ge.5$ 下固定档有 $D_0>7d-5p-2+3u\\ge.097$。分组档两个小因子给 $D_0>.198$，最大因子违反行列式界至少 $.019$。",
+    "test": "两个因子的子乘积使 $p+d>1$，单因子则分上述三种。后续必须另证覆盖真素数支持的分解以及条件中心到另一边素性的转移。这两点均未由本题族解决。",
+    "check": "已纸验",
+    "source": [
+      "round2/pair-dispersion-corrected.md",
+      "round2/pair-dispersion-weight.md",
+      "round2/scale-pairs.md",
+      "round2/jordan-first-pairs.md"
+    ]
+  }
+]

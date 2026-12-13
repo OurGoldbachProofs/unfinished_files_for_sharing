@@ -1,0 +1,101 @@
+"""R72. Python 3 + NumPy; use --replay from any folder to rebuild all three stored tables via PS7 and R28."""
+from pathlib import Path
+import subprocess,sys
+assert __debug__
+base=Path(__file__).resolve().parent
+sys.path.insert(0,str(base.parents[1]/'round28'/'lead'))
+from triple import log,mass3,A0,select
+from fractions import Fraction as F
+def upper(K):
+    def log(t,up=False):
+        y=(t-1)/(t+1)
+        return 2*sum(y**(2*j+1)/(2*j+1) for j in range(22))+(2*y**45/(45*(1-y*y)) if up else 0)
+    def price(i):
+        x=2+F(i,K)
+        a=log(x/2)
+        lower=2*a+4/x-2+F(2,3)*(a+6/x-6/x**2+F(8,3)/x**3-F(11,6))
+        return max(0,int(1000*(1+lower-(1+1/x)*log(x-1,True))))
+    c=[price(i) for i in range(2*K+1)]+[0]
+    for i in range(1,len(c)):
+        c[i]=min(c[i-1],c[i])
+    return c
+
+import numpy as np
+def firstprice(R=18000,K=256):
+    c=np.array(upper(K),dtype=np.int64)
+    q=np.arange(R//20,R//5,dtype=np.int64)
+    P=10**11
+    unit=4*K*R*P
+    assert unit<2**62 and R%10==0
+    y=(3*K+np.arange(2*K+1,dtype=np.int64)[:,None])*2*q[None,:]
+    prefix=np.zeros((2*K+2,len(q)),dtype=np.int64)
+    assert 1000*(unit//y.min()+1)<2**62
+    prefix[1:]=np.cumsum(((unit+y-1)//y)*(c[:-1]-c[1:])[:,None],axis=0)
+    ans=0
+    for p in range(R//10,R//5):
+        t=q+p
+        d=np.minimum(R+t,2*R-3*(t+2))
+        b=6*R//5
+        wh=np.nonzero((d>b)&(q+1<p)&(t+5*q>b//2))[0]
+        if len(wh)==0:continue
+        B=K*(b-2*t[wh])
+        N=K*(d[wh]-2*t[wh])
+        assert (B>R*K//2).all()
+        z=2*q[wh]
+        i=np.maximum(0,B//z-3*K+1)
+        j=np.minimum(2*K+1,np.maximum(0,(N-1)//z-3*K+1))
+        gain=c[i]*(unit//B)+prefix[i,wh]-prefix[j,wh]-c[j]*((unit+N-1)//N)
+        amount=np.maximum(0,gain)//((p+1)*(q[wh]+1))
+        assert int(amount.max())*len(wh)<2**62
+        ans+=int(amount.sum())
+    return 10*ans
+
+first=firstprice()
+print('two',first)
+assert first==14699938849160
+f4=np.array([2155812029207,2204838936892,2155710385921,2073419270515,2076430163132,2232521323030,2585477776281,3145780357516,3870150437255,4699126255510,5575782131423,6452883752034,7282230623830],dtype=np.int64)
+g=np.array([78951660601279,78874682761961,78805861596515,78752640743255,78712676148946,78676801991801,78633652363146,78571272403563,78476816688174,78344095452655,78171924452124,77954814164789,77688089819720,77368528801968,76994466096528,76565514524387,76082252605742,75546546424170,74961641033379,74332467059761,73665708234080,72970021480591,72255548267622,71532290425845,70808302667373,70089919970179,69381590030639,68685980996143,68004050111402,67336498708869],dtype=np.int64)
+old=np.array([0]*605+[0,1035719966373,3418437875833,5902958041464,8487860223131,11176408588399,13977533718716,16890653748638,19920622266237,23079149569902,26366732411724,29790045068718,33363938382797,37089725706621,40976026976468,45041215323197,49287219626227,53724584937391,58375143497044,63240942772792,63240942772792],dtype=np.int64)
+G=np.zeros(667,dtype=np.int64)
+Q=10**15
+for i in range(558,618):G[i]=g[i//2-279]+f4[i//5-111]+first-65011441946548
+
+src=base.parents[1]/'round71'/'lead'
+assert 'c={'+','.join(map(str,upper(32)))+'};' in (base/'Fourth.cs').read_text()
+def lower(K):
+    def price(i):
+        x=F(i,K);t=x/(2+x)
+        z=2*sum(t**(2*j+1)/(2*j+1) for j in range(20))+2*t**41/(41*(1-t*t))
+        return int(((2+x)/(1+x)-z)*1000)
+    return [price(i) for i in range(1,2*K+1)]+[0]
+assert 'c={'+','.join(map(str,lower(32)))+'};' in (src/'Selector.cs').read_text()
+def replay(folder,commands,start,ref):
+    lines=subprocess.check_output(['pwsh','-NoProfile','-Command',commands],cwd=folder,text=True)
+    assert [list(map(int,x.split())) for x in lines.splitlines()[1:]]==[[start+i,v] for i,v in enumerate(ref)]
+    print(start,len(ref),'entries match',flush=True)
+if '--replay' in sys.argv:
+    assert (old==select()).all()
+    replay(base,'Add-Type -Path ./Fourth.cs; [Fourth72]::Check(1200)',111,f4)
+    replay(src,'Add-Type -Path ./Selector.cs; [Selector71]::Check(6000,279,309,1)',279,g)
+def evalT():
+    R=18000;a=F('.279')
+    t=0
+    for x in range(R//3-1,int(a*R)-1,-1):
+        y=np.arange(x+2,(R-x-3)//2+1,dtype=np.int64);z=R-x-y
+        if len(y):
+            k=np.maximum(np.minimum(5*(R-y-1),2*R+3*y),np.minimum(5*(R-z),2*R+3*(z-2)))
+            w=np.maximum(old[k*1000//(5*R)],G[x//(R//2000)])
+            assert (y+1<=z-2).all() and 0<=w.min()<=w.max()<10**14
+            m=w*R//((x+1)*(y+1)*z)
+            assert len(m)*int(m.max())<2**62
+            t+=int(m.sum())
+    print('triple gain,price',float(F(t,Q)),float(A0*mass3(a)-F(t,Q)))
+    strip=2*log(a*(1-F(5,2)*F('.265'))/(F('.265')*(1-F(5,2)*a)))[1]
+    for level,claim in [('.300','.0363'),('.302','.00555'),('.3023','.00094'),('.30235','.00017'),('.30236','.000019')]:
+        b=F(level)
+        u=[F(j,2000) for j in range(558,int(b*2000)+1) if j<2000*b]+[b]
+        m=sum((A0-F(int(G[int(2000*c)]),Q))*log(z*(1-c)/c/(1-z))[1] for c,z in zip(u,u[1:]))
+        R0=F('.886308685031935')-strip-A0*mass3(a)+F(t,Q)
+        print('beta, pair, net',float(b),float(m),float(R0-m))
+        assert R0-m>F(claim)
+evalT()

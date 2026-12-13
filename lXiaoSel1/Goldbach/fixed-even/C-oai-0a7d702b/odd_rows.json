@@ -1,0 +1,11 @@
+{
+  "even_range": [
+    4,
+    160
+  ],
+  "moduli": 79,
+  "coprime_rows": 2628,
+  "rows_with_unit_pairs": 708,
+  "excluded_pairs": 118,
+  "exact_mismatches": 0
+}

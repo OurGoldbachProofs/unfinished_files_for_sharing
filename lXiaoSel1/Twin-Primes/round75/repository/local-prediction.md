@@ -1,0 +1,10 @@
+# R75 · Why a direct .036 cap on the whole semiprime count is not the natural target
+
+**Heuristic only, not an input to any bound.** For one fixed sign \(h=\pm2\), \(X<n\le2X\), put \(C_\beta=\#\{n=rs:r\le s\text{ primes},\,r>X^\beta,\,n+h\text{ prime}\}\), \(B=\#\{n:n,n+h\text{ prime}\}\), \(N_\beta=B+C_\beta\) and \(S_\beta=C_\beta-B=2C_\beta-N_\beta\). Normalize by \(H_X=\mathfrak S_2 X/(\log X)^2\) with \(\mathfrak S_2=2\prod_{\ell>2}(1-1/(\ell-1)^2)\simeq1.32032363\).
+
+Prime counting **without** testing \(rs+h\) gives \(X/\log X\) times
+\(\int_\beta^{1/2}du/(u(1-u))=\log((1-\beta)/\beta)\), where \(u=\log_X r\). This ordinary mass is rigorous by PNT and prime Mertens. There is no extra \(1/2\): only the smaller factor is integrated. The square and the slight extension above \(1/2\) do not contribute in the limit.
+
+**Unproved step.** If the prime-output probability on that product sample is the naive \(1/\log X\) corrected by the independent local factors, the parity factor is 2 because \(rs+h\) is odd. For each fixed odd prime \(\ell\), modeling \(rs\) as a uniform unit gives survival probability \(1-1/(\ell-1)\) against an unconditioned \(1-1/\ell\), hence ratio \(\ell(\ell-2)/(\ell-1)^2\). The product is exactly \(\mathfrak S_2\), not its square. For a fixed r, the separate local factor at \(\ell=r\) would multiply this product by \((r-1)/(r-2)=1+o(1)\). Agreement on every finite set of primes does not justify the passage to primality.
+
+At \(\beta=.302\), this predicts \(C_\beta/H_X\simeq .8377920854\). Together with the unproved Hardy–Littlewood prediction \(B/H_X\simeq1\), it predicts \(N_\beta/H_X\simeq1.8377920854\) and \(S_\beta/H_X\simeq-.1622079146\). The [actual project cap](same-sample-upper.md) is a one-sided upper bound, not this prediction. A direct cap for C at the small positive lower-bound scale available for N would suffice but runs against that model; a one-sided signed comparison for S at the same level does not. Neither comparison follows from the heuristic.

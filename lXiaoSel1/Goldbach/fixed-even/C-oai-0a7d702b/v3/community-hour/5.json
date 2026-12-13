@@ -1,0 +1,319 @@
+[
+  {
+    "id": "5",
+    "title": "同一真素数子集上的奇偶缺口",
+    "type": "母题",
+    "grade": "研究级",
+    "need": [
+      "5.1",
+      "5.2",
+      "5.3"
+    ],
+    "old": [
+      16,
+      17,
+      35,
+      43,
+      61,
+      63
+    ],
+    "target": "任给正整数 Q，按正文假设普通素数 U3 和加强的反射消去。存在同一 c∈{0}∪[1,2] 与无限个递增 12|N，使 N∉supp(c)+P，D₂₀(N;c)>.75。保留加权 U3、全目标反射消去、固定 q|Q 对数总量精度及所选 N 的约数改变量界。",
+    "use": "正比例选择扣除零密度异常，再逐块冻结。只检验这些观察能否推出正质量，不否定全体素数结论。",
+    "test": "同时核对同一 c、缺失方向、固定 Q 与所选 N 的量词，不能把约数差量改成真实主项渐近。",
+    "check": "已纸验",
+    "source": [
+      "round2/jordan-tuple-barrier.md"
+    ]
+  },
+  {
+    "id": "5.1",
+    "title": "有界奇异级数与大亏损的共同目标",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "5.1.1",
+      "5.1.2"
+    ],
+    "old": [
+      35,
+      73
+    ],
+    "target": "T 为趋于无穷的二幂，候选为 [2.2T,2.3T] 内 12 的倍数。区块临时权 c_N=1+F_T(N−p)。即使先禁掉 o(T) 个候选，仍有 ≫T 个使 S(N) 有绝对上界且 D₂₀(N;c_N)>.75。",
+    "use": "以 SΠ 加权的平均有正余量，抽出可与其他好集相交的目标。",
+    "test": "固定 n 后 m_b 与 J 反向单调，模 12 每个格点主项 3。验证 S 平均 3 且二阶矩有界。",
+    "check": "已纸验",
+    "source": [
+      "round2/jordan-tuple-barrier.md"
+    ]
+  },
+  {
+    "id": "5.1.1",
+    "title": "复用奇偶单纯形与正系数尾证书",
+    "type": "复用",
+    "grade": "研究级",
+    "need": [],
+    "old": [
+      35
+    ],
+    "target": "s=400，b=.44，固定 k 的整数层极限为 I_k。交错和 D*=∑₃²⁰(−1)^{k+1}I_k>.756。",
+    "use": "向平均选择提供主项，正系数算法只复用。",
+    "test": "扣去二因子中段，复算 k≥21 奇数尾上界 .001823。",
+    "check": "已试算",
+    "source": [
+      "round2/jordan-tuple-barrier.md",
+      "round2/jordan-explicit.md",
+      "community-hour/5-check.py"
+    ]
+  },
+  {
+    "id": "5.1.2",
+    "title": "反向单调区间误差下的分值选点",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      16,
+      73
+    ],
+    "target": "有限有序点集，w,e≥0，z≤U，h<U，Z>0。g 为 w(z−h) 扣去各区间内的行误差乘非负不减、不增因子，二因子上界 A,B，各行任意区间误差和绝对值≤R。H=∑w²，T={z>h,w≤Z,e<1}。证明 ∑g−∑ABR≤(U−h)(H/Z+√(H∑e)+√(H|T|))。",
+    "use": "首末段相交仅支付一次区间预算，允许未入选分值任意负。",
+    "test": "18225 行、196608 组筛选条件，另测丢失单调性的反例。",
+    "check": "已试算",
+    "source": [
+      "round2/jordan-tuple-barrier.md",
+      "community-hour/5-check.py",
+      "community-hour/proposals/5.json"
+    ]
+  },
+  {
+    "id": "5.2",
+    "title": "同一候选上的约数与固定剩余类改变量",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "5.2.1",
+      "5.2.2"
+    ],
+    "old": [
+      41,
+      63
+    ],
+    "target": "固定 ε∈(0,1)，A,C>0，Q≥1，除 o(T) 个候选外，∑_{d≤(2T)^{1−ε}}τ(d)^C max_J |∑_{n∈J,d|n} F_T(n)θ(N−n)| ≪ T/log^A T，J⊂[1,2T] 为区间。限 N−n 任一模 Q 类的 d=1 版亦然。",
+    "use": "选中窗口与真行的偏差可承受任意固定对数精度。",
+    "test": "先取区间最大，再对目标平均。不能顺推任意多频率的同时最大值。",
+    "check": "已纸验",
+    "source": [
+      "round2/jordan-tuple-barrier.md"
+    ]
+  },
+  {
+    "id": "5.2.1",
+    "title": "有限循环卷积的逐目标区间最大值",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      63
+    ],
+    "target": "任意 M≥1，复数 f,Θ 在 Z/M 上，R=max|f̂| 为未归一的谱峰值，固定频率 u。∑_N max_{J⊂[0,M)区间}|∑_{n∈J}f(n)e_M(un)Θ(N−n)|² ≤ H_M² R²∑|Θ|²，其中 H_M=1+∑_{j=1}^{M−1}1/(2min(j,M−j))。",
+    "use": "逐频包络先取最大再做卷积，给出 5.2 的离散版本。",
+    "test": "M=4 穷举 5184 例，去掉 H_M 后有 280 例失败。",
+    "check": "已试算",
+    "source": [
+      "round2/jordan-tuple-barrier.md",
+      "community-hour/5-check.py"
+    ]
+  },
+  {
+    "id": "5.2.2",
+    "title": "复用粗数上 Liouville 的加性谱界",
+    "type": "复用",
+    "grade": "研究级",
+    "need": [],
+    "old": [],
+    "target": "任给 ε∈(0,1), H>0，对 d≤(2T)^{1−ε} 有 sup_α|∑_{d|n,n≤2T}F_T(n)e(αn)|≪(T/d)log^{−H}T。",
+    "use": "由经典 Davenport 界、平滑数尾和平方余项得到，未涉及反射素数。",
+    "test": "必须在 d 的倍数上分离完全积性，不能误用于任意平移类。",
+    "check": "已纸验",
+    "source": [
+      "round2/jordan-tuple-barrier.md",
+      "scout/audit-unconditional-rough-parity.md"
+    ]
+  },
+  {
+    "id": "5.3",
+    "title": "区块冻结与全尺度共同乘子",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "5.3.1",
+      "5.3.2",
+      "5.3.3"
+    ],
+    "old": [
+      17,
+      43
+    ],
+    "target": "给定正文中分离的块、有限小端点排除及递增精度，冻结各块临时权并删除块外剩余端点。给出同一 c 使缺失、固定模数、加权 U3 与反射估计同时成立。",
+    "use": "把临时权接成一条无限序列，区块外的补偿不触碰所测约数和。",
+    "test": "核对块的两端同处一个二进区间，过去和未来区块均不修改冻结点。",
+    "check": "已纸验",
+    "source": [
+      "round2/jordan-tuple-barrier.md"
+    ]
+  },
+  {
+    "id": "5.3.1",
+    "title": "删点后逐格恢复对数总量",
+    "type": "工具",
+    "grade": "中等",
+    "need": [],
+    "old": [
+      43
+    ],
+    "target": "有限格内非负总质量 A>0，删去 D≤A/2。余点同乘 A/(A−D)≤2，总量不变，绝对改变量和 2D，任意子集的有号改变量绝对值≤D。",
+    "use": "控制完整格和格内前缀，适用于块外每个固定剩余类。",
+    "test": "35 组精确有理数样本。D=A 时无补偿。",
+    "check": "已试算",
+    "source": [
+      "round2/jordan-tuple-barrier.md",
+      "community-hour/5-check.py"
+    ]
+  },
+  {
+    "id": "5.3.2",
+    "title": "共用标签乘子后三元组行均方稳定",
+    "type": "工具",
+    "grade": "中等",
+    "need": [],
+    "old": [
+      16,
+      17
+    ],
+    "target": "有限非负三元组质量 w，标签乘子在 [0,2]，E 外离 1 至多 δ∈[0,1]。原行和 R，三乘子后行和 T。D_v 是各行含标签 v 的质量乘原行和后相加，每个三元组对 v 只算一次。C=((1+δ)³−1)²。证明 ∑(T−R)²≤C∑R²+(49−C)∑_{v∈E}D_v。",
+    "use": "把共用一套权的 U3 变化化为稀疏命中代价，无独立性要求。",
+    "test": "315 张表。单个三标签相同的例外项取乘子 2 时达到 49。",
+    "check": "已试算",
+    "source": [
+      "round2/jordan-tuple-barrier.md",
+      "community-hour/5-check.py",
+      "community-hour/proposals/5.json"
+    ]
+  },
+  {
+    "id": "5.3.3",
+    "title": "复用稀疏删改的局部筛与反射裕量",
+    "type": "复用",
+    "grade": "研究级",
+    "need": [],
+    "old": [
+      17
+    ],
+    "target": "每个 [U,4U] 内长 h≥3 的区间有 O(h/log^{7/4}h) 个异常改变。U3 命中 O(H²/log^{15/4}X)，原行上界 H(loglog X)^{O(1)}。未加对数的有界反射核改变 O(N/log^{7/4}N)。",
+    "use": "给出行命中度数与全局消去需要的分辨率。普通 U3 与加强蓝组仍是外部前提。",
+    "test": "固定端点时其余两个素数条件保留不同根，先控制局部再取全目标。",
+    "check": "已纸验",
+    "source": [
+      "round2/jordan-tuple-barrier.md"
+    ]
+  },
+  {
+    "id": "5.4",
+    "title": "固定共因子的同号共振",
+    "type": "排除",
+    "grade": "研究级",
+    "need": [],
+    "old": [
+      14,
+      17
+    ],
+    "target": "排除从整数伪素数的固定模数主项、斜率行正质量推出每个偶数有表示。",
+    "use": "全局与局部奇偶模型在素数斜率同为两倍。局部化可避开一类跨尺度检验。",
+    "test": "核对 (k,N)=1、标记 λ(k)R_y(k) 及对数权。",
+    "check": "已反驳",
+    "source": [
+      "model/global.md",
+      "model/separators.md"
+    ]
+  },
+  {
+    "id": "5.5",
+    "title": "相对配对误差趋零仍容许绝对常数",
+    "type": "排除",
+    "grade": "研究级",
+    "need": [],
+    "old": [
+      42,
+      56
+    ],
+    "target": "排除仅凭 Q_s/V_s→1 判定 Jordan 绝对误差足够小。ν=.1663，先 N→∞ 再 s→∞，模型中绝对偏差落在 [291.888,291.890]。",
+    "use": "保持特定约数测试的人工非负序列不具有真反射素数支撑。",
+    "test": "分清除以 Π 和除以 V_s 两种尺度，保留无对角有序对。",
+    "check": "已反驳",
+    "source": [
+      "round2/jordan-parity-pressure.md",
+      "round2/audit-jordan-parity-pressure.md"
+    ]
+  },
+  {
+    "id": "5.6",
+    "title": "三因子筛盒的避让",
+    "type": "排除",
+    "grade": "研究级",
+    "need": [],
+    "old": [
+      43,
+      73
+    ],
+    "target": "排除以 M/D≤1.0095 为通用奇偶分隔。两种原分配的下极限各大于 1.01025、1.01431，保护相应三乘积倍数的改配可回到 1±10^{−16}+o(1)。",
+    "use": "限制该统计可淘汰的模型范围，真行上界未证。",
+    "test": "核对共因子筛除 ℓ<x^.003 时跳过 ℓ|N，且每个 q 分别计数。",
+    "check": "已反驳",
+    "source": [
+      "round2/rough-model-floor.md",
+      "round2/audit-rough-model-floor.md",
+      "round2/audit-direct-separation.md",
+      "round2/audit-avoid-triples.md"
+    ]
+  },
+  {
+    "id": "5.7",
+    "title": "近单位权与全 Jordan 边际的共同限制",
+    "type": "排除",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      16,
+      73
+    ],
+    "target": "0≤c≤1+ε 时，|D_K(c)−D_K(1)|≤(K−1)(2ε∑a¹J+|∑(aᶜ−a¹)J|)/Π。近单位与完整边际稳定不能无代价实现常量偏移。",
+    "use": "弱删点可达 D>.28，但不能藉此宣称也保留强约数界。",
+    "test": "13824 组上界测试，检查正负部和全权边际。",
+    "check": "已试算",
+    "source": [
+      "round2/jordan-tuple-barrier.md",
+      "community-hour/5-check.py"
+    ]
+  },
+  {
+    "id": "5.8",
+    "title": "限于三枚素数的真行单侧探测",
+    "type": "开放",
+    "grade": "研究级",
+    "need": [],
+    "old": [
+      35,
+      61,
+      73
+    ],
+    "target": "对所有充分大偶数的上极限，问正文三素数盒上的归一化亏损是否 ≤.02。",
+    "use": "真行若成立即排除 5 的模型，盒外仍需小于 .18 的另一个界，未完成总亏损分解。",
+    "test": "真实计数在两组小样为零，在 24000012 为 7009，有限阈值实验不能证明渐近。",
+    "check": "待核",
+    "source": [
+      "round2/jordan-tuple-barrier.md",
+      "scout/mu-window.md",
+      "community-hour/5-check.py"
+    ]
+  }
+]

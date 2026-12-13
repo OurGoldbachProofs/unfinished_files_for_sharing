@@ -1,0 +1,20 @@
+# The G13 and G14 sixth cells
+
+The two proposed positive-volume conflicts are excluded by the published parent conditions. For physical coordinates `(x,y,z,w,p,r)`, let `A(t)=(1+t)/2`, `D(t)=57/64−3t/2`, `V=min(A,D)`, `R0=A(x)`, and `F=D(x+p)−R0=25/64−2x−3p/2`. G13's lower-complement domains impose all 31 first-five subset tents ≤ R0, including the mask 17 with sum x+p. Since p>0, A(x+p)>R0, forcing F≤0. G14 actually selects this same mask as the descending winner with R5=R17=D(x+p)>R0, so F>0 in its interior. No comparison between the G13 mask50 and G14 mask33 endpoints is needed on these interiors. [Primary lower-complement proof](https://github.com/UyNewNas/chen-imbalanced-semiprimes/blob/a988cba584d803ae2856a0de50efb582f4f3dd6a/proof-library/source/sixth-lower-complement-analytic-20261009.tex) · [Published finite records](https://doi.org/10.5281/zenodo.23755453)
+
+| Saving and physical record | Pattern and charts | Exact extremum of F at vertices, in chart order |
+|---|---|---|
+| G13 0706, mask50 | 1355, 0/1 | maxima −204443/4000000, −36911/1000000 |
+| G13 0698, mask33 | 1867, 0/1 | maxima 0, −11389701/1240000000 |
+| G14 0712, mask33 | 1355, 0/1 | minima 9453721/2456000000, 0. Both maxima 9999/1000000 |
+| G14 0712, mask33 | 1867, 0/1 | minima 0, 0. Maxima 9999/1000000, 2263/1000000 |
+
+The 1355 closures are separated. The closed 0698/1867 chart 0 shares three listed vertices with 0712/1867 chart 0 and four with chart 1. One point in all three is `(561/3200,1684387/12000000,531887/6000000,129997/1500000,2/75,1/50)`. This gives an actual boundary intersection on F=0. A single physical tie/inheritance convention and compact exhaustion account for that proper affine wall.
+
+**Tent and support checks.** On 0702/1371, x+r−25/128 ranges from 0 to 9997/2000000, and M33−max(R0,A(y+r)) ranges from 0 to 4311/1040000. Thus the descending D33 tent is available on the interior. In each of the four 0712 cells the minimum of x+p−25/128 is positive, at least 1/1500000, and M33−R17 is nonnegative at every vertex and positive at some vertex. Here M33 is the actual selected branch of V(x+r) minus 10⁻⁶. Each of the six full and four complementary mask33 square slacks is nonnegative at all vertices and positive at some vertex of its cell for 0702/1371 and all four 0712 cells. The slacks are affine on each selected chart, hence strictly positive in its full-dimensional interior.
+
+**Valuation ownership.** The G7 pair17 action of records 0674/0723 installs the clip C=S5+4r−10⁻⁶. Both A(x+r)−C and D(x+r)−C are nonnegative on its two cells. The G14 cells have C>V(x+r) in their interiors, as also confirmed on their selected affine halves. G7's final log valuation on the two original cells remains. Record 0693's correction on 0647 is solely the difference between two parent enclosures for the same 34 cap. Its other selected parts are records 0698 (only pattern 1867), 0706 (four cells) and 0702 (only 1371). The cap in 0698 stays D33 minus 10⁻⁶ on both clipping charts. G4 is included in E. Omitting only the two extra eighth valuations gives E20=E+G21+G22 and K−E20−2u>8.947×10⁻⁸. [Earlier exact ledger](common-policy-realization-16-routing.md)
+
+**Reproduction.** Use the 20261106 supplement's `verify-sixth-domains.py::groups` selections and `fractions.Fraction` at each listed vertex. The 0698, 0706, 0702 and 0712 records above are in physical coordinates. Apply the stored physical affine map for 0723. Finite data CRC and SHA256 were verified against the published manifest. The SHA256 values for 0698, 0706, 0702, 0712 and 0723 are respectively `cec2ad564a8b0163c92c35e9960f50b32b5234d7e18879ca0e98fea3d4828f8c`, `ff62d6f9492cfd0cedac54c7daea3894b5f9d5c64ea7d906bcfe3415226633bf`, `74235071e0e7509d7ab39b05eeeae8ebd438300e1307d154111f53a504c08ba8`, `cae7d192a544571132274b3fde0d97196dc60c54f3156a053d1a7b98db488917`, `50125cc5b00c7c53b5877c1710a7dc50fa16c8378526d0833f6098f3f0c8ed56`.
+
+The remaining check is a single causal realization of the first twenty terms with one aggregate raw-approximation allowance. The physical compiler has separate owners. Fresh M78 closure brief

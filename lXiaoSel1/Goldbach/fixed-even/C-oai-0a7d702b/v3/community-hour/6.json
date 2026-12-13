@@ -1,0 +1,370 @@
+[
+  {
+    "id": "6",
+    "title": "仿射抽样能保住多少真实双素数信息",
+    "type": "母题",
+    "grade": "研究级",
+    "need": [
+      "6.1",
+      "6.2"
+    ],
+    "old": [],
+    "target": "排除每个充分大偶数在中央区间的无表示。",
+    "use": "6.1 给无表示时的低值概率限制，6.2 若有算术下证则冲突。6.3 是替代充分条件，6.4 是删项诊断。",
+    "test": "先固定 ε 和足够小的 a，再取大 N。共同参数集上的真实联合上界仍缺。",
+    "check": "待核",
+    "source": [
+      "deep/positive-graph.md",
+      "deep/audit-positive-graph.md",
+      "community-hour/6.zh.md"
+    ]
+  },
+  {
+    "id": "6.1",
+    "title": "若中央无表示，大幅偏低的参数占比有多小",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "6.1.1",
+      "6.1.2",
+      "6.1.3",
+      "6.1.4"
+    ],
+    "old": [
+      27,
+      28,
+      29
+    ],
+    "target": "W=L⁴，中央无表示时对每个固定 0<ε<1 有 Pr(U≤16/9−ε)≤exp(−cL log L)。",
+    "use": "每块均值 Oₐ(1/L)、方差 Oₐ(L⁻⁵)，至少常数乘 L 个块超限，独立后足以压过每个 N⁻ᴬ。",
+    "test": "查 p/s 只付一次，删段为确定误差，总缺额至少 ε/2，逐块阈值 ε/(4C₀L)。",
+    "check": "已纸验",
+    "source": [
+      "deep/positive-graph.md",
+      "deep/audit-positive-graph.md",
+      "community-hour/6.zh.md"
+    ]
+  },
+  {
+    "id": "6.1.1",
+    "title": "两斜率任意二元表的投影方差",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      27,
+      28
+    ],
+    "target": "任意素域，不同标签各给任意二元实表。独立受限斜率与全域截距共用，方差由两正交投影的均方分别乘 p/|U₁|、p/|U₂| 控制。",
+    "use": "给去对角、联合遮罩及两侧不同的表只付一次密度代价。旧 27 全域，28 斜率范围更宽。",
+    "test": "27,392 组表与斜率集合。共用一条随机斜率的反例 8/9>4/9，单点斜率可达等号。",
+    "check": "已试算",
+    "source": [
+      "community-hour/proposals/6.json",
+      "community-hour/6.zh.md",
+      "community-hour/6-check.py",
+      "resume2232/community-map.json",
+      "deep/audit-positive-graph.md"
+    ]
+  },
+  {
+    "id": "6.1.2",
+    "title": "独立非负区块的缺额和局部选择",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      32,
+      42
+    ],
+    "target": "任意有限独立非负块，局部中心化事件期望平方≤p(1−p)v。总缺额≥D 的概率至多对 Σtᵢ+Σᵢ∈ᴵ(aᵢ−tᵢ)₊≥D 的集合累加 ∏ᵢ∈ᴵ vᵢ/(vᵢ+tᵢ²)。",
+    "use": "旧 42 的单点特例给首式，独立和非负性把选择界升级为多块覆盖。32 需另证带权矩阵控制。",
+    "test": "774 组独立小表通过。三块共用失败位及允许负值均有反例。",
+    "check": "已试算",
+    "source": [
+      "community-hour/proposals/6.json",
+      "community-hour/6.zh.md",
+      "community-hour/6-check.py",
+      "resume2232/community-map.json",
+      "deep/audit-positive-graph.md"
+    ]
+  },
+  {
+    "id": "6.1.3",
+    "title": "保住分段二次式和删段代价",
+    "type": "复用",
+    "grade": "中等",
+    "need": [],
+    "old": [
+      29
+    ],
+    "target": "两整数商的共同连续段至多 3+2𝒟 段，长段上保留两二次式与原遮罩。删短段总损失 Oₐ(L⁻³)。",
+    "use": "旧 29 取 σ=1/4、截距 b,d，分母和系数 p² 外置。总损失支持任何条件选样。",
+    "test": "N=600,Q=8,p=89,s=4 的几何例遍历 126,736 组参数，288 次有序命中。",
+    "check": "已试算",
+    "source": [
+      "deep/audit-short-list.md",
+      "resume2232/community-map.json",
+      "deep/audit-positive-graph.md",
+      "community-hour/6-check.py"
+    ]
+  },
+  {
+    "id": "6.1.4",
+    "title": "从一阶行质量到正确阈值",
+    "type": "复用",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      27
+    ],
+    "target": "真实行均值 (4−G)/3+o*，模型行均值 1+oₐ，G=0 时未删段 PP 均值≥16/9−o*，带符号下阈为 1/9。",
+    "use": "由行质量和截距均匀性得未删段均值。27 在全域匹配，受限版用平移。",
+    "test": "核对分母保留互素、抽样表不加单位条件、两混合符号及删对角精确式。素数幂误差只给绝对均值。",
+    "check": "已纸验",
+    "source": [
+      "slopes/joint.md",
+      "scout/marked-prime-errors.md",
+      "deep/audit-positive-graph.md"
+    ]
+  },
+  {
+    "id": "6.2",
+    "title": "要从真实双素数获得什么算术上界",
+    "type": "组合",
+    "grade": "研究级",
+    "need": [
+      "6.2.1",
+      "6.2.2"
+    ],
+    "old": [],
+    "target": "如有原测度至少 N⁻ᴬ 的共同参数集，且条件正权上界≤16/9−2ε，则中央无表示与 6.1 冲突。",
+    "use": "马尔可夫使低值事件在条件下至少占 ε/(16/9−ε)。该推导已给，算术上界未给。",
+    "test": "0<ε<8/9，所有层共用一个事件，固定 A，逐个大偶数。",
+    "check": "待核",
+    "source": [
+      "deep/positive-graph.md",
+      "community-hour/6.zh.md",
+      "deep/audit-positive-graph.md"
+    ]
+  },
+  {
+    "id": "6.2.1",
+    "title": "用同一网格保留完整组合权",
+    "type": "工具",
+    "grade": "中等",
+    "need": [],
+    "old": [],
+    "target": "两真素数、去对角、长段遮罩下，用严格超越 mh 的层数乘 h 代替完整组合权乘积，误差在 0 和 hU° 之间。",
+    "use": "h=L⁻⁵ 时全局任意参数集误差 Oₐ(1/L)。可接正计数估计。",
+    "test": "150 组有理格点和遮罩，含零点和恰落格点。",
+    "check": "已试算",
+    "source": [
+      "community-hour/6.zh.md",
+      "deep/positive-graph.md",
+      "community-hour/6-check.py"
+    ]
+  },
+  {
+    "id": "6.2.2",
+    "title": "同一个参数集上的联合计数",
+    "type": "开放",
+    "grade": "研究级",
+    "need": [],
+    "old": [],
+    "target": "能否给出原参数事件 Pr(E)≥N⁻ᴬ，h=L⁻⁵，且 E(Vₕ|E)≤16/9−2ε？",
+    "use": "须保留整组合权、素标签和两真反射，未拆开联合算术困难。",
+    "test": "提交同一参数集上各层加权上界及和，或给筛选规则的有限失效标签、两商、权和原概率。",
+    "check": "待核",
+    "source": [
+      "community-hour/6.zh.md",
+      "deep/positive-graph.md"
+    ]
+  },
+  {
+    "id": "6.3",
+    "title": "允许逐块选择的另一充分条件",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "6.1",
+      "6.2.1",
+      "6.3.1"
+    ],
+    "old": [],
+    "target": "局部选择的条件均值总偏移≤Σ√(vᵢ(1−pᵢ)/pᵢ)，pᵢ≥L^(−3+τ)，固定 0<τ<3 时为 Oₐ(L^(−τ/2))。",
+    "use": "替代全局事件，独立选择无须交集测度下界，未估块按 B_q/B 加权收费。",
+    "test": "取 W=L⁴ 对每块用 vᵢ=Oₐ(L⁻⁵)，再加确定删段损失。6.3.1 未解决。",
+    "check": "已纸验",
+    "source": [
+      "deep/positive-graph.md",
+      "community-hour/6.zh.md",
+      "deep/audit-positive-graph.md"
+    ]
+  },
+  {
+    "id": "6.3.1",
+    "title": "有预算的局部上界",
+    "type": "开放",
+    "grade": "研究级",
+    "need": [],
+    "old": [],
+    "target": "能否逐块给局部事件 pᵢ≥L^(−3+τ) 与条件层和上界，连同未估块的质量收费合计≤16/9−ε？",
+    "use": "允许部分区块先做，剩余须按原分母收费。",
+    "test": "报告各块概率和余下可用质量。单块改善或只报坏块个数不足。",
+    "check": "待核",
+    "source": [
+      "community-hour/6.zh.md",
+      "deep/positive-graph.md"
+    ]
+  },
+  {
+    "id": "6.3.2",
+    "title": "选择规则究竟改变了哪一部分",
+    "type": "工具",
+    "grade": "中等",
+    "need": [],
+    "old": [],
+    "target": "条件联合位置核 K 给未删均值下降上界 Σf(p⁻²−K)₊。只筛斜率时差为零。",
+    "use": "可先排除保持联合核的选择，非主链前提。",
+    "test": "令 A=C,b=d 时两边各自仍均匀，互异命中为零，概率 1/(sp)。",
+    "check": "已纸验",
+    "source": [
+      "community-hour/6.zh.md",
+      "deep/positive-graph.md"
+    ]
+  },
+  {
+    "id": "6.4",
+    "title": "检验能否把两个真素数的贡献整体删掉",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "6.1.1",
+      "6.1.3",
+      "6.4.1",
+      "6.4.2"
+    ],
+    "old": [],
+    "target": "假定带内行数下界，N^.13≤Q 且 2Q≤N^(2/15) 各完整块长段命中≫S²Q/L⁵，同时失败概率 O(L²/W)。",
+    "use": "检验真双素数正子和不能绝对删除。不给净上界，不计入母题证明。",
+    "test": "核对条件均值 M(M−1)/p²、方差只对全分布成立、退化参数损失 O(N^−.7)。",
+    "check": "已纸验",
+    "source": [
+      "deep/affine-real.md",
+      "community-hour/6.zh.md"
+    ]
+  },
+  {
+    "id": "6.4.1",
+    "title": "留下足够多有绝对标记的行内位置",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "6.4.1.1",
+      "6.4.1.2",
+      "6.4.1.3"
+    ],
+    "old": [],
+    "target": "带内每行绝对标记至少 10⁻¹⁰ 的真素数反射数≪SK_q/L²，除 Oⱼ(QL⁻ᴶ) 行外至少 SK_q/L²。",
+    "use": "以解析筛输入为条件，初始 2.94 减去 .88 和 .23 后仍大于 1。",
+    "test": "检验所有常数对小 a 一致，初始行和筛分母另列。",
+    "check": "已纸验",
+    "source": [
+      "deep/affine-real.md",
+      "community-hour/6.zh.md"
+    ]
+  },
+  {
+    "id": "6.4.1.1",
+    "title": "从有限最优筛平方到双根区间",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      66,
+      39
+    ],
+    "target": "偶 N、(c,N)=1、U₀=N/c，1≤R<U₀/4，区间 [U₀/4,3U₀/4] 的 r,N−cr 双素数个数≤U₀/(2G_R)+R²(1+log R)²。",
+    "use": "66 给最优下闭平方，逐局部根数与区间余项需另证。39 为单一整除。",
+    "test": "126 个有理数区间核对筛系数、主项、误差和素数点上界。",
+    "check": "已试算",
+    "source": [
+      "community-hour/6.zh.md",
+      "deep/affine-real.md",
+      "community-hour/6-check.py",
+      "resume2232/community-map.json"
+    ]
+  },
+  {
+    "id": "6.4.1.2",
+    "title": "组合权接近零时的几何损失",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [],
+    "target": "在明确的双根与调和质量上界下，舍去 |Ξ|≤10⁻⁵ 的损失小于 1.11 SK_q/L²。",
+    "use": "三维缺额网格覆盖五因子型，另估进入标记的小区间，确保阈值与 a 无关。",
+    "test": "δ=10⁻⁶，调和误差 10⁻¹⁰，两个费用小于 .88 与 .23，试 76,481 组缺额格点。",
+    "check": "已试算",
+    "source": [
+      "community-hour/6.zh.md",
+      "deep/affine-real.md",
+      "community-hour/6-check.py"
+    ]
+  },
+  {
+    "id": "6.4.1.3",
+    "title": "初始行及筛分母的解析输入",
+    "type": "复用",
+    "grade": "研究级",
+    "need": [],
+    "old": [],
+    "target": "所需解析前提为线性下筛与平均余项给 2.94 的初始行，双根 G_R∼(log R)²/(2S)，带内素数调和质量统一。",
+    "use": "来自真实命中原稿，独审另列，不拟为新题。",
+    "test": "核对 37/75<1/2，2/.46²<10，常数试算不证明解析余项。",
+    "check": "待核",
+    "source": [
+      "deep/affine-real.md",
+      "community-hour/6.zh.md"
+    ]
+  },
+  {
+    "id": "6.4.2",
+    "title": "保留本原、不可约且局部可容许的多项式对",
+    "type": "工具",
+    "grade": "中等",
+    "need": [
+      "6.1.3"
+    ],
+    "old": [
+      29
+    ],
+    "target": "两非零异斜率段中，不本原或可约造成的双素数命中至多八个。保留段有一次大素数命中即给每个素模的联合可容许性。",
+    "use": "第 29 项给段内多项式，内容、分解和模素数根数再筛出真正可用的多项式对。",
+    "test": "小例保留 108 次命中，逐检模 2、3、5、7、11、13 的单位类。",
+    "check": "已试算",
+    "source": [
+      "deep/affine-real.md",
+      "community-hour/6.zh.md",
+      "community-hour/6-check.py"
+    ]
+  },
+  {
+    "id": "6.5",
+    "title": "排除的捷径与已有接口",
+    "type": "排除",
+    "grade": "中等",
+    "need": [],
+    "old": [],
+    "target": "命中两个真素数便可按等权代替整组合权，或素标签一致便可无损延拓到合标签。",
+    "use": "阻止用不充分的支撑或延拓替换真实统计。",
+    "test": "N=200002,q=3，三真反射为 148147、149893、150001，首项组合权精确为零。",
+    "check": "已反驳",
+    "source": [
+      "community-hour/6.zh.md",
+      "community-hour/6-check.py",
+      "deep/weighted-graphs.md"
+    ]
+  }
+]

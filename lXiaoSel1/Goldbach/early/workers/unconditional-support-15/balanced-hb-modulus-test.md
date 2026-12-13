@@ -1,0 +1,53 @@
+# Three-group dispersion on the high singleton
+
+**Decision.** For the mark \(r\) with \(t=\log_N r\in[.375,.39)\), the tested three-group distribution estimate does not justify raising the total level to \(v=.517\). There is an open set of exponent boxes in the published prime decomposition on which every permitted choice of bilinear variable fails for the intact mark. Splitting the mark itself covers some new terms. A different theorem gives genuine above-half distribution for some intact-mark moduli at total exponent .5001. Neither supplies the upper bound on the complete singleton. The obstruction below is to these particular proof steps.
+
+## A physical coefficient that requires distribution
+
+An ordinary single-mark upper sieve on \(n=N-p\) uses \(m=rd\), with \((m,N)=1\), \(d\) a squarefree sieve divisor for \(n/r\) and \(r\) prime. The desired total modulus scale is \(N^\gamma\) with \(\gamma\le .517-\varepsilon\); at the top \(\log_N d\) approaches .127–.142 across the mark band. The sharp residual test can be lowered to exponent \((v-t)/2\) for the elementary upper price. At \(v=.517\) this price is
+\[
+\frac4v\log\frac{.39(v-.375)}{.375(v-.39)}=1.16720065219\ldots .
+\]
+At \(v=.5\) it is 1.33643267730. The matched physical upper must beat 1.228861 or 1.172385 to escape the previous zero-marker or all-marker dual certificate, respectively. Reaching either price alone would leave the Goldbach positivity question open.
+
+For each original prime box of size \(x\asymp N\), the discrepancy is for \(p\equiv N\bmod rd\) and has exact coprime mean. In logarithms to base \(x\), write \(u=\log_x U\) for the first data group and \(q,s,h\) for the three modulus groups, with \(q+s+h=\gamma+o(1)\). With \(\vartheta=7/32\), necessary limiting tests for the direct three-group input include
+\[
+q<u,\quad 2u+s+2h<1,\quad
+\vartheta+u+q+5s+2h<2,\quad
+(1+2\vartheta)u+q+(5-2\vartheta)s+(2+2\vartheta)h<2.
+\]
+All the following successful substitutions leave fixed strict margins. Failures violate even the weak limiting inequalities. [Lichtman, Proposition 5.2](https://arxiv.org/html/2309.08522#S5) · [Guo et al., Proposition 3.1](https://arxiv.org/html/2612.04463v1#S3.SS1) · [Wang–Zhu–Song, §§3.1 and 3.7–3.11](https://arxiv.org/html/2612.04863v1#S3)
+
+## An open box in the actual ordinary-prime decomposition
+
+In the order-three Heath–Brown identity, the \(j=2\) summand has four slots with weights \(\mu,\mu,\log,1\). Take all four logarithmic lengths in \((.248,.252)\), constrained to sum to one. Both Möbius variables meet the \(x^{1/3+o(1)}\) upper cutoff; the roughness \(P^->x^{1/(\log\log x)^3}\) allows prime values in each slot. This is a relative open subset of the three-dimensional exponent simplex. Consider \(.51\le\gamma<.517\).
+
+- For a singleton \(U\), \(u<.252\). Putting the prime mark in the first modulus group would force \(q\ge .375>u\). In the second it forces \(\vartheta+u+5s\ge7/32+.248+5(.375)>2\). In the third it forces \(2u+2h\ge2(.248)+2(.375)>1\). The \(o(1)\) changes of scale leave these strict failures intact, regardless of the factorization of \(d\).
+- From the first two inequalities it follows that \(\gamma=q+s+h<1-u-h\le1-u\), up to the negligible change of scale. Any pair or larger subset of the four slots has \(u>.496\), whereas \(1-\gamma\le.49\). The empty group cannot satisfy the first inequality. Thus even arbitrary regrouping of the four whole slots cannot find an admissible \(U\). For each fixed \(\gamma>1/2\) the same construction works after narrowing the neighborhood of \(1/4\).
+- The no-medium lemma assumes every nonshort slot exceeds \(x^{1/3+\delta/4}\); all four slots here are medium. Fixing two Möbius slots and completing the other two by the source's two-interval square-root Kloosterman bound gives the exponent \(1/2+3\gamma/2\) at the centre, already above 1. Fixing three slots for elementary one-interval completion gives \(3/4+\gamma>1\). These upper bounds cannot establish the required saving.
+
+This is a term-by-term obstruction. To see the role of cancellation, take four distinct prime slot values in this box and designate one as the logarithmic slot. For the configurations with exactly these four nonunit slots the \(j=2\) multiplicity including sign is \(-3\cdot 6=-18\). In the \(j=3\) summand the nonunit Möbius counts one, two and three contribute respectively \(-18,+36,-6\). Their sum with \(j=2\) is \(-6\) per designated logarithm. The **full** identity sums to \(\Lambda(p_1p_2p_3p_4)=0\) on these composite products. Other groupings, including those placing two factors in one free slot, take part in that cancellation. The calculation makes no claim of a nonzero discrepancy for actual primes and leaves cancellation across different charts open.
+
+The support issue is relevant even to fine smooth sieve divisors. For the standard upper Rosser support with cubic prefix tests, for instance, one can take 512 distinct primes of nearly equal logarithmic size \((.515-t)/512\) in a residual \(d\) of exponent near \(.515-t\). All residual prefix products with the two extra copies of the terminal prime are bounded by \(dP^+(d)^2<N^{.517-t-\eta}\) for some fixed \(\eta>0\). All factors meet the residual cutoff. Hence a level-.517 claim cannot discard this modulus band on the basis of the ordinary support inequalities. A custom upper sieve that omits part of it needs its own density calculation.
+
+## Splitting the modulus mark helps in a different set of terms
+
+Apply the same order-three identity at the scale of \(r\). In a rectangular term with two independent free modulus factors of exponents near \(t/2\), place those factors in modulus groups one and two and all of \(d\) in group three. At the exactly balanced splits the two exponents range from .1875 to .195 and \(h\le .142+o(1)\). For any one of the four medium data slots, \(q< u\), and upper bounds for the other three left sides are respectively .983, 1.92475 and 1.7930625. Hence a neighborhood of these splits meets the full three-group test even at level .517. This is an applicable distribution estimate for separated bounded coefficients on these rectangles with the usual rough, Siegel–Walfisz first data variable. Freeze endpoint-dependent sieve choices on boxes, normalize logarithmic weights, and retain the same coprime residue condition. The modulus slots refer to signed terms of an identity; proving this termwise estimate gives no positive fraction of the full sieve return.
+
+There is also a term with only the logarithmic modulus slot nonunit, with coefficient \(\binom31-\binom32+\binom33=1\). At genuine primes \(r\) every nontrivial modulus factorization is absent by unique factorization. In the identity for \(\Lambda(r)/\log r\) this term is a smooth free (or rough-truncated free) long variable of size \(x^t\), on which factoring into the three required sizes still fails in the four-quarter data chart. Other signed terms cancel its nonprime support. Treating this surviving long sequence as a modulus interval may enable a different estimate using its smoothness.
+
+The usual triply well-factorable prime theorem does not automatically treat the intact marked coefficient. The definition requires a factorization for every triple of capacities, including three equal capacities \(x^{\gamma/3}\). A modulus with prime divisor \(r\asymp x^{.38}\) cannot be represented within those capacities. Subdivision of the small sieve primes cannot change this fact. [Lichtman, Definition 1.4](https://arxiv.org/html/2309.08522#S1.SS1)
+
+## Two large-residue comparisons
+
+1. **A genuine above-half subcase.** In Maynard's Theorem 1.2 take \(\delta=.0001\) and modulus factor exponents \((.3951,.025,.080)\). Their sum is .5001, and the theorem's open conditions are \(.004<.025<.0493\) and \(.0762<.080<.0846\). Place the whole prime \(r\) and a small part of \(d\) in the first factor. The other two factors must come from \(d\). The choice \(a=N\) has the same residue modulo the first two factors for every third factor and hence satisfies the theorem's residue quantifier. On the portion with this factorization its absolute-sum estimate permits the bounded sieve coefficients, selecting one representation if needed. The theorem gives arbitrary logarithmic saving. Its stated range is \(\gamma<.501\); even a full elementary level .501 would price this singleton at 1.32512909, above both thresholds. Theorem 1.1 instead permits a weaker error \(O(\delta\pi(x)+x(\log\log x)^2/\log^2 x)\), insufficient at fixed \(\delta\) for this application; Theorem 1.3 is a minorant where an ordinary-prime upper sieve is needed. [Maynard, Theorems 1.1–1.3](https://arxiv.org/pdf/2006.08250)
+2. **The Titchmarsh variable.** On a full-product box, switching \(rd\) in \(N-p=rdk\) gives \(k\asymp x^{1-\gamma}\), which may be below the square root. The condition that \((N-p)/k\) is \(d\) times a prime in the marked band, with the prescribed signed sieve coefficient on \(d\), remains. Fixing \(d\) and switching \(r\) instead leaves modulus \(dk\) of exponent \(1-t\in(.61,.625]\). Assing–Blomer–Li's Theorem 2.1 handles a shift of size \(x\), but its average over moduli is unweighted apart from progression and coprimality restrictions, and auxiliary congruence moduli are only polylogarithmic in the unconditional statement. It neither carries this prime-factor/sieve weight through the first switch nor fixes the power-sized divisor \(d\) in the second. It also states an unspecified positive excess above \(1/2\). [Assing–Blomer–Li, Theorem 2.1 and §5](https://arxiv.org/pdf/2005.13915)
+
+**Residual interface.** With \(x\asymp N\), \(.375\le t<.39\) and, in particular, \( .51\le\gamma<.517\), one needs a sufficiently small aggregate error in
+\[
+\sum_{\substack{r\sim x^t,\ d\sim x^{\gamma-t}\\(rd,N)=1}}
+\mathbf1_{\mathbb P}(r)\lambda_d^+(r)
+\sum_{p\in J,\ p\ {\rm prime}}
+\left(\mathbf1_{p\equiv N\bmod rd}-\mathbf1_{(p,rd)=1}/\varphi(rd)\right).
+\]
+Here \(J\) is a physical prime interval and the weights are the actual upper divisor weights with the residual cutoff on their parent boxes. An \(O_A(x/\log^A x)\) estimate on all needed boxes is sufficient. In the open four-quarter boxes the corresponding signed mixed term has the \(\mu,\mu,\log,1\) data convolution above. After a second modulus expansion a remaining interface is the aggregate with the unsplit free \(x^t\)-modulus slot and the independent power-sized \(d\). No tested theorem gives the full range and coefficient support; any bound obtained by exploiting cancellation among the unresolved charts must be assembled before absolute estimates. This test establishes no improved physical singleton price or Goldbach exponent.

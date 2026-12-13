@@ -1,0 +1,25 @@
+# Independent milestone review: common raw policy and physical compiler
+
+Batch97 coordinate checked before work. All three relevant fresh M78 checks have actual completed final answers. Review the precise implications and their join; do not reprove the whole Chan paper, rerun millions of quadrature cells or claim full PP. Output reviews/astra-raw-compiler-milestone-24.md with component PASS/PARTIAL/FAIL, exact hypotheses and first real missing consumer. Return to standby; long repairs go toM78.
+
+## A. Actual first-twenty raw policy
+
+Read workers/check-first-twenty-policy-22/parent-answer.md and its full self-contained source contract tasks/sixth-overlap-21-first-twenty.txt. Actual finite predicates are pinned in tasks/sixth-overlap-21-routing.md and common-policy-17-routing.md. This proof assumes the stated directed finite enclosures, physical licenses, within-family/cross-family certificates and uniform compact-input Rosser convergence. It does not independently replay those primitive certificates. The sought conclusion is: for every global raw allowanceu>0, one finite causal buffered policy frozen beforeN has normalized limsup density<=E20+u.
+
+E=U0-sum1..22Gj ALREADY includesG4. E20=E+G21+G22; removing only those two extra valuations keeps87eighthcells. Exact supplied ledgerK=8452171/1250000=6.7617368 hasK-E20-2u>8.947e-8 atitsselectedu. Do not copy the earlier author's mistaken 'noG4' wording or hypotheticaldeletions. G4 isrank6 and disjoint fromshortsixthinteriors by t6cutoff. Actual G13/G14 interiors are separated byF=D(x+p)-A(x)<=0versus>0; closed1867faces reallytouch. G7oldpair17 requiresC<=V33 whileG14hasC>V33, so oldvaluesstand.
+
+Check commonancestor choices, signed residual telescoping, unchanged historicalgates, actualrank7 support for87eighthcells and one global approximationallowance. Boundedness on an already trimmed compact set ALONE does not prove negligible omitted tails: verify the actual positive last-coordinate/residual bounds, true fifth fbar threshold and anyfallback/switching tails, using suppliedsource formulas as needed. Preserve structural equality/openinheritregions. A genuine gap goesbacktoM78; a hypotheticalmissingnumericu certificate isnotautomaticallynecessary if uniformapproximation provesexistence.
+
+## B. Direct mesh theorem
+
+Read workers/check-raw-mesh-endpoints-23/parent-answer.md WITH reviews/raw-mesh-23-statement-join.md, and consult original workers/derive-raw-mesh-endpoints-21.txt for the exact definition. Fresh checker23's repaired proof establishesc>=lambda_rough byfinalparity, not by falselyclaimingcformsaprefixtree. For fixed finite prefix-local constant caps L<=Theta with Theta=299/500, exactN-independentlabels andimmutablehistories, J>Theta/omega+2, c=0aboveJ, evenfinaluselower<= andoddfinalupper<. All mismatch lies in a finite union of ORIGINAL affine-gate slabs; the state count is independent of tau. There is no tau^-J cell-count loss. Uniformmoving-centerMertens gives explicitC(T,omega,J)tau+o_N inV_N(z)units. First-exit full-to-roughcomparisonhascorrectsign. Actualdescendingordergives support<=N^(Theta+(J+2)tau), evenataclosedlowercornerwithnorawinteriorpoint.
+
+The fresh answer mistakenlywritesTheta/500; correctTheta=299/500asrootnote. It explicitlyacknowledgestheproofonlyneedsL<=Theta. Explicitrankcutoffwasintheoriginaltaskandisretained. UniformV_N(N^c)normalizationisprovedbythefreshchecker, includingmissinglargedivisorsN. Checkthatproofanditsinterfaces.
+
+## C. Signed small-prime assembly and actual join
+
+Read workers/check-signed-beta-assembly-21/parent-answer.md as the correctedproof, notoriginalauthor19. TheclassicalsourceinputisSuzuki'sTWO-SIDEDRosserboundsforg_NwithactualprimesdividingNdeleted; uniformdimensiononeKischeckedthere. Bminus<=I_small<=Bplus. Forc(d)>0useupperbeta; fornegativecuseLOWERbeta beforemultiplyingthesign. Unique small/roughdecomposition gives |rho|<=1,squarefree(q,N)=1, andpointwise sum_{q|n}rho(q)>=I_full(n) for everyintegerincluding0. Absolute roughEulermassO(rho0/omega)andVw/VzsameyielderrorO(exp(-c/eta)omega^-2)+Ctau+o. ell_beta=nu0eta,omega=nu0eta²; fixeta,thenJ,thentau,thenN; supportinflation+ell_beta<.001;spendphysicaluONCE. CorrectedTminus sign,coefficient-versus-divisorsumandnegativeintegercasesareinthisfreshproof.
+
+Crucialjoin: doesAconstructa literallyfinitepiecewise-CONSTANTrawpolicy meetingB'sCC, with the same actual whole-boxlicenses andpositive reserves? Source coefficientappendix gives explicitconstantGamma-2e atthirdcoarseboxes andcompacthigherchanges, but the fullrealizationmustbe assessed. Ifyes, combiningA/B/Cwould giveoneactualphysicalupperrho withsupportN^.599, norm<=1, positivityanddensity<= (E20+2u+o)C_N/logN < (K+o)C_N/logN. Ifnot, adopt only the conditionalcomponenttheorems andnameexactremainingbridge.
+
+Even a successfuljoin DOES NOT prove all-mediumchartfactorization/coverage, unrestrictedmeanreplacement, fullPP orG1.747. Earlierindependentanalyticentries13/18remainseparate. The newL+EH conditionalG1.39390 review23 isunrelatedandmustnotchangeconditionhere. No newLeanexecution orformal/private/publicsubmissioninthismilestone.

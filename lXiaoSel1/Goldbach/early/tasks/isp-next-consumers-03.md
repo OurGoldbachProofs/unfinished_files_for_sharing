@@ -1,0 +1,10 @@
+# Two ISP arithmetic tests after the finite corrections
+
+**Decision.** Commission two bounded M78 derivations. The existing least-factor tree has its own independent review. The inputs here are a cap on the physical shifted-prime weights and an explicitly defined randomization of source multipliers. These tests share no hypothetical Type II estimate.
+
+| Test | New information and inexpensive check | Decision rule |
+| --- | --- | --- |
+| Capped residue capacities | Compare capped and uncapped alternatives on exactly the same eight residue masses of the genuine sequence at $N=1000$, $501\le n\le899$. Full mod-30 progressions give more data than the old four divisibility moments. The supplied table permits integer primal and real dual certificates without an optimizer. | Record a finite positive certificate if the compulsory spills into good atoms are proved. Then test whether distinct multiples of an auxiliary prime cube can accommodate every true residue mass asymptotically. Price the common modulus and interval. If only a fixed-wheel countermodel works, state its scope. |
+| Exchangeable slots and a physical mixed variance | Average the actual 57-slot source list over all assignments of genuine prime factors from two complementary ranges. Their products occupy $(0.6N,0.726N]$, so a mixed divisibility count is a single shifted-prime bit. Compute the means and variance at zero, one and two hits, then normalize by the response to one genuine pair. | A positive result needs an independent arithmetic estimate which survives normalization. If all symmetric mixed responses leave the same unit coefficients on the physical product moduli, retain that exact obstruction. Ordinary progression inputs at level near $N^{1/2}$ miss even the larger individual factors. |
+
+The old $N=1000,D=5$ bad measure used masses 45, 48 and 1 on three atoms. The old $N=1004$ example showed a positive value on the composite 793 when the palette missed its factors. Neither resolves these modified tests. No change to $G(a)$ is claimed.

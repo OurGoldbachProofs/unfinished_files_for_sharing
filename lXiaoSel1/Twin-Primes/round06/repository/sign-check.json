@@ -1,0 +1,238 @@
+{
+  "repo": "CGandGameEngineLearner/goldbach-proofs",
+  "pin": "e0f42bed52b4ce99e698eecda11ebf792958eeec",
+  "local": "CGandGameEngineLearner__goldbach-proofs@66a1873259ef2d3d3484ba4d5c8053dcadfe99bf",
+  "files": [
+    {
+      "path": "Goldbach/ExploreLiouvilleParityCancellationToGoldbachGap.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/ExploreLiouvilleParityCancellationToGoldbachGap.lean",
+      "sha": "a32a8d3ff13ebef79a395a02d06a6c6927a0e3ad",
+      "sha256": "1a2efedea773dd6d997d0130184766ee5a0ef1c5af76ea888a2f2f7e533f1464",
+      "local_match": false
+    },
+    {
+      "path": "Goldbach/ExploreLiouvilleStrictCancellationGoldbachCriterion.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/ExploreLiouvilleStrictCancellationGoldbachCriterion.lean",
+      "sha": "f0542a51daeb3b9ae37f1d68b282bdbb7d019318",
+      "sha256": "2a17bede9b282bc93ca184d5151812312b8464a35442bbce9cd9dbba377a78de",
+      "local_match": false
+    },
+    {
+      "path": "Goldbach/FixedEvenAdaptiveDivisorSquareMarkerSign.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/FixedEvenAdaptiveDivisorSquareMarkerSign.lean",
+      "sha": "dbc0d92dff61e57572188c94d201dbab336fb31f",
+      "sha256": "572f65659149537c476c413918aa71a80d7ba903571f591ce535e402776b4e30",
+      "local_match": false
+    },
+    {
+      "path": "Goldbach/FixedEvenAdaptiveTripleSharedLabelPrice.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/FixedEvenAdaptiveTripleSharedLabelPrice.lean",
+      "sha": "6fad07a3dd5839322b4619a8b28e3950a5b0140e",
+      "sha256": "34581df209f35f4c3a9d745b3bc3e9e729c7b4162fbaa260e5436b32927379d2",
+      "local_match": false
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit.lean",
+      "sha": "49d882113f9766dc15c49aa86f82521dc3ddb502",
+      "sha256": "13d9df69ef309e2140fbe339ce81c8ec80b0f5dd06d4cfdf9d037d3d7121ceb7",
+      "local_match": false
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BAActual.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BAActual.lean",
+      "sha": "a15f9bf7259c4e0f912ffa9103b745f4686960f8",
+      "sha256": "3177a019bde513abb02511fd748c49014b94f5846bbb693a1f4a21d376e6c132",
+      "local_match": false
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BALink.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BALink.lean",
+      "sha": "9f7019e3fdf2212bc7e055ddbd61343f635e35ba",
+      "sha256": "7b44b6eec1b3a963d66406ea7179c371ee9fe89c924070573af69f91e4dada77",
+      "local_match": false
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BDSign.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BDSign.lean",
+      "sha": "199c4fc1f970d58b142a1f0e434b5fda38b704fd",
+      "sha256": "9194461af331d9f3b73969385463e50400d47edc0d0e72b8bdd1ebc9a7a1898b",
+      "local_match": false
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BSResult.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BSResult.lean",
+      "sha": "f9b297aad6fd9424d0f93ab16104df860aa720a3",
+      "sha256": "43b5753d93ce5096e9579b0b91b746f30063187172cb0fa5e90c2679fbbdb922",
+      "local_match": false
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BSSelect.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BSSelect.lean",
+      "sha": "801e8dcc2d1f394731573d983c58215db65870f5",
+      "sha256": "2f9981a645ef7d3ea112ce7dbd35e1aff4ef67ed7a312690a28dbea809497164",
+      "local_match": false
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BWResult.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/BWResult.lean",
+      "sha": "6b17fe15779697df6329d0156096dc8a49bd7333",
+      "sha256": "05f0dd821742cb1904db64c36d5cd0cb6462fc4620c587877f4660996bf5e4a0",
+      "local_match": false
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/FSFinish.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/FSFinish.lean",
+      "sha": "e6051c4f09fff9cf8b45217379c664df2cbf5f5c",
+      "sha256": "0f3d2c8da35d3be9ca421c77f26d313f8efb411b5db054af91fe1ef49b28cd38",
+      "local_match": false
+    },
+    {
+      "path": "Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/MNResult.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit/MNResult.lean",
+      "sha": "c51b60ccfc675f262690fdb0eaec38162817d6c2",
+      "sha256": "da69b55ee17f92e534612aed170f7cdc2324e0c73258250d542ffe87a5cddd08",
+      "local_match": false
+    },
+    {
+      "path": "Goldbach/FixedEvenSharedThreeLabelCoverClippedCorners.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/FixedEvenSharedThreeLabelCoverClippedCorners.lean",
+      "sha": "57b77bda0490643f8356d64f33522ccb79905d03",
+      "sha256": "a0375e9d31831011af3e1301636f4cf5f98258046b2fa25ebfbe6bacd356295c",
+      "local_match": false
+    },
+    {
+      "path": "Goldbach/LiouvilleShiftedPrimes.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/LiouvilleShiftedPrimes.lean",
+      "sha": "a605de577a344492846b6b147c5941cbdcd8b817",
+      "sha256": "07a926adee93b106a83f8df8033d1a914a004ca7e57ac46e6182bc929cca3c2b",
+      "local_match": true
+    },
+    {
+      "path": "Goldbach/MoebiusShiftedPrimesSubexpShift.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/MoebiusShiftedPrimesSubexpShift.lean",
+      "sha": "8a277e4823a98d927b22ca280bc52084621b2582",
+      "sha256": "698751946536fecd43902e974a73c329c7da36b637c002e671c30a7a41da09f4",
+      "local_match": true
+    },
+    {
+      "path": "Goldbach/PortCorradiRoughSquarefreeLiouvilleExcision.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/PortCorradiRoughSquarefreeLiouvilleExcision.lean",
+      "sha": "201049fe1187411c97104cc1c84c7a137876a70b",
+      "sha256": "520ef311899d779b08842b305446618a0705c66773f965c8880998e90b0b800d",
+      "local_match": false
+    },
+    {
+      "path": "Goldbach/Red2RoughMobiusLeastFactorStrict.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/Red2RoughMobiusLeastFactorStrict.lean",
+      "sha": "5ec9d3808e50d76458ad8473553ea5ddbb72086c",
+      "sha256": "e4568a2e954fbc1fe3bf607b16c982add472d1210f412b8406eda5545f30c819",
+      "local_match": false
+    },
+    {
+      "path": "Goldbach/RedBRoughThreeDamping.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/RedBRoughThreeDamping.lean",
+      "sha": "4d3c4321c53a91d0535898e1af34402b2d924739",
+      "sha256": "d59adc9a9997b3aa89647e183bf09819df815eb55ba5fae4d627dd2b5e04db16",
+      "local_match": true
+    },
+    {
+      "path": "Goldbach/SynthShiftedPrimeChenUpperConstantViaBtHybrid.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/SynthShiftedPrimeChenUpperConstantViaBtHybrid.lean",
+      "sha": "2314dd0232af0d7959c92fe5a43fd11efa59ff8c",
+      "sha256": "006d0ebf7a03ae5bb04bb19d48df25f39810b477b81db434cd20eefb5dea6dc6",
+      "local_match": false
+    },
+    {
+      "path": "Goldbach/SynthShiftedPrimeRichertKuhnGoldbachP2Density.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/SynthShiftedPrimeRichertKuhnGoldbachP2Density.lean",
+      "sha": "967a232cf94e5b1042832072fa9cc18b77998495",
+      "sha256": "131245762089f12bc2bb5ad29897820e2340cef160cf65e34ecc0fe6cc12654e",
+      "local_match": false
+    },
+    {
+      "path": "Goldbach/SynthTuranKubiliusOutlierPruningForShiftedPrimes.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/Goldbach/SynthTuranKubiliusOutlierPruningForShiftedPrimes.lean",
+      "sha": "f57ee7283404d2d9958da472afbe5718c8402651",
+      "sha256": "ba0afb66e28b0a24bac76c5ad74be31846a4249c9c8e9c131f77a5eea30f2efd",
+      "local_match": false
+    },
+    {
+      "path": "SieveParity/FordDivisorParityGrhClosure.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/SieveParity/FordDivisorParityGrhClosure.lean",
+      "sha": "26681e386bdde4c3749f89f95dff2e85e9c7fd48",
+      "sha256": "d6006db8dd65795666e2532afca4003db1bf0e985bbb4e13cd3bf340fef66295",
+      "local_match": true
+    },
+    {
+      "path": "SieveParity/SignedTitchmarshGrhClosure.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/SieveParity/SignedTitchmarshGrhClosure.lean",
+      "sha": "fad046be2b0d8a082ede4c257ee609be1bf450c9",
+      "sha256": "a779438971866e61cdb544c7efb65e0b3bdcbfa56d12ed61e5a2e924bf3f5c5b",
+      "local_match": true
+    },
+    {
+      "path": "SieveParity/U4PurePrimeCapSplit.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/SieveParity/U4PurePrimeCapSplit.lean",
+      "sha": "47192e35f180e2dcc13c086e7ef299e7c56348b0",
+      "sha256": "f26465217f4af17869f4e7afdc6b828db65a61eb2f2bb6f0a5c0cae2d3ff567a",
+      "local_match": true
+    },
+    {
+      "path": "SieveParity/Z9UnconditionalType1Clearance.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/SieveParity/Z9UnconditionalType1Clearance.lean",
+      "sha": "4e7e9621b5247bbf2146ee5e1563bcdcb62eac59",
+      "sha256": "a5f2879a9506bb51c3df2330a0a11fd6128a4674374dd33200563a152e414893",
+      "local_match": true
+    },
+    {
+      "path": "TwinPrimes/DeepSieveSignedMargin.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/TwinPrimes/DeepSieveSignedMargin.lean",
+      "sha": "146e32d24af984606f14b170024d1c74ce21ebfa",
+      "sha256": "4b4432a5be5b8ccb95baae507e5ac097470f4997fa12a0af36223d100d3462e8",
+      "local_match": true
+    },
+    {
+      "path": "TwinPrimes/Gaps12Part16RoughLiouvilleSameWeight.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/TwinPrimes/Gaps12Part16RoughLiouvilleSameWeight.lean",
+      "sha": "6714275f1d7419b19501b3f772c0cb0770942872",
+      "sha256": "9d70ca6e92786f3e3de55a1e4bb44c23c8ce964f94a50e1d72adbcdafb886815",
+      "local_match": false
+    },
+    {
+      "path": "TwinPrimes/LiouvilleShiftTwoMoments.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/TwinPrimes/LiouvilleShiftTwoMoments.lean",
+      "sha": "6d77755ce9bf5a196f050eb97aea38b69e610af6",
+      "sha256": "c0e7edddf33ee3330bfb87f73f097a46eb2e20a3abd5423ffdd89d6ff38bef04",
+      "local_match": true
+    },
+    {
+      "path": "TwinPrimes/RedBFiniteTwinsDampedCurvature.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/TwinPrimes/RedBFiniteTwinsDampedCurvature.lean",
+      "sha": "403f4891fed66f003201d33254ba529ecabc4c98",
+      "sha256": "5242268b6025ca300ccc1ed1c0af2d7d07d430926ea7a6f867e7e988ead62da5",
+      "local_match": true
+    },
+    {
+      "path": "TwinPrimes/VaughanFullRowEnergySpike.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/TwinPrimes/VaughanFullRowEnergySpike.lean",
+      "sha": "542836cca33977a0fd60a233f28133718700cc23",
+      "sha256": "a2746f3f48d97cf869a14763ae2a3728672803915d7ccd34a9843eb788cec17b",
+      "local_match": true
+    },
+    {
+      "path": "TwinPrimes/VaughanLargeCellsMatchingCover.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/TwinPrimes/VaughanLargeCellsMatchingCover.lean",
+      "sha": "c5d766031016bf5db2d8b04b00c87f9c8cd46fcd",
+      "sha256": "9e801aa7774f7b64b6d628a585b9d9e9a1deb13fdc65ce834cc533e8ef2c77ed",
+      "local_match": true
+    },
+    {
+      "path": "TwinPrimes/VaughanWeightedHitTail.lean",
+      "url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/e0f42bed52b4ce99e698eecda11ebf792958eeec/lean/Conjectures/TwinPrimes/VaughanWeightedHitTail.lean",
+      "sha": "b91600c169a32ebcc45993117f52a2a6e73f6cfd",
+      "sha256": "c1833d9d2aa9f44c5e9d66dbb7ca38ec0d9652e78ddc134189ef5045683496e2",
+      "local_match": true
+    }
+  ]
+}

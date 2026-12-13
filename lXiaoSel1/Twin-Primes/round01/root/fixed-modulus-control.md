@@ -1,0 +1,16 @@
+# Exact alternate control based on fixed residue classes
+This changes the public tool's annulus D0; the finite method allows any disjoint control D0 for which rates are controlled (disjointness of D0 from D1 not needed for B1, only P∩C1=∅). It is not a proof of the original annular RCI.
+ 
+Fix w≥3 and W=∏_{q≤w}q, D0={m∈[X,2X]:(m,W)=1}. Apply PNT for fixed residue classes to p=m+2. For q>2 the p residue must avoid 0 and 2, giving q−2 choices; at q=2 one choice. By CRT the hit count is X/log X times [∏_{q|W,q>2}(q−2)]/φ(W), up to o_w(X/log X). Control mass is Xφ(W)/W+O(W). Thus
+(log X)p(D0)→ 2∏_{2<q≤w}(1−1/(q−1)^2)=:S_w.
+Write S_∞=2C2. S_w decreases to S_∞, so choose fixed w first to achieve a stipulated overshoot, then X→∞. No prime-pair assumption entered. This controls only the reference sample; the actual one-sided discrepancy remains open.
+ 
+C1 mass itself needs no shifted prime correlation: for fixed α∈(1/4,1/3) define C1 with all prime factors>X^α. Exact combinatorial form is Ω=2 or 3. The usual Buchstab asymptotic gives |C1|∼ (ω(1/α)/α−1) X/log X. One can alternatively derive that coefficient by summing k=2,3 over ordered prime factors, dividing by k! (repeats contribute o(X/log X) since each repeated prime exceeds X^α). Given the first k−1 factors of product q, the final factor is counted by PNT in [X/q,2X/q] as long as X/q≥X^α. In the log-coordinate simplex, keep final exponent ≥α+δ first for uniformity; the δ-strip contributes O_α(δ X/log X) by PNT upper estimates and prime harmonic measure. Then δ→0. Coefficient
+ G(α) = log((1−α)/α) + (1/6)∫_{t_i≥α,Σ t_i=1} dt1 dt2/(t1 t2 t3).
+Here this coefficient is an unconditional mass estimate for C1 **without A**. It is only heuristic if used to predict the number satisfying A(m): m+2 prime.
+ 
+So if independent paper estimates yield an infinite-X lower T≥(L0+o(1)) S_∞ X/log²X and a one-sided margin p(C1)−p(D0)≤(δ+o(1))/log X on the same X, then the simple positivity gate becomes L0 S_∞>G(α)(S_w+δ). This sets the exact scale and removes the reference estimate; it does not solve the difficult correlation or the numerical positivity. Use the original annular model in parallel; report the modified sampling cleanly.
+
+
+## Concrete α=1/8 benchmark: a 20% one-sided slack would suffice
+Fix α=1/8 and use Bombieri–Vinogradov with sieve level θ=.5−ε. Standard lower linear sieve gives T≥(4.35+o(1))S∞X/log²X, choosing ε sufficiently small since e^{-γ}f(4)/α = 4 log 3 >4.39. For the composite mass, Buchstab at u=8 gives |C1|=(8ω(8)−1+o(1))X/log X. A simple uniform rigorous coarse bound is ω(u)≤.57 for u≥2: for 2≤u≤3, (1+log(u−1))−.57u is concave and peaks at u=1+1/.57, with max −log(.57)−.57<0; use (uω(u))'=ω(u−1) inductively on later unit intervals to preserve .57. Thus |C1|≤(3.56+o(1))X/log X. Choose fixed W so S_w≤1.01 S∞. It would suffice to prove for this one test, independently, p(C1)−p(D0)≤(.20 S∞+o(1))/log X along unbounded X, since 3.56×1.21=4.3076<4.35. No need absolute error, effective asymptotic for C1 hits, general PPT assertion, or numerical equality of models. This is an unconditional control/mass and rough-total gate with one explicitly unproved fixed-correlation item. Claim no advance on that item here.

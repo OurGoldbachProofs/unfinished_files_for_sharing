@@ -1,0 +1,633 @@
+[
+  {
+    "id": "2",
+    "title": "共同余因子有序异素数对的系数一",
+    "type": "母题",
+    "grade": "研究级",
+    "need": [],
+    "old": [
+      12,
+      32,
+      42
+    ],
+    "target": "ν=.1663 固定，沿全部充分大偶数问 limsup Q_N/Π≤V(ν)，其中 Q_N 只计有序 p≠q。",
+    "use": "2.3 表明若成立则排除所有充分大偶数中的例外。2.1 仅给等价条件和较弱上界，尚未拆掉真正的算术难点。",
+    "test": "任一固定档的正部偏差保持正比例即否定这个上界。仅在平均 N、单独某个 r 或只控制两项边际均不合格。",
+    "check": "待核",
+    "source": [
+      "round2/scale-pairs.md",
+      "round2/scale-tail.md"
+    ]
+  },
+  {
+    "id": "2.1",
+    "title": "全尺度上界与逐档正部的等价条件",
+    "type": "组合",
+    "grade": "研究级",
+    "need": [
+      "2.1.1",
+      "2.1.2",
+      "2.1.4",
+      "2.2"
+    ],
+    "old": [
+      38,
+      39,
+      41,
+      42
+    ],
+    "target": "固定 0<ν≤.1663。V_N/Π→V(ν)，1≤liminf Q_N/V_N≤limsup Q_N/V_N≤K_c。上界一等价于每个固定 j、每个固定 τ>0 有 H_{j,τ}=o(Π)。",
+    "use": "在 2 中定位必须改进的逐档估计。等价不表示它已变容易。",
+    "test": "档数固定后取 x 极限，再放开档数。不可在短端补回平方对角。",
+    "check": "已试算",
+    "source": [
+      "round2/scale-pairs.md",
+      "round2/scale-tail.md",
+      "scout/audit-four-mark-alternative.md",
+      "community-hour/2-check.py"
+    ]
+  },
+  {
+    "id": "2.1.1",
+    "title": "固定档的一阶真素数质量与模型校准",
+    "type": "工具",
+    "grade": "研究级",
+    "need": [
+      "2.1.3"
+    ],
+    "old": [
+      38,
+      39,
+      41
+    ],
+    "target": "对每个固定 j，V_j/Π→2 log(2)√b_j，T_j=V_j+o_j(Π)，J_j=o_j(Π)。P⁻(r)<y 的 V_j 质量为 O_j(Π L^(-.9)+x^(3b_j)y)。",
+    "use": "给方差基线及低粗糙度损失。以最大区间 BV、Mertens、素数定理及约数矩为前提。",
+    "test": "真实模数为 p[d,e]，≤x^(3b_j)，最大指数 .24945。切换的两个端带须各付 O_j(1/L) 调和质量。",
+    "check": "已纸验",
+    "source": [
+      "round2/ford-variance.md",
+      "round2/audit-scale-pairs.md"
+    ]
+  },
+  {
+    "id": "2.1.2",
+    "title": "任意粗矩形上界转移到事后选行和超标二阶损失",
+    "type": "工具",
+    "grade": "困难",
+    "need": [
+      "2.4",
+      "2.1.1"
+    ],
+    "old": [
+      11,
+      16,
+      39,
+      73
+    ],
+    "target": "固定 j 和 K>K_c，对每个 A，粗行上 ∑(F_r−Km_r)₊≪xL^(-A)，全部行上 R_{j,K}=o(Π)。",
+    "use": "把矩形结论给到实际选择的超标行，并保留 W_j。需素数定理、两根筛与约数矩，具体界见正文。",
+    "test": "先取 K_c<K₁<K，统一扩区间再选超标集。检验 E_r 的二阶转移及小素因子损失，不能断言无例外行。",
+    "check": "已纸验",
+    "source": [
+      "scout/four-mark-alternative.md",
+      "scout/prime-row-tail.md",
+      "round2/scale-tail.md"
+    ]
+  },
+  {
+    "id": "2.1.3",
+    "title": "旧筛平方和真实模数的适配",
+    "type": "复用",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      38,
+      39,
+      41,
+      42
+    ],
+    "target": "取 R=⌊x^(b_j/2)⌋，整周期为 1 至 R 的公倍数。#38、39 给单素数损失和区间均值，#41 给 p[d,e] 的 τ³ 重数。",
+    "use": "供 2.1.1 使用。#42 是固定半径有号下界的参照，不能代替任意行权的正部上界。",
+    "test": "不把各档权乘进 #42 的 W=1 强制前提。快照状态不构成本地可导入结论。",
+    "check": "已纸验",
+    "source": [
+      "resume2232/community-map.json",
+      "round2/ford-variance.md"
+    ]
+  },
+  {
+    "id": "2.1.4",
+    "title": "任意行权的截断二阶界和反向正部界",
+    "type": "工具",
+    "grade": "中等",
+    "need": [],
+    "old": [
+      16,
+      42
+    ],
+    "target": "非负有限行数组、任意非负行权。对 τ≥0,K≥1，(2H₀−T+V)²≤V(Q−V−2(T−V)+J)，Q−V≤T−V+τT+KH_τ+R_K−J，H₀≤H_τ+τV。",
+    "use": "上下两向分别推出 2.1 的固定档等价。保留对角及超标损失。",
+    "test": "枚举 1500 个有理数组合含零权、空贡献、单标签行、超过 K 的行和 K 精确相等的行。",
+    "check": "已试算",
+    "source": [
+      "round2/scale-tail.md",
+      "community-hour/2-check.py"
+    ]
+  },
+  {
+    "id": "2.2",
+    "title": "异素数对短端可和",
+    "type": "组合",
+    "grade": "研究级",
+    "need": [
+      "2.2.2",
+      "2.2.3"
+    ],
+    "old": [
+      38,
+      39,
+      66
+    ],
+    "target": "0<ν≤.1663，统一于整数 J≥0，Q_{≥J}/Π≪∑_{j≥J}√b_j+x^(−.55055+o(1))，V_{≥J}/Π≪∑_{j≥J}√b_j。",
+    "use": "排除全尺度极限中的短端逃逸。V 尾由区间均值直接求和。",
+    "test": "允许 J 依赖 x。每档非空需 2b_j L≥log2，所有余数合计 ≤x^(.44945+o(1))，在除以 Π 以前计。",
+    "check": "已试算",
+    "source": [
+      "round2/scale-tail.md",
+      "round2/audit-scale-tail.md",
+      "community-hour/2-check.py"
+    ]
+  },
+  {
+    "id": "2.2.1",
+    "title": "任意平方自由强制因子下的筛平方条件均值",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      38,
+      39
+    ],
+    "target": "对任意 R≥1、平方自由 d，在包含 d 与 1 至 ⌊R⌋ 的公倍周期上，E(W_R|d∣r) 等于正文的截断 Möbius 平方和，且 ≤τ(d)²/G(R)。",
+    "use": "在双根筛保留完整 1/G(R)，补 #38 只固定单一素数的限制。",
+    "test": "周期 2310 穷举 32 个 d，包括多个小素因子、d>R 及大素数 11，核恒等式和上界。",
+    "check": "已试算",
+    "source": [
+      "round2/scale-tail.md",
+      "community-hour/2-check.py"
+    ]
+  },
+  {
+    "id": "2.2.2",
+    "title": "双根选择与共同余因子筛平方的真实区间估计",
+    "type": "工具",
+    "grade": "研究级",
+    "need": [
+      "2.2.1"
+    ],
+    "old": [
+      33,
+      65,
+      66
+    ],
+    "target": "不同素数 p,q≤2x^ν，I 上满足 x/2<pr,qr≤x，1≤R≤x^(ν/4)。两素数同时命中的 W_R 加权数 ≪ |I| S² ℋ(|p−q|)/(G(R)L²)+R²x^(.20+o(1))。",
+    "use": "在 CRT 主项中按零类先条件化，以 #66 给参考平方。再单独付区间误差。",
+    "test": "p,q 与 N 有公因子时为零。非零条件命中率为 2/(ℓ−1)。周期试算与 #65 单根条件律分开。",
+    "check": "已试算",
+    "source": [
+      "round2/scale-tail.md",
+      "round2/audit-scale-tail.md",
+      "community-hour/2-check.py"
+    ]
+  },
+  {
+    "id": "2.2.3",
+    "title": "相同根的欧拉损失在异素数对上的均值",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      13,
+      33
+    ],
+    "target": "给定 Brun–Titchmarsh 和素数计数上界，对所有 P>1，∑_{p≠q∈(P/2,2P]} ℋ(|p−q|)≪P²/log²(2P)。",
+    "use": "消掉 2.2.2 的额外行列差因子，避免尾部含 log log 污染。",
+    "test": "大 d 在 d>√P 处截断。p=q 时整数差为零，除数和步骤无效。",
+    "check": "已纸验",
+    "source": [
+      "round2/scale-tail.md",
+      "round2/audit-scale-tail.md"
+    ]
+  },
+  {
+    "id": "2.2.4",
+    "title": "排除全尺度直接恢复对角",
+    "type": "排除",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      42
+    ],
+    "target": "反驳把 Q_N 的内和改成 F_r² 后仍有一致常数倍 V_N 的说法。",
+    "use": "标定 2.1 与 2.2 的必要边界。",
+    "test": "取 N 为 2 的幂、4<X_r<5，仅有 p=3。真对角相对 Π 至少增长 √L/S²。",
+    "check": "已反驳",
+    "source": [
+      "round2/scale-tail.md",
+      "community-hour/2-check.py"
+    ]
+  },
+  {
+    "id": "2.3",
+    "title": "由紧致有号信号推出真实漏点的正对量增量",
+    "type": "组合",
+    "grade": "研究级",
+    "need": [
+      "2.1.1",
+      "2.3.1",
+      "2.3.2"
+    ],
+    "old": [
+      35,
+      39,
+      42
+    ],
+    "target": "ν=.1663，任意无界漏点列满足 liminf Q_N/Π≥V(ν)+c²/B²，c=.00102，B 见 2.3.2。",
+    "use": "说明 2 的系数一为何充分。只需 V 尾和 Q 尾非负，未借 2.2 的双根上界。",
+    "test": "J 固定，η=b_{J−1} 足够小后先取 x 极限，最后 J 增大。B 须与 J 无关。",
+    "check": "已纸验",
+    "source": [
+      "round2/scale-pairs.md",
+      "round2/audit-scale-pairs.md"
+    ]
+  },
+  {
+    "id": "2.3.1",
+    "title": "最小素因子带转完整变长素数行",
+    "type": "工具",
+    "grade": "困难",
+    "need": [
+      "2.3.3"
+    ],
+    "old": [
+      35,
+      36,
+      37
+    ],
+    "target": "固定光滑截止后，η=b_{J−1} 充分小固定。中央漏点上 ∑A(r)(F_r−m_r)≥(.00102−o_J(1))Π。支撑 η<u<ζ、r 平方自由且 P⁻(r)>X_r。",
+    "use": "保留有号差，去掉 p 依赖。给 2.3 与 2.3.4 共用。数论输入为完整粗行模型校准及双根上筛。",
+    "test": "有理样本核配对正负号，另计第二素因子在 [p,2p] 的重合带。#37 固定格不直接覆盖 X_r。",
+    "check": "已试算",
+    "source": [
+      "round2/scale-pairs.md",
+      "round2/audit-scale-pairs.md",
+      "community-hour/2-check.py"
+    ]
+  },
+  {
+    "id": "2.3.2",
+    "title": "按实际尺度重加权的对偶范数",
+    "type": "工具",
+    "grade": "研究级",
+    "need": [],
+    "old": [
+      35,
+      42
+    ],
+    "target": "固定 Φ、ζ 时，有 B<∞ 与 J 无关，使 limsup Π⁻¹∑_{j<J}∑_{r∈j}m_r|A(r)|²/b_j^(3/2)≤B²。",
+    "use": "让遗漏 V 尾消失后仍有正增量。用 Fourier 反演、Mertens 和按最大坐标积分。",
+    "test": "检查平方前提出 u，平方后总权损失为 u^(−1/2)。若先丢粗支撑再估频率，须重证主积分。",
+    "check": "已纸验",
+    "source": [
+      "round2/scale-pairs.md",
+      "round2/audit-scale-pairs.md"
+    ]
+  },
+  {
+    "id": "2.3.3",
+    "title": "普通紧致 Ford 测试与旧题边界",
+    "type": "复用",
+    "grade": "研究级",
+    "need": [],
+    "old": [
+      34,
+      35,
+      36,
+      37,
+      40,
+      75
+    ],
+    "target": "用 ν=.1663 的紧致有号最小素数测试，在所有充分大漏点取 c=.00102。",
+    "use": "2.3.1 的输入。较低两个 ν 要另带 full-layer 的扩域 (T) 等条件。",
+    "test": "按先 ε、再 Φ、再 η 的次序；不得把 .00102 换作有号分块后的原常数。",
+    "check": "已纸验",
+    "source": [
+      "scout/ford-window.md",
+      "round2/ford-compact.md",
+      "round2/audit-ford-compact.md",
+      "round2/full-layer.md"
+    ]
+  },
+  {
+    "id": "2.3.4",
+    "title": "有限档单边超标质量的充分判据",
+    "type": "组合",
+    "grade": "中等",
+    "need": [
+      "2.3.1",
+      "2.1.1"
+    ],
+    "old": [
+      42
+    ],
+    "target": "对合格的固定 J，η=b_{J−1}，K₀=⌊1/η⌋，δ=.00102/2^(K₀+1)，D_J=4 log(2)(2^J−1)/ν，τ=δ/(2D_J)。漏点列上 liminf ∑_{j<J} b_j^(−3/2)H_{j,τ}/Π ≥δ/2。",
+    "use": "只需有限档的一阶正部上界即可排除漏点。免去双根尾估计和统一 Fourier 范数，代价是极小阈值。",
+    "test": "以 W=1 覆盖有号支撑，先付全行绝对差，再减去 τ 的全部质量。检查 2 倍及 D_J。",
+    "check": "已试算",
+    "source": [
+      "round2/scale-pairs.md",
+      "round2/ford-variance.md",
+      "community-hour/2-check.py"
+    ]
+  },
+  {
+    "id": "2.3.5",
+    "title": "开放试验：固定档的单边加权上界",
+    "type": "开放",
+    "grade": "研究级",
+    "need": [],
+    "old": [
+      11,
+      41,
+      42
+    ],
+    "target": "是否存在满足 2.3.4 参数顺序的一个固定 J，使全部充分大偶数均有 ∑_{j<J} b_j^(−3/2)H_{j,τ}≤δΠ/4？",
+    "use": "这是独立的充分尝试。即使成功也没有推出 2 所要求的所有固定档渐近式。",
+    "test": "必须支持 E 按 F_r 选取，且权为 W_j。一个平均或常数 3.391153 不满足。",
+    "check": "待核",
+    "source": [
+      "round2/scale-pairs.md",
+      "scout/four-mark-alternative.md"
+    ]
+  },
+  {
+    "id": "2.4",
+    "title": "任意粗行集的四标记矩形上界",
+    "type": "组合",
+    "grade": "研究级",
+    "need": [
+      "2.4.2",
+      "2.4.3",
+      "2.4.4"
+    ],
+    "old": [
+      49,
+      50,
+      61,
+      64,
+      73
+    ],
+    "target": "固定最低素数指数和矩形比例，对任意粗行集 E 与独立素数区间 J，∑_E∑_{p∈J} a_{pr}≤K|E|#(J∩ℙ)+O_A(xL^(−A))，每个固定 K>K_c 均可。",
+    "use": "给 2.1.2 的事后选行输入。可取 K=3.391153，不能在逐矩形误差中直接取有理端点。",
+    "test": "保留真实中心区间、互素主项、粗素因子和所有加性误差。以 2.5 的代入替换旧稿预印本分布输入。",
+    "check": "已纸验",
+    "source": [
+      "scout/four-mark-alternative.md",
+      "scout/audit-four-mark-alternative.md",
+      "scout/four-mark-row.md"
+    ]
+  },
+  {
+    "id": "2.4.1",
+    "title": "指定中组及首次溢出的三组装载",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      49,
+      61,
+      64
+    ],
+    "target": "有限非增非负表，在全文的前缀平方条件及预选子集或三项条件下，三组总负载≤T−4δ，四个指数约束分别留 δ、6δ、7δ、10δ。",
+    "use": "把筛支持转成分离模数。第三容量为负时撤销预选，动态情形保留既有外组负载。",
+    "test": "穷举固定首组、负容量、动态溢出、含第四标记的非首组，核四式和总量。",
+    "check": "已试算",
+    "source": [
+      "scout/four-mark-row.md",
+      "scout/audit-four-mark-row.md",
+      "community-hour/proposals/2.json",
+      "community-hour/2-check.py"
+    ]
+  },
+  {
+    "id": "2.4.2",
+    "title": "双向后缀投影、恢复小因子及三槽分离",
+    "type": "工具",
+    "grade": "研究级",
+    "need": [
+      "2.4.1",
+      "2.5"
+    ],
+    "old": [
+      49,
+      50,
+      61,
+      64,
+      73
+    ],
+    "target": "固定正截止 h、严格内胞腔和容差，四步筛所用的每个有号层可应用正文的上下密度，误差为任意小倍 CS/L 加 O_A(xL^(−A))。",
+    "use": "恢复除数全部入 i 槽，其余两槽保持固定幂粗糙性。#64 只给奇位置投影，#61 只控制有限乘积重数。",
+    "test": "两种投影方向逐子集测试。数字 h、δ、ε₀、ξ、网格的先后次序不得倒置。",
+    "check": "已试算",
+    "source": [
+      "scout/four-mark-row.md",
+      "scout/four-mark-alternative.md",
+      "scout/audit-four-mark-alternative.md",
+      "community-hour/2-check.py"
+    ]
+  },
+  {
+    "id": "2.4.3",
+    "title": "四次素因子剥离的带号密度公式",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      64,
+      67,
+      68,
+      75
+    ],
+    "target": "给定线性筛函数微分关系及各层可达界，由三步负项的第四层上筛改进推出极限系数 K₃−G₄，具体积分见正文。",
+    "use": "把可实现的层系数与有理积分证书连接。第四层提高水平只能作为节省扣除。",
+    "test": "令 T₄=T₃ 得增益零。剩余参数 ≤2 的下筛取零，第四项只取 T₃>a+b+3c。",
+    "check": "已纸验",
+    "source": [
+      "scout/four-mark-row.md",
+      "scout/audit-four-mark-row.md"
+    ]
+  },
+  {
+    "id": "2.4.4",
+    "title": "延迟筛函数网格与有理余量",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      68,
+      75
+    ],
+    "target": "按正文指定网格和分支，K₃≤311003488071784562174371/91316809150000000000000，G₄≥11689417657/800000000000。",
+    "use": "保证固定的 3.391153 保留正余量。保留无穷尾积分的单独证书。",
+    "test": "本轮独立有理复算差与余量。全网格沿用原稿和独审两次不同实现的既有执行证据。",
+    "check": "已试算",
+    "source": [
+      "scout/four-mark-check.py",
+      "scout/audit-four-mark-row.md",
+      "community-hour/2-check.py"
+    ]
+  },
+  {
+    "id": "2.5",
+    "title": "移动余数三独立模数系数的分布估计",
+    "type": "组合",
+    "grade": "研究级",
+    "need": [
+      "2.5.1",
+      "2.5.2",
+      "2.5.4"
+    ],
+    "old": [
+      49,
+      50,
+      76,
+      77,
+      78
+    ],
+    "target": "在正文五个严格不等式下，对第一列素数区间、第二列任意有界、后两模数槽粗且三槽系数独立，∑γ_q κ_r λ_s Δ(qrs)≪_A XL^(−A)。",
+    "use": "供 2.4.2 的标记部分使用。无标记部分只需 2.5.1 的基模估计。",
+    "test": "检查是否错误取消随 N 变化的相位、误许模积任意权或要求基模与另两槽互素。",
+    "check": "已纸验",
+    "source": [
+      "scout/four-mark-alternative.md",
+      "scout/audit-four-mark-alternative.md"
+    ]
+  },
+  {
+    "id": "2.5.1",
+    "title": "主特征与共享因子的基模中心化",
+    "type": "工具",
+    "grade": "研究级",
+    "need": [],
+    "old": [
+      41,
+      63
+    ],
+    "target": "基模 Q≤X^(1/2−δ) 的 Δ(q) 绝对和有任意对数节省。在严格区域内再以 U_{q,rs} 代替真实差，非粗及不互素误差 ≪X^(1−ξ+o(1)) 加基模项。",
+    "use": "用途为保留任意右列，同时处理 q 与 rs 共享素因子的主项。另付 n∣N 的删项。",
+    "test": "核欧拉因子只取 ℓ∣rs 且 ℓ∤q。小导子用素数区间，任意右列不要求分布。",
+    "check": "已纸验",
+    "source": [
+      "scout/four-mark-alternative.md",
+      "scout/audit-four-mark-alternative.md"
+    ]
+  },
+  {
+    "id": "2.5.2",
+    "title": "共同粗素因子、中心频率与两次平方",
+    "type": "工具",
+    "grade": "研究级",
+    "need": [],
+    "old": [
+      76,
+      77
+    ],
+    "target": "原中心方差的同素数、共享粗因子部分相对代价 O(X^(−δ+o(1))+X^(−ξ+o(1)))，其余化为正文 𝒲 及目标 P²R²S₁³。",
+    "use": "保留 e(ha/(D n₁))。和 #76 核相同处自行给出证明，不调用该开放项。",
+    "test": "共享 q 与 ρ₁、交叉因子 n₁∣ρ₂ 的具体算例和原审 CRT 枚举。",
+    "check": "已试算",
+    "source": [
+      "scout/four-mark-alternative.md",
+      "scout/audit-four-mark-alternative.md",
+      "community-hour/2-check.py"
+    ]
+  },
+  {
+    "id": "2.5.3",
+    "title": "非互素底数下的倍数子序列二次重数",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      78
+    ],
+    "target": "1≤H≤S₁，1≤F，1≤d≤M=4FS₁²。D 为 1 至 M 的约数个数上界。正文的正输出五元组计数满足 d∑ C(z,w)²≤384D⁵F(HS₁)²∑_{g≤2S₁}1/g。",
+    "use": "代入 2.5.4 的收缩范数。允许不同底数共享因子、频率有正负、h 与 h′ 不同。",
+    "test": "枚举 572 组 S₁、H、d 检查显式界。55 与 77 在 h=5,h′=7 时使行列式为零，不能套 #78 的互素结论。",
+    "check": "已试算",
+    "source": [
+      "scout/audit-four-mark-alternative.md",
+      "community-hour/proposals/2.json",
+      "community-hour/2-check.py"
+    ]
+  },
+  {
+    "id": "2.5.4",
+    "title": "辅助素数嵌入与 ABL 的四个指数开销",
+    "type": "工具",
+    "grade": "困难",
+    "need": [
+      "2.5.3",
+      "2.5.5"
+    ],
+    "old": [
+      79,
+      80
+    ],
+    "target": "在 2.5 的严格区域及正文平方表达式下，非零行列式谱项的平方除以 (P²R²S₁³)² 至多 X^(−7δ/10+o(1))，零行列式直接相对节省 9δ/10。",
+    "use": "代入可随 N 变化的正整数分子，保留乘法收缩二次范数和幂损耗。",
+    "test": "小素数避开 a，验证扩权后允许 b 或 c 与 a 不互素，使用 D_A²N_AR_A 项，不得再除 S_A。",
+    "check": "已试算",
+    "source": [
+      "scout/audit-four-mark-alternative.md",
+      "community-hour/2-check.py"
+    ]
+  },
+  {
+    "id": "2.5.5",
+    "title": "ABL 分数和定理的精确纸面输入",
+    "type": "复用",
+    "grade": "研究级",
+    "need": [],
+    "old": [],
+    "target": "使用 ABL 作者版定理 2.3 的辅助模 1 特例，2θ=7/32，收缩范数 b_{nv,r,s} 如正文。",
+    "use": "作为显式分析前提。公开库同名复合题仍开放，不能视为本地已接入的工具。",
+    "test": "对照作者版第 4–5 页和既有独审，正式出版排版未逐行同核。",
+    "check": "已纸验",
+    "source": [
+      "scout/tmp/public-2005.13915.txt",
+      "scout/audit-four-mark-alternative.md",
+      "publication13/evidence/official-all.json"
+    ]
+  },
+  {
+    "id": "2.6",
+    "title": "排除以一阶校准及常数上限推出系数一",
+    "type": "排除",
+    "grade": "中等",
+    "need": [],
+    "old": [
+      12,
+      16,
+      42
+    ],
+    "target": "反驳任意非负数组只要满足一阶总量等于模型、行上限 3.391153、小对角，就自动满足有序异项对量渐近等于模型。",
+    "use": "校验 2.1 中 H_{j,τ} 条件不能由现有常数推出。此反例不否定 2 的真素数命题。",
+    "test": "两行等权，同长 m，一行全 0 一行全 2。Q/V=2(1−1/m)→2。",
+    "check": "已反驳",
+    "source": [
+      "community-hour/2-check.py",
+      "round2/model-pair-signal.md"
+    ]
+  }
+]

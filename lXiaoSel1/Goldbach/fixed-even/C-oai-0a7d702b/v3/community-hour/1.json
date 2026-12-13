@@ -1,0 +1,700 @@
+[
+  {
+    "id": "1",
+    "title": "固定偶数的零点、短等差级数与 Mellin 比值",
+    "type": "母题",
+    "grade": "研究级",
+    "need": [],
+    "old": [],
+    "target": "每个充分大偶数 N 都是两素数之和。",
+    "use": "下列分支互为备选。1.4 可无条件使用，其余谱或级数转移保留 GRH。",
+    "test": "任何允许指定单个例外或只给复合数的证明都不足。",
+    "check": "待核",
+    "source": [
+      "resume2232/mellin-screen.zh.md"
+    ]
+  },
+  {
+    "id": "1.1",
+    "title": "短零点平方和恢复中央权重",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "1.1.2",
+      "1.1.3"
+    ],
+    "old": [],
+    "target": "固定 B₀，T=B₀+log(8ℓ)，大导子短和 𝒬 满足 −o(L⁻²)≤1+𝒬≤Cφ(N)L²r/N²+O(ℓ^(−log(4)/8))。",
+    "use": "GRH 下转为中央有序素数对数 r。1.1.4 的额外分离仍待证。",
+    "test": "中心零点有重数，统计量前系数 1/N。",
+    "check": "已纸验",
+    "source": [
+      "round2/c1.md",
+      "round2/audit-c1.md"
+    ]
+  },
+  {
+    "id": "1.1.1",
+    "title": "同时局部化空间和零点高度",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      24
+    ],
+    "target": "固定归一实光滑 w，m=⌊logℓ/16⌋，平方卷积核在两外区有 4^(−2m) 乘 x^.02 或 x^(−1.02) 界，临界线高频衰减为 exp(−c exp(3|t|−31.5m))。",
+    "use": "无条件。兼顾截高和跨行泄漏，旧 24 是不同窗。",
+    "test": "3−31.5/16=33/32，单独 m^(−A) 精度不够。",
+    "check": "已试算",
+    "source": [
+      "round2/c1.md",
+      "round2/audit-c1.md"
+    ]
+  },
+  {
+    "id": "1.1.2",
+    "title": "截高和删导子后保留本原奇偶符号",
+    "type": "工具",
+    "grade": "困难",
+    "need": [
+      "1.1.1"
+    ],
+    "old": [],
+    "target": "GRH 下，1+𝒬 等于 φ(N)/N² 乘 N 整除 m+n 且 (mn,N)=1 的 Λ 双正权和，误差 o(L⁻²)。",
+    "use": "把本原零点统计量转到各行。",
+    "test": "全体诱导特征补齐主项，删导子付 L^(−3+o(1))。模 14 奇偶符号检验得 5292。",
+    "check": "已试算",
+    "source": [
+      "round2/c1.md",
+      "round2/audit-c1.md"
+    ]
+  },
+  {
+    "id": "1.1.3",
+    "title": "用正项上筛控制所有远行",
+    "type": "工具",
+    "grade": "困难",
+    "need": [
+      "1.1.1"
+    ],
+    "old": [],
+    "target": "首行非中央部分与所有高倍行归一后合计 O(4^(−2m)+N^(−1/2)L³)，无条件。",
+    "use": "利用任意长 H∈[N^.9,N] 上 jN 行素数对上界 O(κ_(jN) H/L²)，对 1≤j≤N 一致。",
+    "test": "必须另算真素数幂和 j>N 尾，不能用 √(jN) 付最短区间的舍入。",
+    "check": "已纸验",
+    "source": [
+      "round2/c1.md",
+      "round2/audit-c1.md"
+    ]
+  },
+  {
+    "id": "1.1.4",
+    "title": "指定偶数远离负一",
+    "type": "开放",
+    "grade": "研究级",
+    "need": [],
+    "old": [],
+    "target": "对同一预定对称 w 和每个充分大偶数，能否有 |1+𝒬|≥ℓ^(−1/6)？",
+    "use": "结合 1.1 给 r≫N²/(φ(N)L²ℓ^(1/6))，未降难。",
+    "test": "要独立估计奇偶差，正性本身无分离。违反序列可否定。",
+    "check": "待核",
+    "source": [
+      "round2/c1.md"
+    ]
+  },
+  {
+    "id": "1.1.5",
+    "title": "固定窗奇特征缺口沿用原问题",
+    "type": "复用",
+    "grade": "研究级",
+    "need": [],
+    "old": [],
+    "target": "沿用 RP-05 的固定光滑对称窗 Δ_W=c_W log N+M_W−K_f⁻(1,N) 及仍开放的 N^(−.49) 目标。",
+    "use": "GRH 下由显式公式与素数幂误差可得 ≫N^.51/log²N 对。",
+    "test": "官方固定窗误差 1/32 不提供此精度。互补窗相减若留下原和则不再列题。",
+    "check": "已纸验",
+    "source": [
+      "resume2232/community-research-briefs-v1.md",
+      "resume2232/mellin-screen.zh.md"
+    ]
+  },
+  {
+    "id": "1.2",
+    "title": "将比值导数换成有限个移位积分",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "1.2.1",
+      "1.2.2"
+    ],
+    "old": [],
+    "target": "固定 V2 矩心窗，1+Q=𝒫+2Σcⱼ Re J(jh)+o_B(L⁻²)，负尾迫使 1.2.3 足够。",
+    "use": "以有限移位代混合导数，保留 GRH。未取得真实样本和下界。",
+    "test": "不可混用精确中心窗或 1.1 的平方核。",
+    "check": "已纸验",
+    "source": [
+      "short-spectrum-v2.md",
+      "ratios/finite-shifts.md",
+      "audit-shifts.md"
+    ]
+  },
+  {
+    "id": "1.2.1",
+    "title": "远行产生严格负项",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [],
+    "target": "V2 的 j≥3 行权为 2−j，总贡献≤−c_B L^(−3.01(π−3)/2)/(ℓ logℓ)，B 充分大且固定。",
+    "use": "GRH 下按远行 Bessel 子窗估计，给零点统计量容许的负偏离。",
+    "test": "j=2 消失，指数 <.214。B=√L 的粗损失不足。",
+    "check": "已纸验",
+    "source": [
+      "short-spectrum-v2.md",
+      "audit-short-spectrum-v2.md",
+      "round2/c1.md"
+    ]
+  },
+  {
+    "id": "1.2.2",
+    "title": "对向平移和二阶系数",
+    "type": "工具",
+    "grade": "困难",
+    "need": [
+      "1.2.2.1"
+    ],
+    "old": [
+      9,
+      10
+    ],
+    "target": "对向平移分子且分母固定，双积分在半径 1/32 内的二阶系数可由 n=⌈C_B L⌉ 个虚移位 h=1/(128n) 提取，余项 o_B(L⁻²)。",
+    "use": "对偶乘 q^(−z) 消去导子乘子，再扣单轴项。9、10 对应移线和固定窗尾。",
+    "test": "二阶混合项正号，盘上 N^A 界须有 2C_B log4>A+2。",
+    "check": "已纸验",
+    "source": [
+      "ratios/small-box.md",
+      "ratios/finite-shifts.md",
+      "audit-ratios.md",
+      "audit-shifts.md"
+    ]
+  },
+  {
+    "id": "1.2.2.1",
+    "title": "正步长样本的二阶系数误差",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [],
+    "target": "n≥1,h>0，零常数偶多项式次数≤2n。第 j 个正节点 jh 的绝对误差≤δ 时，权 2(−1)^(j+1)(n!)²/((jh)²(n−j)!(n+j)!) 的加权和提取二次项，误差≤4δ/h²。",
+    "use": "给 1.2.2 的样本误差放大率，权绝对和≤4/h²。",
+    "test": "平方节点插值。精确复算 528 个单项式与 32 组最坏符号噪声。",
+    "check": "已试算",
+    "source": [
+      "ratios/finite-shifts.md",
+      "community-hour/proposals/1.json",
+      "community-hour/1-check.py"
+    ]
+  },
+  {
+    "id": "1.2.3",
+    "title": "有符号样本和下界",
+    "type": "开放",
+    "grade": "研究级",
+    "need": [],
+    "old": [],
+    "target": "固定选定的 B 和 n，能否逐偶数证 2ΣcⱼRe J(jh)≥−𝒫−L^(−.22)？",
+    "use": "结合 1.2 和 GRH 势必给多表示，逐样本 o_B(L⁻²) 也足够。",
+    "test": "固定偏移的结论与无精度的全纯界无效，每个样本仍需二维积分。",
+    "check": "待核",
+    "source": [
+      "ratios/finite-shifts.md",
+      "audit-shifts.md"
+    ]
+  },
+  {
+    "id": "1.3",
+    "title": "短等差级数的中央压缩",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "1.3.2",
+      "1.3.3"
+    ],
+    "old": [
+      63
+    ],
+    "target": "DH≤Y，H 个 M=M₀+bD 在 [Y,2Y]，偶数项上 ∑(‖H_M‖²₂+‖C_MT_MC_M‖²_HS)≪κ_D²√H log³(8Y)。",
+    "use": "全局 GRH 下控制整个前缀与中央压缩。普通漏点数已有覆盖。",
+    "test": "低频合成后高频按 4Y 周期处理。H=1 仍允许单个大项。",
+    "check": "已纸验",
+    "source": [
+      "round2/c2.md",
+      "round2/audit-c2.md",
+      "spectral/fu-modes-and-central-compression.md",
+      "audit-spectral.md"
+    ]
+  },
+  {
+    "id": "1.3.1",
+    "title": "全有理格均方已有覆盖",
+    "type": "复用",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      63
+    ],
+    "target": "格点误差 ∫∑_{a mod d}|F(a/d+β)−c_d(a)Z(β)/φ(d)|²≪dXΔ log²(3X)，d≤X,0<Δ≤2。",
+    "use": "已有 kc-deviation-grid-mean-square。取既约分子得所需界，按 GRH 使用。63 仅作比较。",
+    "test": "已有普通例外数，长级数第一素数位置门槛不能覆盖 H=⌊L⁷⌋。",
+    "check": "已纸验",
+    "source": [
+      "publication13/evidence/official-all.json",
+      "round2/c2.md"
+    ]
+  },
+  {
+    "id": "1.3.2",
+    "title": "提升后的局部剩余平方界",
+    "type": "工具",
+    "grade": "困难",
+    "need": [
+      "1.3.1"
+    ],
+    "old": [
+      63,
+      76
+    ],
+    "target": "在 Dα 模一的长 1/H 区间，残差能量≪κ_D XL²/√H，截至 q≤⌊H^(1/4)/4⌋，提升弧半宽 √H/(qX)。",
+    "use": "向短级数平移乘积提供均方输入，和 63、76 的有限变换不同。",
+    "test": "119880 个提升验证 d/(d,D)=q 且 d=qr 的重数≤r。",
+    "check": "已试算",
+    "source": [
+      "round2/c2.md",
+      "round2/audit-c2.md",
+      "community-hour/1-check.py"
+    ]
+  },
+  {
+    "id": "1.3.3",
+    "title": "补全主项时的局部 Ramanujan 尾",
+    "type": "工具",
+    "grade": "困难",
+    "need": [
+      "1.3.3.1"
+    ],
+    "old": [],
+    "target": "J=⌊H^(1/4)/4⌋，互素 q>J 上的 ∑ μ(q)²|c_q(M)|/φ(q)² 的级数平方和 ≪HL³/J²。",
+    "use": "统一完成主项并控制忽略的 Ramanujan 尾。",
+    "test": "先取出整除 D 的平方自由部分，J⁴≤H 后才能吸收舍入。",
+    "check": "已纸验",
+    "source": [
+      "round2/c2.md",
+      "round2/audit-c2.md"
+    ]
+  },
+  {
+    "id": "1.3.3.1",
+    "title": "任意实权的级数除数平方和",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [],
+    "target": "任意实权支撑于 [1,R₀] 且 (d,D)=1，沿 M_*+bD 的除数权和的平方总和与 H∑_{1≤g≤R₀} φ(g)(∑_{g|d}w_d/d)² 相差≤(∑|w_d|)²。",
+    "use": "R₀²≤H 且非负权时至多两倍主项。1.3.3 取 R₀=J²。",
+    "test": "3960 组精确测试。删互素条件取 M_*=0,D=2,H=6,w₂=1 时误差 3 超过 1。",
+    "check": "已试算",
+    "source": [
+      "round2/c2.md",
+      "community-hour/proposals/1.json",
+      "community-hour/1-check.py"
+    ]
+  },
+  {
+    "id": "1.3.4",
+    "title": "从一个漏点强制不同目标偏离",
+    "type": "开放",
+    "grade": "研究级",
+    "need": [],
+    "old": [],
+    "target": "单个漏点能否在 D=2 邻近级数或 D=N 的连续倍数中，强制 ω(√H L³) 个不同中央不足项？",
+    "use": "要求 H/L⁶→∞，不足按固定 φ 的中央加权质量小于一半模型计。与 1.3 矛盾。",
+    "test": "放大坐标丢失单位性，素数向量平移差平方约原范数平方的两倍。",
+    "check": "待核",
+    "source": [
+      "round2/c2.md",
+      "round2/audit-c2.md"
+    ]
+  },
+  {
+    "id": "1.3.5",
+    "title": "有限 Euler 改权的反测",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [],
+    "target": "给定 N 与固定 A>1，存在中央配对改权，右半平面零极点保持，指数和差≪√X log(2X)，所有其他大偶 M 的算术中央型改量≪M^(−1/2)log²(2M)。",
+    "use": "排查仅使用粗渐近和零位置的传播主张。",
+    "test": "所有界须同时成立。改权清空目标中央对，但改变原函数方程。",
+    "check": "已纸验",
+    "source": [
+      "round2/c2-euler-test.md",
+      "round2/audit-c2-euler.md"
+    ]
+  },
+  {
+    "id": "1.3.6",
+    "title": "全算子坏方向不能代替中央向量",
+    "type": "排除",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      76
+    ],
+    "target": "在原 Fu 及 GRH 输入下，反向平移与中央测试交叉块为零，至少 Y exp(−(log Y)^ε) 个偶数上宽度失败与中央压缩≤N^(−ρ) 共存，0<ρ<1/4。",
+    "use": "排除直接套全算子坏方向的推断。",
+    "test": "不能推块不变，不能当作对所有宽度的反驳。76 只作排重比较。",
+    "check": "已纸验",
+    "source": [
+      "spectral/fu-modes-and-central-compression.md",
+      "audit-spectral.md"
+    ]
+  },
+  {
+    "id": "1.4",
+    "title": "绝对收敛的算术谱",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "1.4.1",
+      "1.4.2"
+    ],
+    "old": [
+      23,
+      24
+    ],
+    "target": "无条件。取 β=1.01，B=log log N，直接谱的截断对数积分 bθ≤(8−4θ)B log B+Oθ(B)，固定 0≤θ<2，漏点时达同一首项。",
+    "use": "无须临界线转移，足够大的固定系数节省触发所有固定倍数的中央表示。",
+    "test": "必须包括两尺度、所有倍数与整个负半轴。测度反例仍达首项。",
+    "check": "已纸验",
+    "source": [
+      "round2/c3-direct.md",
+      "round2/audit-c3-direct.md"
+    ]
+  },
+  {
+    "id": "1.4.1",
+    "title": "所有倍数的局部上筛与负时间费用",
+    "type": "工具",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      5,
+      23,
+      24
+    ],
+    "target": "统一于 k≥1，正测度和模型对任意区间 I 的质量≪aₖ(|I|+1/B)。1<β<1.04 的紧子段有 ‖e^(βτ)D_*‖₁+‖D_N(β+i·)‖∞≪1，β=1.01 时高频≪B exp(−c exp(|u|/2−B))。",
+    "use": "给负时间绝对可和、频宽和内线转移。5、23、24 是相邻基础输入。",
+    "test": "正交先于绝对值。459 组有理权验证 μₖ 归一、v 因子与第二尺度负号。",
+    "check": "已试算",
+    "source": [
+      "round2/c3-direct.md",
+      "round2/audit-c3-direct.md",
+      "community-hour/1-check.py"
+    ]
+  },
+  {
+    "id": "1.4.2",
+    "title": "冻结单位段系数并恢复固定倍数的中央质量",
+    "type": "工具",
+    "grade": "困难",
+    "need": [
+      "1.4.1"
+    ],
+    "old": [
+      23,
+      30,
+      31
+    ],
+    "target": "漏点上冻结单位段系数，在 δ=min(1,2−|u₀|/B)≥B^(−1/32) 时负对数积分≪(1+log(1/δ))²。直接谱若节省 ε B log B 则每个固定 k≤K 满足中央计数 (A)。",
+    "use": "给直接谱首项下界与逆推。下半平面非零极限法与 30、31 相关。",
+    "test": "仅冻结慢变系数，误差 O(log B/B)。全实轴小值不能由孤立零点推出。",
+    "check": "已纸验",
+    "source": [
+      "round2/c3-direct.md",
+      "round2/audit-c3-direct.md",
+      "round2/c3-rate.md"
+    ]
+  },
+  {
+    "id": "1.4.3",
+    "title": "无条件小值集检验",
+    "type": "开放",
+    "grade": "研究级",
+    "need": [],
+    "old": [],
+    "target": "能否为所有充分大偶数证明 [B/2,B] 上 |f_dir|≤B^(−1/4) 的测度≥B/100？",
+    "use": "由 1.4 给至少 1/400−o(1) 的首项系数节省，因而固定多个中央窗都有多表示。",
+    "test": "首行零测度且其他行等于模型的替代数据仍过上筛但不提供节省。真谱未估。",
+    "check": "待核",
+    "source": [
+      "round2/c3-direct.md",
+      "round2/audit-c3-direct.md"
+    ]
+  },
+  {
+    "id": "1.5",
+    "title": "临界短窗的条带转移",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "1.5.2",
+      "1.5.1"
+    ],
+    "old": [
+      26,
+      30,
+      31
+    ],
+    "target": "原短窗漏点列有 liminf bθ/(B log B)≥8−4θ 和 liminf |Eθ|/log B≥4−2θ，对每固定 0≤θ<2。",
+    "use": "GRH 下的临界两点比值测试，给定必要条件，替代已有的较弱短窗常数。",
+    "test": "先固定内边距再取极限。第二个下界另用 L^(2+o(1)) 原偏移加权积分上界。",
+    "check": "已纸验",
+    "source": [
+      "round2/c3-strip.md",
+      "round2/audit-c3-strip-hardy.md",
+      "round2/audit-c3-strip-transfer.md",
+      "round2/c3.md"
+    ]
+  },
+  {
+    "id": "1.5.1",
+    "title": "复用边界、截断及改正后的信号常数",
+    "type": "复用",
+    "grade": "困难",
+    "need": [],
+    "old": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      23,
+      24,
+      25,
+      26,
+      30,
+      31,
+      76
+    ],
+    "target": "复用旧边界、模型截断、移动零点及条带 Jensen 结论。第 5 项仅用修订后的 5C²T。",
+    "use": "30、31 处理真实极限和边界，其他列作上游或排重，76 为不同对象。",
+    "test": "原 3C²T 版的有理原子例给 133/40>3，修订版不受影响。",
+    "check": "已试算",
+    "source": [
+      "resume2232/community-map.json",
+      "community-hour/1-check.py",
+      "resume2232/mellin-screen.zh.md"
+    ]
+  },
+  {
+    "id": "1.5.2",
+    "title": "把算术谱匹配到条带内线",
+    "type": "工具",
+    "grade": "困难",
+    "need": [
+      "1.4.1",
+      "1.4.2",
+      "1.5.1"
+    ],
+    "old": [
+      6,
+      8,
+      9,
+      23,
+      24,
+      25,
+      30
+    ],
+    "target": "时间 −L/100 截换构成全纯 V，顶边与 N^(α+iu)f_N 差≪B⁻³。内线 1.01 逐单位段 log 模积分≥−Cδ（漏点，固定内边距），底线 1.02 一致有界。",
+    "use": "连接真实两点比值误差和无条件算术谱。",
+    "test": "核对主特征半系数与模型的相消，先证明非零极限再用负对数紧性。",
+    "check": "已纸验",
+    "source": [
+      "round2/c3-strip.md",
+      "round2/audit-c3-strip-transfer.md",
+      "ratios/small-box.md",
+      "audit-ratios.md"
+    ]
+  },
+  {
+    "id": "1.5.3",
+    "title": "内部短区间的局部矩下界",
+    "type": "工具",
+    "grade": "困难",
+    "need": [
+      "1.5.2"
+    ],
+    "old": [
+      31
+    ],
+    "target": "固定 p>0,0<δ<2，漏点上 |u|≤(2−δ)B 内每段长度≥Cδ log log L 时，|f_N|^p 均值≫δ,p 1。",
+    "use": "给逐 N 自选内部区间的充分检验。",
+    "test": "两端需留指数尾余量，不能把内部结论推到支撑外。",
+    "check": "已纸验",
+    "source": [
+      "round2/c3-strip.md",
+      "round2/audit-c3-strip-hardy.md"
+    ]
+  },
+  {
+    "id": "1.5.4",
+    "title": "更新已有的异常频率问题",
+    "type": "开放",
+    "grade": "研究级",
+    "need": [],
+    "old": [
+      26
+    ],
+    "target": "对所有充分大偶数，能否使 limsup |E₀|/log B<4，或 limsup b₀/(B log B)<8，或在 [−B,B] 自选长 (log B)² 区间使平方均值趋零？",
+    "use": "MF-1 在完全相同的参数上更新。由 1.5 或 1.5.3 排除漏点。",
+    "test": "改偏移后的全频一致小量仍有 Y^(1/2+o(1)) 个例外。26 不估算真实事件。",
+    "check": "待核",
+    "source": [
+      "resume2232/community-decomposition-plan-v2.md",
+      "round2/c3-strip.md",
+      "round2/c3.md"
+    ]
+  },
+  {
+    "id": "1.6",
+    "title": "原偏移窄卷积的短级数均方",
+    "type": "组合",
+    "grade": "困难",
+    "need": [
+      "1.6.2",
+      "1.5.2"
+    ],
+    "old": [
+      63
+    ],
+    "target": "H≥L⁵，1≤h≤log Y/4，K=e^h，原相位在卷积内。每固定 A>0，扣公共 η≪L^(−2+o(1)) 后，(C) 的级数平方均值总和≪𝓔(K+K²/B)/(1+h)^A。",
+    "use": "GRH 下接通局部级数和原短窗平滑谱。",
+    "test": "D=2,H=⌊L⁷⌋,h=B/8,A=2 代入，均方根超过 L^(−1/16) 的比例 O(L^(−1/8)/B²)。",
+    "check": "已试算",
+    "source": [
+      "round2/c23-progression.md",
+      "round2/audit-c23-progression.md",
+      "community-hour/1-check.py"
+    ]
+  },
+  {
+    "id": "1.6.1",
+    "title": "平移各模态的联合范数",
+    "type": "工具",
+    "grade": "困难",
+    "need": [
+      "1.3.2"
+    ],
+    "old": [
+      63,
+      76
+    ],
+    "target": "长 n 块、任意 k≥1，|j|≤⌊n^(1/4)/4⌋ 下联合残差系数算子范数≪√κ_(kD) X n^(1/4)Lₖ^(3/2)，X=4kY。",
+    "use": "取代各模态绝对值相加。变化系数须付变差。63、76 只为排重。",
+    "test": "有限测试正号 e(jkM/X) 误差小于 10⁻⁸，反号误差大于一。",
+    "check": "已试算",
+    "source": [
+      "round2/c23-progression.md",
+      "round2/audit-c23-progression.md",
+      "community-hour/1-check.py"
+    ]
+  },
+  {
+    "id": "1.6.2",
+    "title": "窄物理窗的平方和",
+    "type": "工具",
+    "grade": "困难",
+    "need": [
+      "1.6.1",
+      "1.3.3",
+      "1.4.1"
+    ],
+    "old": [
+      23,
+      24
+    ],
+    "target": "所有 k≥1,v>0，A_(M,k)(v) 的级数平方范数≪√𝓔 κₖ(Lₖ/L)^(3/2)R_B(v)，R_B 依次为 v³、1+B/(1+B²(v−1)²)、v^(−1.04)，断点 1/4、2。",
+    "use": "直接取 v=1 得每个固定 k 的 (A) 至多 Oₖ(𝓔) 例外。",
+    "test": "M=10,k=3,m=3,n=27 说明两种互素条件不同。高频截断须保留 v 尾可和性。",
+    "check": "已纸验",
+    "source": [
+      "round2/c23-progression.md",
+      "round2/audit-c23-progression.md"
+    ]
+  },
+  {
+    "id": "1.6.3",
+    "title": "逐点卷积均方趋零的逆推",
+    "type": "工具",
+    "grade": "困难",
+    "need": [
+      "1.4.2",
+      "1.5.2"
+    ],
+    "old": [
+      30,
+      31
+    ],
+    "target": "h→∞ 时，若指定序列上 S_(M,h) 在 [−B,B] 内自选长至少 C log B 的区间有消失均方，则每固定 k 最终满足 (A)。",
+    "use": "平滑谱的逐点输入足以排除漏点，可与 1.6 的例外估计结合。",
+    "test": "固定 k 的小质量须逼出非零系数。取最小非零极限指标，不能假定首项非零。",
+    "check": "已纸验",
+    "source": [
+      "round2/c23-progression.md",
+      "round2/audit-c23-progression.md"
+    ]
+  },
+  {
+    "id": "1.6.4",
+    "title": "倍数可提取的范围与重数上限",
+    "type": "工具",
+    "grade": "困难",
+    "need": [
+      "1.6.2",
+      "1.5.2"
+    ],
+    "old": [
+      63
+    ],
+    "target": "J≤c₀B/√(1+log log(10B))，h=2log(2J)，奇数部分互异的不足标签迫使平方预算至少常数倍 ∑a_(M,k)²/(1+v₂(k))。单目标在级数最多 min(H,J,τ(N),1+2JgH/Y) 个锚点。",
+    "use": "测得投影费用 O(𝓔J)。同一目标只占 O(1/𝓔) 比例。",
+    "test": "36706 组整除标签检验。两个尺度都需保留，不能重复收费或把 S−V 的误差按目标归属。",
+    "check": "已试算",
+    "source": [
+      "round2/progression-amplification.md",
+      "round2/audit-progression-amplification.md",
+      "community-hour/1-check.py"
+    ]
+  },
+  {
+    "id": "1.6.5",
+    "title": "指定锚点是否也小",
+    "type": "开放",
+    "grade": "研究级",
+    "need": [],
+    "old": [],
+    "target": "h=B/8 时，能否对每个充分大偶数 M 证明 (2B)⁻¹∫_{−B}^B |S_(M,h)|²=o(1)？",
+    "use": "由 1.6.3 迫出每固定倍数的中央多表示。",
+    "test": "需要指定锚点而非平均。1.6.4 否定仅通过复制同一目标的放大。",
+    "check": "待核",
+    "source": [
+      "round2/c23-progression.md",
+      "round2/progression-amplification.md"
+    ]
+  }
+]

@@ -1,0 +1,79 @@
+"""R74: independent mesh refinements on two different sides of the count. py -3 -B price.py --replay"""
+from fractions import Fraction as F
+def lowerTail(K,m=100000):
+    def log(t,up=False):
+        y=(t-1)/(t+1)
+        return 2*sum(y**(2*j+1)/(2*j+1) for j in range(22))+(2*y**45/(45*(1-y*y)) if up else 0)
+    def price(i):
+        x=2+F(i,K)
+        a=log(x/2)
+        lower=2*a+4/x-2+F(2,3)*(a+6/x-6/x**2+F(8,3)/x**3-F(11,6))
+        s=x+2
+        return max(0,int(m*(s/(s-1)-log(s-1,True)+(s/(s-1)-(s-4)/6)*lower)))
+    c=[int(m*(1+1/(1+F(i,K))-log(1+F(i,K),True))) for i in range(1,2*K+1)]+[price(i) for i in range(1,K+1)]+[0]
+    for i in range(1,len(c)):
+        c[i]=min(c[i-1],c[i])
+    return c
+
+assert __debug__
+import subprocess,sys
+from pathlib import Path
+base=Path(__file__).resolve().parent
+c=lowerTail(1024)
+assert all(c[i]>=c[i+1]>=0 for i in range(3072))
+cmd="Add-Type -Path ./Second74.cs -CompilerOptions '/optimize+'; [Second74]::Check(140000,[Console]::ReadLine())"
+ans=subprocess.check_output(['pwsh','-NoProfile','-Command',cmd],cwd=base,text=True,input=','.join(map(str,c))+'\n').strip()
+print(ans)
+
+assert ans=='R 140000 eligible 82831145 scale 1000000000000000 total 62838563147526'
+Q=10**15
+rows=[83863828634508,83779998536165,83706204412043,83651457720394,83613922259069,83584258494135,83551069382760,83502278488777,83424888667709,83312133337749,83162073989662,82968666037249,82726764441978,82432374296113,82082918944149,81677282147665,81215453708860,80698850327190,80130430814774,79514472823604,78857238847627,78167202510958,77454493354688,76728896795718,75998407643063,75268704433404,74543870556746,73826495850681,73117345284884,72416730995192]
+c=lowerTail(128,10000)
+assert all(c[i]>=c[i+1]>=0 for i in range(384))
+replay='--replay' in sys.argv
+sys.argv=sys.argv[:1]
+sys.path.insert(0,str(base.parents[1]/'round73'/'lead'))
+import price as p
+m=p.m
+rows4=[2743638221021,2793698256109,2740398580927,2655177041940,2662893256966,2840700048699,3237809403079,3862583262855,4673475353357,5602657464106,6587270468133,7581593942340,8529468619274]
+if replay:
+    cmd="Add-Type -Path ./Selector74.cs -CompilerOptions '/optimize+'; [Selector74]::Check(8000,279,309,1,[Console]::ReadLine())"
+    res=subprocess.check_output(['pwsh','-NoProfile','-Command',cmd],cwd=base,text=True,input=','.join(map(str,c))+'\n')
+    print(res,flush=True)
+    assert [list(map(int,line.split())) for line in res.splitlines()[1:]]==[[i+279,g] for i,g in enumerate(rows)]
+    m.replay(m.base,'Add-Type -Path ./Fourth.cs -CompilerOptions "/optimize+"; [Fourth72]::Check(2000)',111,rows4)
+assert len(rows4)==13 and all(r>=s for r,s in zip(rows4,m.f4))
+assert len(rows)==30 and all(r>=s for r,s in zip(rows,m.g))
+start=F(7,2)*m.log(F(3))[0]-4*m.log(F(2))[1]-2*m.log(F(159,135))[1]
+floor=start+F(62838563147526,Q)+p.total-F('.80342095039190')+F(59991608595706,15*Q)
+print("start and new",float(start),float(floor))
+for i in range(558,618):
+    m.G[i]+=rows[i//2-279]-int(m.g[i//2-279])+rows4[i//5-111]-int(m.f4[i//5-111])
+print("raw gain",m.G[558],m.G[607])
+def charges():
+    a=p.a
+    # the true triple integral of R72
+    R=18000
+    t=0
+    np=m.np
+    for x in range(R//3-1,int(a*R)-1,-1):
+        y=np.arange(x+2,(R-x-3)//2+1,dtype=np.int64);z=R-x-y
+        if len(y):
+            k=np.maximum(np.minimum(5*(R-y-1),2*R+3*y),np.minimum(5*(R-z),2*R+3*(z-2)))
+            w=np.maximum(m.old[k*1000//(5*R)],m.G[x//(R//2000)])
+            assert (y+1<=z-2).all() and 0<=w.min()<=w.max()<10**14
+            s=w*R//((x+1)*(y+1)*z)
+            assert len(s)*int(s.max())<2**62
+            t+=int(s.sum())
+    trip=m.A0*m.mass3(a)-F(t,Q)
+    print('triple gain,price',t,float(trip))
+    return trip
+def show(tot,trip):
+    for beta in ['.300','.302','.303','.3035','.3038','.30387','.30388','.30389','.3039','.304','.30405','.3041']:
+        b=F(beta)
+        u=[F(j,2000) for j in range(558,int(2000*b)+1) if j<2000*b]+[b]
+        pair=sum((m.A0-F(int(m.G[int(2000*c)]),Q))*m.log(z*(1-c)/c/(1-z))[1] for c,z in zip(u,u[1:]))
+        net=tot-p.strip-trip-pair
+        print(beta,float(pair),float(net))
+trip=charges()
+show(floor,trip)
