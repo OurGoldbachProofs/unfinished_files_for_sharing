@@ -1,0 +1,42 @@
+key|旧用途|旧证据|本题层级|本题单一接口及输入|不能替代的步骤
+ZA|原题纸证|B01/proofs.md:5|条件|T₁ 低导子投影：奇方自由 d 且 V(d)=Σ_{f∣d}U(f)=−φ(d)E(d)+R(d)，反演付 sup f·绝对权×调和尾|不是高高块有号消去
+HA|原题纸证|B01/proofs.md:19;B01/targets.md:33|适配|B33 A₂ 若 n=pq,n+2=rs，取 B=p,Q=r,a=q,b=s；p≠r 为奇素，方因子尾可用 CRT，单权≤1|不负责 q,s 同时为素的估计
+PA|原题纸证|B01/proofs.md:32|错配|T₁ 三素轴返利需三者指数均>.265；此时普通积分改进>.005011|T₁ 正部三素必须有一枚≤.206，交集空；勿混 B08 同码
+MA|Lean 直接调用|B01/proofs.md:46;M2 的 TwoWitnessSelbergTransfer.lean:433–434|条件|T₀ 双标 Selberg 平方，要求方自由向下闭包及独立 Bernoulli 参数 1/p|真素轴是 1/(p−1)，不可照搬
+FA|原题纸证|B01/proofs.md:63|错配|B33 A₂ 近方四元组须同 dyad 且和、积同时接近|差 2 固定积差不固定和差，不能盖全部
+RA|原题纸证|B01/proofs.md:77|条件|T₁ 非负两块各有一阶和二阶 Wᵢ,Uᵢ 后分开取 √(WᵢUᵢ)，比例不等才严格|没有给有号交叉或真二阶
+CA|纸法同型|B01/proofs.md:95;B02/C2-distinct-neighbors.md:69|条件|T₁ 对非负截断 x·min(K,x) 用凸下包；删自身有平方代价|不能对负行作同一 Jensen
+H2|原题纸证|B02/H2-square-threshold.md:67|条件|B33 A₂ 的 dB+2=eQ、B,Q≤R、奇互素且权≤1 时聚合平方尾|有 R²P² 尺度的代价，不保最大端有余
+M2|纸证实用|B02/M2-pair-kernel.md:83,93;B02/M3-expanded-square.md:48|条件|T₀ 两枚有序见证 p<q，Selberg 平方展开，余模 lcm(pq,d,d′)；单权≤1，误差按 2·6^ω 聚合|主模型 C/n 不是 C/φ(n)，仍欠加权余项
+C2|原题纸证|B02/C2-distinct-neighbors.md:54,69|条件|T₁ 非负行 0≤x≤A，删自配的代价≤A²Σmax wᵢ|不处理符号或行间相关
+M3|纸证实用|B02/M3-expanded-square.md:62–66|条件|T₁ q 指数在 1/6.. .3，可在 R=(√X/q)^.5 外延 .0095，但超出 R 的 d 须有 (.04,.072] 真便利素|.01–.011 标与更小筛素都不能充此素，分布另证
+M5|原题纸证|B03/finite-interfaces.md:14|诊断|B33 A₂ 固定非负双边缘且 P∪C 不可区分时，真真原子有整段可变范围|有限耦合不是整数结论；非同名 M5-switching
+M6|纸证实用|B03/finite-interfaces.md:24;B03/M6-exact-low-factors.md:24–30,91|实代|T₁ 每个 I 大标，商内 J=(X^.01,X^.011] 取 P=S=J、k=1；正权下以阶乘矩夹恰一标，小素平方另扣|R97r-E 原 59.82 压力用粗商筛，未调用这条；本次仅局部交叉复核，无总价改进
+CI|纸法同型|B03/finite-interfaces.md:34;B03/arithmetic-targets.md:42|条件|B33 A₂ 需 J,E,D 非负且 K=J−E,W=K+D；有 EE,KW,WK,WW 资料才得 JJ≥z²−d²−e−3ε|不是同名 CI-folded，缺联合量
+NS|纸证实用|B04/negative-cutoff.md:1–11;B04/witness-pair.md:78|实代|B33 T 负支切换：偶前缀+两倍末标≤.6，a≤.2，u=min(a,.15)；r∈[0,1/3] 须避 (.4−2u,u) 与 (.4−u,2u)|不是正支奇前缀；可装不等于已有分布
+CH|纸法同型|B04/finite-interfaces.md:18;B04/arithmetic-targets.md:17|诊断|B33 两端皆单位时检查 χ(x+2)/χ(x)，模3的唯一单位方向是 x≡2、x+2≡1|完全单位表上的字符相关不是给定固定差真素的偏差
+PC|纸证实用|B05/prefix-debit.md:26;R25/lead/signed-pairs.md:51;R25/lead/overview.zh.md:15|条件|T₀ 双标正重叠，非负有序列表、前缀约束和饱和点可做最小返扣；旧 R25 约 .020700→.016473|不自动适配符号权；历史收益非本轮新扣
+FR|纸证实用|B06/real-payments.md:61–74;R30/correlation/cross-refund.md:45|条件|B33 T 偶前缀装箱，若有可移动段和 H≥D/(2k+2) 则只需核至 2k−1|未提供真轴分布
+MX|原题纸证|B06/local-correlation.md:41|诊断|T₁ 若分离成 A(h)B(b) 且在 b·h(h+2)(bh+2)(b(h+2)−2) 全单位的模 m 表上均匀，平方协方差≤11/18 倍方差积|当前未给该双乘数均匀律，不能把系数乘真余项
+BI|纸证实用|B07/finite-interfaces.md;B07/row-law.md:60–66;B29/depth.md:§§1–2|实代|T₁ 独立局部模型，pᵣ=1/(r−1)，J 带总和→log 1.1<1，满足固定偶截断的补集概率和判据|只最优于指定阶独立模型，不给真联合分布
+CO|原题纸证|B08/balanced-repair.md:1|错配|T₁ 若连续五标且任意三子集平衡才有 c(t−6a/5) 型最优修补|有号截断不连续且无逐子集平衡
+RC|原题纸证|B09/finite-interfaces.md|条件|B33 A₂ 完整正行列边缘下对允许关系做子集切割|只给乘积测试不能恢复两套边缘
+CY|纸法同型|B10/finite-interfaces.md:33;B10/translation-test.md:7|条件|T₀ 绝对值小模柱集因子必须非负且两两紧|符号修正不可作覆盖概率
+XP|原题纸证|B11/finite-interfaces.md|错配|B33 A₂ 若为两标号列表的置换可做前缀交叉与奇偶计数|固定差算术对应不是枚举置换
+RV|纸证实用|B12/same-pool.md:60,74|条件|T₁ 同池染色有容量约束时，矩形方差给下界|真行并无共同池输入
+CC|纸证实用|B13/common-anchor.md:49|条件|T₁ 四格有向环容量 uᵢ(1−uᵢ₊₁) 下截断有锐上价|当前标签数不具备四格冲突条件
+SQ|纸法同型|B13/excess-clip.md:37|条件|T₀ 四格容量给二次支撑 Q≥.25+C(S−1)，C≈1.21657|没有四格份额，不能作 λ 消项
+LC2|纸证实用|B14/paired-variance.md:15,23,48|条件|T₁ 有 qᵢ≤xᵢyᵢ，x=(a,1−a,b,1−b)，y=(u,v,1−u,1−v) 时，配对二次式给约 1/2.82414 的安全系数|不是一般正负标记行；未获这组乘积容量
+AX|纸法同型|B15/two-switches.md:117,138|条件|T₁ m≥3 乘积表两色互斥且轴排斥、每个二维面平衡，则每色≤1/(2m)|ANOVA 可移，原表不满足逐面平衡
+ST|纸证实用|B16/two-metrics.md:151;B19/short-records.md:117;R62/repository/two-erased.md:3|条件|T₁ 保一个枢轴另随机删一坐标，需 K 坐标投影能量与单删平方|不是未删原表
+JO|纸证实用|B17/shared-center.md:100;B17/shared-partner.md:31|条件|T₁ 同列 d 个伙伴有均值一、协方差与相遇量 h 时可保共同覆盖|不保证每个真行有双号同列
+MT|纸证实用|B18/mobile-centers.md:58–60,114|错配|T₁ 每个 a 窗口占据≤k/2 可重新匹配使所有标签移动≥a，保原多重集|移动标签不改变因子积，非获新固定差真素
+BV2|原题纸证|B19/finite-interfaces.md:5–12|条件|T₁ 非空均匀子集、任三删精确均匀、每一删中心平方≤1，得固定枢轴平均双删 TV≤1/(2√(m−1))|不是 Bombieri–Vinogradov；B19 短记录用 ST，不可保证指定一对
+IA|纸证实用|B20/critical-rows.md:115,139,149|实代|T₁ 正权归一后 J 命中次数均值 μ；二阶阶乘矩≤4μ² 则用空行率锐界|真二阶来自 BV+筛；本段直接用二阶 Bonferroni 更强
+DY|纸证实用|B21/finite-interfaces.md;B21/diagonal.md:55–62|条件|B33 非负整数 A 的逐项累积 F=Σ A(i)/i，采样二差 n+O(n^(1−α)) 可回推误差幂 max(1−ν,1−α/2)|有号 T 不符合；纸本 x/log²x 为另做转移。题码为 DY，非 TY
+LP|纸法同型|B22/anchor.md:28|条件|T₁ 有限独立 Poisson 三态切片及重数上界 k<2^(n+1) 等条件才可恢复稀支撑|少数真矩不等于这种分布
+EN|纸法同型|B23/finite-interfaces.md;B23/matching-model.md:40|错配|T₁ 独立图边及给定成功概率比率 θ 可得最坏界|模型类比，未证真素边独立
+RG|纸法同型|B24/reflection-pair.md:27|条件|B33 A₂ 奇循环等一二矩，反射和二范数控位移 2 的自相关差|B24 用无等矩变体，仍需 H 尺度反射范数
+BM|纸证实用|B25/occupied-rows.md:52|条件|T₀ 两个不交小标子带的混色计数，可用截断混合阶乘矩的容斥极值|逐标系数不同，未获联合矩
+ZD|纸法同型|B26/stationary.md:31|错配|T₁ 归一非负四次式，t∈[2.85,2.9]、j∈[11.25,12] 可用零点约束|实际为有号且可至百层
+PFQ|纸证实用|B27/fourier-model.md:104,128;B27/strict-log.md:28,92|诊断|T₁ 的伪表可在 2m 个有序位置对 s 个模≤1 权列选相邻反号，整圆≤4096√(m log(2sX/m))|需要自选符号，不能控制已固定真素或二次相关

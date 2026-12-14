@@ -2,7 +2,7 @@
 
 [返回孪生素数首页](README.md) · [工作日志](status.md) · [全部文件](CATALOGUE.md) · [社区题稿](#community)
 
-各轮选一篇作为入口。点轮次进入同一目录，查找其他推导、复核和失败记录。最后一轮只收入本次取样时已有的稿件。
+各轮选一篇作为入口。点轮次进入同一目录，查找其他推导、复核和失败记录。R97 后使用共用目录。后段按可从日志核实的汇报轮次分组，目录篇数不重复分摊。
 
 |轮次|阅读入口|笔记篇数|
 |---|---|---:|
@@ -90,7 +90,37 @@
 |[82](round82/)|[R82c · A one-sided true band inside the signed test](round82/lead/band.md)|7|
 |[83](round83/)|[R83 · 固定差 2 复查入口](round83/lead/README.zh.md)|4|
 |[84](round84/)|[R84c · A common upper bound and a two-sided three-prime diagnostic](round84/lead/joint.md)|5|
-|[85](round85/)|[R85b · Same-list upper sieve beyond the fifth position](round85/lead/upper.md)|2|
+|[85](round85/)|[R85c、e 复核：两次第三位补路，不重复计价](round85/repository/corner-review.md)|7|
+|[86](round86/)|[R86 · A positive least-prime-factor band just above the .2 cutoff](round86/lead/shoulder.md)|21|
+|[87](round87/)|[R87 / 逐卡点路线判断（固定差 2，纸笔）](round87/lead/decision.zh.md)|15|
+|[88](round88/)|[R88 / 路线判断增页：优先把“可删”从特殊标签变成统一算子](round88/lead/decision-update.zh.md)|17|
+|[89](round89/)|[R89 / 单斜率：到底必须多删哪些边？](round89/lead/decision.zh.md)|11|
+|[90](round90/)|[R90 判断页 · 先清掉小支撑，再定位余下的密集项](round90/lead/decision.zh.md)|11|
+|[91](round91/)|[R91 判断页：整圈二次相位，和真正剩下的密集轴](round91/lead/decision.zh.md)|14|
+|[92](round92/)|[R92b · A power argument for finite-field oscillatory matrices](round92/lead/iteration.md)|26|
+|[93](round93/)|[R93c · Removing all bounded-complexity curve traces simultaneously from the full-square problem](round93/lead/trace-flat.md)|22|
+|[94](round94/)|[R94c-II · Four additive lines: an exact test with two levels of exceptional carries](round94/lead/four-lines.md)|15|
+|[95](round95/)|[R95b · One rough cap and a signed remainder on the original dyad](round95/lead/radial.md)|16|
+|[96](round96/)|[R96d · Complementary placements and a real high-mark refund](round96/lead/complementary.md)|24|
+
+## R97–R111 共用目录
+
+以下组别按原日志可核对的时间段列出。R98–R105 的记录按组汇报，原稿仍用 R97 前缀，不人为指定每篇所属的单轮。L、LD、B 分别是文献、长除数和社区支线的编号。
+
+|汇报轮次|主线阅读入口|平行工作或检验|
+|---|---|---|
+|R97|[原样本有号项](round97/lead/signed.md) · [余商](round97/lead/quotient.md) · [粗支撑](round97/lead/pure.md)|[低段估计](round97/long-divisors/child.md) · [B34](community/batch34/README.zh.md)|
+|R98–R99|[递归](round97/lead/recursive.md) · [配对](round97/lead/signed-pairs.md) · [有限粗窗口](round97/lead/annulus.md)|[共同整数商的交叉项](community/batch36/README.zh.md) · [旧 41 项的应用范围](round97/repository/audit41/41.zh.md)|
+|R100–R102|[阶数尾](round97/lead/order-tail.md) · [复权](round97/lead/contract.md) · [平滑平方](round97/lead/smooth.md)|[LD52](round97/long-divisors/reclaim.md) · [真实输出联合比较](round97/repository/joint.md)|
+|R103–R105|[双曲线](round97/lead/hyperbola.md) · [嵌套转移](round97/lead/nested-transfer.md) · [素因子记录](round97/lead/records.md)|[标签联合误差](round97/repository/nested-tags.md) · [B51](community/batch51/bilinear-residual.md)|
+|R106|[原长合数模数](round97/lead/deconvolve.md) · [全量界](round97/lead/price.md)|[整数窄带](round97/repository/du-integer-collar.md) · [B57](community/batch57/zero-density.zh.md)|
+|R107|[移动边界](round97/lead/moving-wall.md)|[LD65](round97/long-divisors/refund-square.md) · [B59](community/batch59/physical-tail.zh.md)|
+|R108|[双侧范围](round97/lead/bilateral.md)|[LD67](round97/long-divisors/two-ramps.md)|
+|R109|[移动带首项](round97/lead/first-term.md)|[LD68](round97/long-divisors/tagged.md)|
+|R110|[真素标记](round97/lead/prime-tag.md) · [平滑截断](round97/lead/smooth-power.md)|[LD70](round97/long-divisors/partners.md) · [对角项](round97/repository/diagonal-pair.md)|
+|[R111](round97/brainstorm-r111/)|[01:55 阶段稿](round97/brainstorm-r111/exchange-r111-checkpoint.zh.md) · [02:20 收尾稿](round97/brainstorm-r111/exchange-r111-final.zh.md)|[L48 与 LD71](round97/brainstorm-r111/recompute-extra.md) · [四角方案](round97/brainstorm-r111/invent-blind.zh.md) · [有号窄盒](round97/brainstorm-r111/attack-external01.md)|
+
+查完整支线可进入 [主推导](round97/lead/)、[长除数](round97/long-divisors/)、[文献对照](round97/literature/)、[源码核对及反例](round97/repository/) 和 [R111 专题](round97/brainstorm-r111/)。
 
 <a id="community"></a>
 
@@ -125,3 +155,41 @@
 - [第二十五批｜知道两类里都有素数，离真的相差二还差多少？](community/batch25/README.zh.md)
 - [第二十六批｜不直接数双素，改看导数是否回头](community/batch26/README.zh.md)
 - [第二十七批｜只看傅里叶图和筛过的余类，能知道有没有差二吗？](community/batch27/README.zh.md)
+- [第 28 批｜真差二，先看哪些子问题值得出](community/batch28/README.zh.md)
+- [第 29 批｜哪些遮罩能同时用于多条真差二行？](community/batch29/README.zh.md)
+- [第 30 批｜用同一个最小素因子，合并支付两层真实命中](community/batch30/README.zh.md)
+- [第 31 批｜从每行的首次失败，找回原本多付的两素与三素权](community/batch31/README.zh.md)
+- [第 32 批｜小素因子一侧，真两素与三素合计的上界](community/batch32/README.zh.md)
+- [第 33 批｜不预设右端为素数，改查两列真正的合数对](community/batch33/README.zh.md)
+- [第34批｜固定差二：转到真四、六、八素输入，给负项定上界](community/batch34/README.zh.md)
+- [第35批｜固定 \(m=n+2\) 四素层：从筛入的 \(n\) 中退还可证不是目标的部分](community/batch35/README.zh.md)
+- [第36批｜共同整数商上的两行交叉](community/batch36/README.zh.md)
+- [第37批｜共用整数商时，哪一侧还能保留真素检验？](community/batch37/README.zh.md)
+- [第38批｜稀疏到什么程度，仍不能从同商方差中删去？](community/batch38/README.zh.md)
+- [第39批｜按短素标记，在共用商上消去一组真交叉](community/batch39/README.zh.md)
+- [第40批｜把同一 \(s\) 上的真素标记扩到正幂尺度](community/batch40/README.zh.md)
+- [第41批｜真首标能逐项消，真高带并集不能照删](community/batch41/README.zh.md)
+- [第42批｜在全宽带余式中，付掉一块双标乘积](community/batch42/README.zh.md)
+- [第43批｜一个真三标项：把剩余障碍集中到一条有号素数进程误差](community/batch43/README.zh.md)
+- [B44｜一个真长 \(e\) 子盒超过半级，仍可用 Maynard III](community/batch44/fit.zh.md) · [审查记录](community/batch44/audit.zh.md)
+- [B45｜原单素 \(e\) 盒：合并右腿长度后，可付真 AP 色散](community/batch45/product.zh.md) · [审查记录](community/batch45/audit.zh.md)
+- [B46｜B43 真卷积半级：统一支付，不分参数小盒](community/batch46/half-level.zh.md) · [审查记录](community/batch46/audit.zh.md)
+- [B47｜原 .5001 盒：把移位两素保在长腿，以左积支付](community/batch47/left-product.zh.md) · [审查记录](community/batch47/audit.zh.md)
+- [B48｜原 B43 两个有效模的确定性分账](community/batch48/minimum.zh.md) · [审查记录](community/batch48/audit.zh.md)
+- [B49｜.1061 单素 e 见证：固定左类可用 Fouvry–Radziwiłł](community/batch49/fouvry-left.zh.md) · [审查记录](community/batch49/audit.zh.md)
+- [A uniform fixed-class left-product estimate for B43](community/batch50/uniform-left.md) · [审查记录](community/batch50/audit.zh.md)
+- [The full B43 residual by Fouvry's bilinear modulus weight](community/batch51/bilinear-residual.md) · [审查记录](community/batch51/audit.zh.md)
+- [After B51: an actual unmarked semiprime slice and its first unpaid term](community/batch52/unmarked-ledger.md) · [审查记录](community/batch52/audit.zh.md)
+- [B53｜同一个 \(s\) 上，两枚长素的第一次色散断点](community/batch53/moving-pair.zh.md) · [审查记录](community/batch53/audit.zh.md)
+- [B54｜同格精确投影后，一整带素分母可付](community/batch54/spectral.zh.md) · [审查记录](community/batch54/audit.zh.md)
+- [B55｜两个异素的乘积分母：CRT 的全部活跃分支同账](community/batch55/composite.zh.md) · [审查记录](community/batch55/audit.zh.md)
+- [B56｜完整平方自由谱：按共同活跃导子拆真一阶账](community/batch56/half-spectrum.zh.md) · [审查记录](community/batch56/audit.zh.md)
+- [B57｜原 .5001 子块：用真短素的零密度分流右真卷积](community/batch57/zero-density.zh.md) · [审查记录](community/batch57/audit.zh.md)
+- [B58｜同一素分母带：主角色把变类还原为固定类](community/batch58/principal-switch.zh.md) · [审查记录](community/batch58/audit.zh.md)
+- [B59｜不添频率：原盒首次未付的物理长除数](community/batch59/physical-tail.zh.md) · [审查记录](community/batch59/audit.zh.md)
+- [B60｜一个 .593 物理素除数盒：精确有号验收](community/batch60/three-prime-stop.zh.md) · [审查记录](community/batch60/audit.zh.md)
+- [B61｜原物理长尾中可完整扣除的薄真素标并集](community/batch61/marked-union.zh.md) · [审查记录](community/batch61/audit.zh.md)
+- [B62｜B61 后的 .593 无标根：同右项配对的第一个停点](community/batch62/same-right-stop.zh.md) · [审查记录](community/batch62/audit.zh.md)
+- [B63｜原 .593 无标除数的聚合平方：付对角，真逆元包仍缺 .1089 幂](community/batch63/trace-packet.zh.md) · [审查记录](community/batch63/audit.zh.md)
+- [B64｜L45 的单真标正交可以用，同 s 的有号合并不能由它推出](community/batch64/coherent-tag.zh.md) · [审查记录](community/batch64/audit.zh.md)
+- [B65｜同窗满三旧标：逆元完成付掉平列方向，真积窗只够到幂尺度](community/batch65/inverse-window.zh.md) · [审查记录](community/batch65/audit.zh.md)

@@ -1,0 +1,76 @@
+id	source	operator	inputs	sample	verdict	budget	first_gap	evidence	next_owner	composition
+S1	UP§1 + R76c§3 + BV	短除数真素轴→整体平滑样本	b(1)=−1,b(p)=w(p),c=μ*b；D=√X/L^C，Z=2X/D	X=131072,h=+2；2T−2S+边带=4000−4778+420=−358；−2为4008−4759+444=−307	PARTIAL	全表T=(2+o(1))H，R=2−m−[S,P]+o(1)	S限P⁺(n)≤Z；BV不得加此掩码	86/literature/smooth-bridge.md §§1–3；trial_signed.py	主推理复核	A给P⁺>Z时唯一q与b(n/q)，B仅给无掩码T，减一次S；偏端+2不计节省
+S2	UP§1 + R85a + BV	单标记裸长除数	v(p)=w(p)/(1−log_X p),p≤√X；a=−μ+μ*v	X=131072,h=+2；短/长/H=1.11529,−1.29518；−2为1.11784,−1.28652	PARTIAL	总价HL；短价(m+2)HL+o(HL)；R=2+[A,P]+o(1)	真素长尾仍有号；d=n处log 1=0	86/literature/smooth-bridge.md §4；trial_signed.py	长除数	先卷积Λ再付双根上筛与幂尾；非S1外另一份余项
+S3	S1 + S2	偏端配平与可迁移真平滑差	d≤D不变，仅标记p≤D/L；同一真实±2样本	X=131072,D=316,p≤26；2T−2S+边带=211−1919+1350=−358，反向217−1880+1356=−307	DIRECT	S−S°=+2H+o(H)，log尾A−A°=−2HL+o(HL)按未除L计	只定价偏端；余S°充分门 limsup[S°,P]≥−.50193451013754… 未证	86/literature/smooth-bridge.md §5；trial_signed.py	主推理/长除数	整窗减留隙；两个端点互为补偿，R=−m−[S°,P]=[A°,P]+o(1)，严禁重复记账
+F1	OA013 GaussFourier:18–41 + C1288	Gauss变换+逐行自适应稀图	每q,β 的 min(边数,行列最大度积)≤φ(q)²/(qL^(2+δ))	X=2^21,p=257；两对真实边模769和114	DIRECT	所删图 O(H L^(−δ/2))	不是稠密结论	86/literature/gauss-graph.md §§1–3；gauss_graph.py	主推理	Gauss给条目范数，Schur或HS给行价，R83双能量付L；重叠先切互斥
+F2	BK Theorem 2.1 + OA013	高阶商以外的斜率掩码	p∥q,p>exp((log L)^2)，ord(χ^a ξ^(−b) ψ̄)≤p^(1−δ)；两gcd≤p^(δ/4)	X=2^21,p=257,1/−1,d=64，扣旧相对阶后±2均−275761/16	DIRECT	固定有限族 o(H L^−A)，每固定A	不覆盖近满阶主块；有限p未达渐近切点	86/literature/slanted-order.md §§1–4；86/repository/slanted-review.md	仓库已复	K*K后像子群≥p^(δ/2)才能用BK，叠R83/84旧掩码后扣重
+F3	F2 + Q13 eq:shared	偏置平方总和/受控坐标	附加gcd(a−b,g)小；可依(ξ_此前,χ_此后)选偏置	X=2^21,p=257,d=1两向比436364952224897/135236618484645888	DIRECT	指定偏置族 o(H)，未对全部偏置取绝对和	不允许同时读取当前两字符，非主块全删	86/repository/offset-energy.md；86/literature/offset_check.py	本席已复	Parseval先合偏置，张量对角付gcd/g，余K*K；局部投影不另省p
+F4	Q13 lem:conc + OA013	稠密Gauss核正频能量检验	p=257，低商阶与低乘积阶均去到64；双边去主字符	X=131072，40576/65025对；真实β=0两向31097/16,−3605453/256	NO	核能量均值1；窄集 O(p^−a log²p)；纯能量仍只保 O(HL)	正谱集中假设在核本身反向失败；未排除实际向量	86/literature/dense-tests.md §§1–2；trial_signed.py	主推理	局部删项用并集；原Gauss网格逐点模1，Q13的TM递推不能转到此核
+F5	Q12 prop:chen-windowed-minor-primes + C1382	真实素权与半素双线性点界	D=1,Hrot=1,仅k=0,P=X^(1/3)，q≈√X；另取两真素轴	X=131072,q=257,P=50；dyad最大素log振幅2003.1125743	PARTIAL	真素单点 O(X^(5/6+o(1)))，双能量仍 O(HL) 非o(H)	有理角1/q不符固定有限型旋转；点态非同号积分	86/literature/dense-tests.md §3；trial_signed.py	文献	先剥少数强峰再接能量；动点界不与R83自动相乘
+U1	UP§§1–2	互补除数与两次差分	μ*log=Λ；两枚不同素，根号自配权0	11999项逐系数；X=131072 各10749,10750命中上逐n核(3)	PARTIAL	代数误差0；额外真幂尾 o(HL)	一个重素不等于两次不同素差分	82/lead/integer-parity-toolkit-audit.md；86/literature/trial_signed.py	长除数	S2与D2用同一恒等，不是两条分布
+U2	UP§2 + Pascadi v2 Thm1.3(i)	排序比较与真素分布前缀	固定次比较有O(log X) Fourier代价；p₁…pₖt，t≤X^.004	d介于X^.524与X^.614的指定前缀，真 dm±2	DIRECT	每个合格原始μ(d)log m族为(−1)^k V_k HL+o(HL)	正负族不能只取一个方向，不是总上界	86/long-divisors/prefix.md (2)；prefix_check.py	长除数	原始μ(d)和S2之a(d)须分别重权；不能把V_k原样套用
+U3	UP§3	固定U联合上筛与未锁中带	λ>0固定，ω(U)≤K，X/U≥X^λ/2；略p∣U	U=r真素，λ=.4，Z=1_P(rq±2)；二根例外p=2,r	DIRECT	每r O(X/(rL²))，窄带合计O(H log L/L)=o(H)	仅窄带，不给全表有号	82/lead/unlocked-toolkit.zh.md (A)(B)；86/literature/smooth-bridge.md §2	文献	S1和S2分别付同类边带不叠加；原未锁宽δ代价O((δ+1/L)²H)
+U4	UP§4 + C ZeroZ0	两正权清半素与真有号门	P⁻(n)>X^.2；4(1/4)^Ω−(1/2)^Ω	X=131072，粗Ω=1…5计数+2为1153,1617,551,39,1；和138293/256，反向138313/256	PARTIAL	A/H=B/2−G/16−3Q₄/64+o(1)	A正性未证；有限样本不能替代趋于无穷	82/lead/integer-parity-toolkit-audit.md §5；trial_signed.py	主推理	有限零权＋粗筛总量；不同于R85a，不可把正总量当有号
+D1	Du v081 Part55ThresholdOrdinaryFinal:18–29	陈氏表普通门	𝔽₂[T],h=T²+T；ordinaryBV5207及sameShiftSignedLiouville	取真实表后sign假设仍在	NO	条件scale/50000，不是整数H	显式前提未消，且换底域	82/lead/du-research-branches.md §1	仓库	不接整数BV
+D2	Du v090 Part58SingleWallReduction:22–59 + UP§1 + BC	两端Λ低低混项与真合数墙	整数 D*=√X exp(L^.25),de≤X^1.026 或双方≤X^.515	h=±2 各自尖窗；两端自除权0	PARTIAL	双log尺度 H L²；B=1+剩墙/(HL²)+o(1)	余墙需严格大于−1；非负只给≥−1	86/repository/double-wall.md (1)；wall_check.py	仓库	Du只给组织，BV+BC处理整数，Maynard两端删按补集一次；不计R
+D3	Du v090 Part58BExceptions:65–84	八种异常与四次幂轨道	F+M²a⁴，单位及总次数、命中次数下界	F₂[T]上25和31二进制多项式均不可约	NO	o(2^n)不对应整数H L²	编码25非素且31−25不等于2	82/lead/du-v090-root-audit.md C；du-research-branches.md末	仓库	不把异常删项当剩余轨道抵消
+D4	Du Part62BinaryPrimeShift:24–100	同移位真素上μ或λ消去	固定F₂[T]，h=T²+T；标记上限 n/(log₂n)^3	R85a中P⁻>.161n时标记最终全空	NO	原域 O(2^n(log n)^15/n³)，整数H无对应	真素与无重三素同符号；无整数带粗权	82/lead/du-research-branches.md §3	仓库	不把裸符号结果乘筛权
+D5	Du Part59–61 + ElliottRowTransfer	图体积与Walsh行	图体积q≥4096，行次数≤m/9000，另需profile	取q=2、粗次数>.161m直接失败	NO	0可迁移H账额	大域/短行假设先败	82/lead/du-research-branches.md §§1,4	仓库	分支并非前后定理链
+A00	OG00 UnconditionalMain:80–91	有界乘法二点对比	R85a七相总范数1；另一端g_X=1_{P⁻>√(2X+2)}	X=131072，逐命中核七相恒等；h=2，z=X^.161	PARTIAL	见证余项/H至少含L^(2−1/200000)档上界	真P可接；所列估计本身差对数，非误差下界	86/literature/boundary-matrix.md；trial_signed.py	文献	依赖OA007，不能另加一次
+A01	OG01 paper:54–168	GL₂ Hecke本征权	固定本征形式，g_X取真素	h=2，第一端需要f′	NO	无可计H	λφ不等于λ或f′；不能除零	13/literature/anon-matrix.md:13；76/repository/ogp/coverage.md:48	文献	Hughes的相似输入非独立
+A02	OG02 paper:62–169	Gowers与nil测试	有界积性，固定阶s；复杂度M受限	R85a g_l可作单端；另端P(n+2)	PARTIAL	输入归一X，需o(L^−2)	无同精度P(n+2)有界复杂度表示	13/literature/anon-matrix.md:15	文献	不能把自由步长钉为2
+A03	OG03 paper:106–149,310–346 + Hughes Th12	小素标记T与μ对比	固定h=2，真素与X^.161粗数	所有exp(L^δ)小带δ<1最终全空	NO	原比较O(XL^(−1/2+ε))不够H	放大器支撑与目标不交	13/literature/03-all-band-prime-strip.md；86/literature/boundary-matrix.md	文献	可控已有小带的补样本，不动本带
+A04	OG04 paper:100–123	小素赋值联合分布	移动进程，数域Kubilius	真素需筛至√X	NO	无可计H	近似只给小因子，不能换成完整素性	13/literature/anon-matrix.md:19	文献	不替换主项
+A05	OG05 paper:103–146	高斯整数二点	圆盘Z[i]，固定η	η=2，实轴n	NO	二维体量与H无换算	实轴为稀截面，不由圆盘均值推出	13/literature/anon-matrix.md:21	文献	不接整数BV
+A06	OG06 paper:56–126	Rankin–Selberg平方	固定非CM新形式，模型F=模平方	h=2，带符号f′	NO	0可计H	平方权非有号标记	13/literature/anon-matrix.md:23	文献	同A01非一列
+A07	OG07 paper:133–180	多项式移位平均	零常项多项式与双变量	令步差恒2	NO	0可计H	零常项/平均量词不合	13/literature/anon-matrix.md:25	文献	不能取均值中的一个值
+A08	OG08 Shell:84–98	Walsh双酉分解	k≥7，特定秩与归一	p=257剩行的Gauss核	NO	0可计H	非双特定Walsh算子，秩条件未给	76/repository/ogp/coverage.md:38	文献	不套F4的真实向量
+A09	OG09 Vanishing:143–152	Cartier区间消失	有限域多项式、次数条件	取整数n,n+2	NO	0可计H	多项式次数非整数大小	76/repository/ogp/coverage.md:39	仓库	不与D3联算
+A10	OG10 TopResultant:43–52	特征三结果式符号	F₃，多项式A,B,C，次幂±移	用真实整数P±2	NO	0可计H	三元域乘法与真实素判据不兼容	76/repository/ogp/coverage.md:40	仓库	不与C2933混用
+A11	OG11 ConservationBridge:13–41,91–95,181–187	RCI优势与命中	C=Y_.161去素，D=Y_.2，A=P(n+h)	X=131072，双向单侧松弛差=1153/24203	PARTIAL	在等号界下差恰为BH/#C，无新δH	优势严格上界为前提，不能由等价式自证	86/literature/boundary-matrix.md；trial_signed.py	文献	计数门只看同组；.3445不等于.71457
+A12	OG12 paper:1003–1014	有限锥曲线谱	双坐标范数图	r↦−2/r 在奇素p单位群	NO	原p^−1/8无转用	本对象是置换范数1	73/repository/ogp-transfer.md:43；86/literature/boundary-matrix.md	文献	不与F1叠乘
+A13	OG13–16,19	Skolem、椭圆曲线、扭结、Beal、动力系统等非同轴入口	未对各内部工具逐项试用	未试；非将整组判失败	HOLD	未进入H账	需先提取实际有号算子和数学前提；部分community_tasks有占位	76/repository/ogp/coverage.md §§1–5	仓库	排队簇，仅作范围标记非一个结论
+A17	OG17 paper:87–108	固定有限域真素对	奇q≥1511，D=2,σ=1	代q=1511，δ=10^−7	NO	O(q^((1−δ)n)) 无整数折算	单项式总体，不是整数	86/literature/boundary-matrix.md	仓库	不接Du的q=2
+A18	OG18 paper:85–116	薄素Goldbach例外集	二次型素，外接GRH等	只取一个目标X,n+2	NO	无逐h的H误差	和而非差；例外集可含目标	86/literature/boundary-matrix.md	仓库	未独证上游
+O1	Nero GapsBV:5–13	固定次幂BV	θ=.33,r∈(.161,.170],d≤X^.15	奇rd，真P(dm+h)，rd≤X^.32	DIRECT	此余项 O_A(X L^−A)=o(H) 取A>2	不能把商为真素当同一条件	86/literature/applicability.md 第4项	主推理	S1/S2移动D另用经典BV；不偷换量词
+O2	UF C-complete-kc-shift-gram.zh.md:7–31,71–79	双标签同余Gram	t∼N^.2，a,b≤exp(3(log N)^β)	固定(a−b)z=±2	NO	错轴无H收益	a≠b迫使z≤2；移入g则是保留对角	86/literature/boundary-matrix.md	文献	全频前提未独核
+O3	UF Twin-Primes R84b,R85a	原始有号表公开镜像	单位相位系数范数1；二侧均真	X=131072，±2逐n对f′七相断言通过	PARTIAL	表示误差0，不给o(H)估计	公开副本非独立证明	86/literature/digital-and-inventory.md §C；trial_signed.py	文献	同一表贡献一次
+O4	UF Bounded-Gaps；OGP另仓	有界间距和非同轴素数工具	未逐项试用	未试：固定+2与某对≤Hgap需分开	HOLD	未计	需拆具体算子，不能说整个仓无用	73/repository/ogp-pins.tsv；86/literature/digital-and-inventory.md §C	仓库	待辨识簇
+Q1	Q04 素数BV	固定自动序列数字分色	d≤X^.32、真实h=±2、λ_d=−μ(d)(1+1_{P⁺>z})	二进TM两格；X=500例521,671标签同而Ω异	PARTIAL	有条件每格H/(2·.32)+o(H)，合回3.125H	数字分色不判Ω，依原稿	76/correlation/qssxhh-tools.md §§3.1–3.3	文献	叠BV仅重建已知短段
+Q2	Q13 multiplicative_fourier_masks:37–81	增长低词乘法BV	x=4X,奇d≤x^.477,M=2^floor(.10log₂ x)	秩一字符，ρ=L(w)=1,λ=0	HOLD	若依源，筛余 O_A(XL^−A)	上游未全核；非大奇模有号轴	86/literature/digital-and-inventory.md §A1	仓库	禁止并入R
+Q3	Q13 fixed_low_class_large_sieve:76–97 + C1288	单类乘性大筛	b_n=Lf′(n)e(βn),奇r≈√X	1 mod2；X宽，β宽1/X	PARTIAL	双log尺度 O(XL)，归一价 O(L)	差一个L以上	86/literature/digital-and-inventory.md §A2	主推理	F1需先在每q,β省L
+Q4	Q13 prime_local_projections:93–123	主/非主单位投影	奇p∥q，e_p(−h u inv(q/p))	p=257 非主压缩与逆调制共同正交	PARTIAL	压缩可有范数1，无p^−1收益	p^−1来自另一完整平均	86/literature/digital-and-inventory.md §A3	仓库	F3只借局部投影形状
+Q5	Q13 primitive_signed_additive_frequencies:33–108	稀加法谱	D=2^j>X^(2/3)，反射N=D(n+1)	q≤√X且目标是差	NO	原目标均方不够H	D不等于q，二进符号非Ω	86/literature/digital-and-inventory.md §B4	文献	不接F1
+Q6	Q13 primitive_high_crt_cofactor_zero_covariance:26–138	真实余商零点协方差	外素指数.125–.130,.142–.147	低于.161的两个标记	NO	0可计H	粗支撑全空	86/literature/digital-and-inventory.md §B5	文献	单零点配对不等于整核
+Q7	Q13 primitive_high_crt_quotient_gram:14–120	商字Toeplitz Gram	反射二进制，U短除数，V任意	S°上保留平滑n	NO	原Q²≤DY^(2s₀−δ)，非H	无本题算子逼近条件，反射非+2	86/literature/digital-and-inventory.md §B6	文献	Q6不同对象
+Q8	Q04 primitive_coprime_shift_gram:28–84	互素变幅Gram	L₀∼N³/Hloc，h=L₀d	代h=2	NO	0可计H	L₀发散	86/literature/digital-and-inventory.md §B7	文献	不与常量位移合并
+Q9	Q13 physical_prime_row_energy:26–59,137–158,200–217	物理色散真短素轴	22个X^.01982级素模，反射N	只删近差，远差未付	NO	η<.17896非R收益	限制模族和样本先败	86/literature/digital-and-inventory.md §B8	仓库	不机械叠F3
+Q10	Q06 paper:150–178	Zeckendorf弱陈氏	m≥2，v₀=10.5，δ=.005	固定p+2∈P₂，素或半素	PARTIAL	无B正下界	无有号分离	76/correlation/qssxhh-tools.md:27	仓库	两格下界不可相减
+Q11	Q01–03,05,07–12,13附稿	数字反射、Ostrowski、自动序列主稿	先验接口逐篇，内部工具待补	未逐子算子试；已实代见Q/F独立行	HOLD	未计	先要有真素与因子截断同轴	76/correlation/qssxhh-tools.md:22–35	文献	待解析簇而非独立结论
+C0	Visio Lean ZeroZ0:198–301	陈氏权真样本重建	Y=.161粗；无J；平方自由；(.161,.46]异素≤1；w⁺=Y(商)	X=2^21首6000奇n，两向差4×63；另全131072 dyad核七相	PARTIAL	λW′=f′逐点，W′−f′=2P，无有号收益	有限等号非有号上界	86/repository/shared-source.md §1；trial_signed.py	文献已复	不是上传UP；用同一S剪一次；不再扣J
+C1	C2898 + C922	素上固定移位阻尼Liouville	q=d=1，h=−2即素p=n−2，作用p+2；t=1,1/2	X=131072 对应−84、−65647/512；反向仅作数值	PARTIAL	o(π(X)/loglog X)=o(H L/log L)，非o(H)	不含移动粗筛；方向不可换	80/repository/main/coverage.md:31；trial_signed.py	文献	不将裸符号乘C0再沿用误差
+C2	C2941	三真素切换上价	p=n−2，n=rst，r⁷≥U²,rs²<U	.302粗切足够大X且s<t	PARTIAL	相应子层上价.15H+o(H)	无半素价	80/repository/main/coverage.md:28	筛	不同于W的G_.265，不叠减
+C3	C2863	真近平衡半素切片	X′=2X, p=n−2，r∈[X′^.45,X′^.49]	真rq−2素，r<q	PARTIAL	对应带≤.568H+o(H)	只一带；同V重叠	80/repository/main/coverage.md:29	筛	需切不交后重计
+C4	C2924	精化陈氏二择一	p≤X,p+2=rq,q素,r=1或素	r^500000≤q^357609	PARTIAL	原前缀下界>.036𝔖₂X/L²	非单独B，不能减去另一段下界	80/repository/main/coverage.md:30	筛	不把前缀当dyad
+C5	C2944 + C2878	短部主价与长部条件	X<p<1.02X，p+2短d≤X^(1/3)	−μ(d)log d,真p加log权	PARTIAL	短价𝔖₂X/50+o(X)，双对数尺度	TP0038长余量严格界未见	80/repository/main/coverage.md:35–40	长除数	同UP§1不同规范；不并LD1
+C6	C2929 + C2936	有限二差/根筛读出	Λ窗1,2,3；平方根筛余	n,n+2，定点	PARTIAL	恒等式无误差	二差的正超额未证	80/repository/main/coverage.md:41–42；80/repository/full-audit/phase2-all.tsv:2936	仓库	此处仅核二差，根筛后继待试
+C7	C2523	Z9 Type-I去均值	R=⌊√X⌋，P=∏_{p≤.1L}p，N=P⌈(4R²+2)/P⌉−2	M=L₁=R，d∣P权μ(d)，δ=.4	DIRECT	浅预筛去均值部分 O_A(X/L^A)=o(H)	深至X^.161时全模超限；μ(n)非P(n)	80/repository/main/coverage.md:46–56	文献	只给特定去均值双线性；不能把浅粗当真素
+C8	C2515 + OA021	Kloosterman整模与CRT	h₀=1,k=−2，q奇平方自由	p=257，分量单位逆相	PARTIAL	完整Weil ≤τ(q)√q，OA单素第四幂≤3p³	不完备μ或P系数不由完整界推出	80/repository/main/coverage.md:58；10/literature/auxiliary-and-paper-boundaries.md:7	主推理	取强者而非两者相乘，均不是通用双谱
+C9	C1421 + C1418 + C1419	扩宽弧下界	S_P² e(−Nα)，q≤N^(1/3)	改S_P·共轭S_f′，h=2	NO	无可计H	反射平方与本题相关项不同	80/repository/full-audit/phase2-all.tsv:1418–1421	文献	仅量词筛查，非依赖复核
+C10	C1426	最坏单分子均方	√N/2≤p≤√N，每素分母一分子	1/X宽的所有分子需再付√X	PARTIAL	原N^(23/12+η)，全分子粗换算不保o(HL²)	只取一分子，且β=0	80/repository/full-audit/phase2-all.tsv:1426	文献	不能代稠密支撑
+C11	C485 + C238	反射移位和例外	p+q=N,小h,k可选2，或λ(n)λ(N−n)	取一固定方向n+2	NO	0可计H	N平均或反射，非指定差的真素表	80/repository/main/coverage.md:62–63	文献	不能把和的例外率用于差
+C12	C80 其余记录	社区目录既有总表	phase2-all.tsv中按行号可查量词和调用证据	未试其余独立算子；否证条分开	HOLD	未计	任务卡数不表示工具数	80/repository/full-audit/phase2-all.tsv；id-refutes.md	仓库	范围占位，不重扫任务
+L1	OA007 二点 + OG00	仿射判别式2转换	固定行常数，平方拆分后还要遍历移动d	固定p与变动商并非同一量词	PARTIAL	精确换元，逐行o(X)不能合为o(H)	定参到随X增长一致性欠缺	10/literature/determinant-two-liouville.md §§1–3	仓库	00已复用007，不算两证
+L2	OA012 JointDickman PaperMain:13–18	相邻光滑统计与固定差分箱	取h=2，P⁺(n)≤√X，需真P(n+h)	另一端P(3m)=P(m)在m素上失败	NO	固定分箱o(X)，非o(H)	P非固定伸缩不变，S°亦非一有界固定分箱	12/repository/fixed-gap-dickman.md §1；12/lead/jd-balanced-ap.md	文献	可数光滑背景，不可直付S1
+L3	OA013 CountToHarmonic:31	单位类素倒数和	奇M≤exp(d lo^(1/3))，a=±2，hi−lo≤1	单轴p∈[exp(lo),exp(hi)]	PARTIAL	单段误差O(exp(−d lo^(1/3)))	M固定幂不合，没有另一端P或f′	10/literature/auxiliary-and-paper-boundaries.md:9	文献	不把无权素行乘真测试
+L4	OA013 UniformPrimeProgressions:18–28	Page修正+短区间	Q=exp(c·lo)时第二误差exp(−κ lo/log(4Q))	M≈√X	NO	该项不趋0	模型修正和误差不消	10/literature/auxiliary-and-paper-boundaries.md:9	文献	不与L3叠加
+L5	OA024 UniformPrimePairBound:48–50	真素两线性不同截距	bq+1,q均素，b整数	试bq+1=q+2	NO	无H收益	(b−1)q=1不可能	10/literature/auxiliary-and-paper-boundaries.md:11	文献	S1用UP的双根上筛，不用此条
+L6	OA182 SquareDifference Main:83–91	真素可变平方步差匹配	允许2k²，指定k=1	模4同类反例	PARTIAL	有移动步配对，无固定H收益	不强制k=1	11/literature/square-step-prime-matching.md	主推理	不算B
+L7	OA382 swatch_variance	素因子染色与二矩	R=exp(L^(1/128))以上，固定测试族≤L^C	同标不交条件在det=2	PARTIAL	可迁移到分离权，不付总体有号	新支撑仍须估计	11/literature/mixed-tate-palette.md §B	仓库	不把无偏抽样当真抵消
+L8	OA383 explicit_abc_bound	互素和根基约束	a=p,b=2,c=p+2，p奇、c真素	rad(abc)=2p(p+2)	NO	真命中本已满足，0可计H	高度不等式未给命中个数	10/literature/auxiliary-and-paper-boundaries.md:15	文献	不把必要条件当充分
+L9	OA ATG + 正向/反向筛	仿射重排与真实有号投影	u∈(.2651,.266)，反G价用.335	正投影>.02109m_IH	PARTIAL	只该投影，P与F同号	不能赔R中P、F异号	79/correlation/atg-residual.md §§3–5	主推理	正价来自两端真筛，非压缩收益
+L10	OA其余入口	几何、零点、模型及其他工具	原目录与proof-body追踪分开	未全试；另有定量Turán子段	HOLD	未计	谱工具不能脱离原量词	10/literature/paper-lean-crosswalk.tsv；12/lead/ostmann-transfer.md	仓库	排队簇，不按文件作试验
+X1	Pascadi v2 Prop4.4 (4.15) + R85c	三轴分配与真实对边	(.178,.175,.085)，D=.610,u=.175	布局(.175,.257,.178)，测试.963,1.991	DIRECT	单个合规余项o(H)，R86肩带给>.00066479366252H	肩带只减W的一半价格，非R总门	86/literature/applicability.md §3；86/lead/shoulder.md	主推理已核	固定轴重叠折扣取强者，不重加
+X2	S3 + U2 + Pascadi Th1.3(i)	单尾Möbius端点与二尾零权	d=p₁…pⱼt, t≤X^.004；F=−1−Σ w(v_i)/(1−v_i)	两尾互素时复算±2分别9856,9769；非互素1403,1321	DIRECT	指定单尾主项(−1)^j∫F，余o(HL)；两尾整族o(HL)	双尾按容许拆法数，不是所有d清零	86/long-divisors/factor-block.md §§2–4；block_check.py	文献已复	只对相同子片代入一次，A°无+2偏端；双尾不加U2收益
+X3	F1+F2+F3 + R87a	全模乘积偏置二矩与随机匹配	q∼Q，k预算Q^(2/3+δ)，M=φ(q)乘均值	X=2^21，图后双向1028013107/1024,−1154117867/1024	PARTIAL	RMS o(H)仅对压缩误差；p³例方差p²−1	未付缩放后真实匹配和的期望；无总余项	87/lead/matching.md §§2–5；bias87.py	文献已复	稀图减去重叠，能量估计须乘M，不把RMS算成有号
+X4	S3 + OA012 候选	带平滑支撑的固定差强均值	需[1_{P⁺≤Z}T_D°,P]_h ≥−.5019345沿列	未试上游改造；F的固定伸缩前提已失败	HOLD	未计	要另证移动短除数和真素对加权精度	86/literature/smooth-bridge.md §5；12/repository/jd-source.md	文献	拟先证短除数分层的稠密有号方差，不假设独立

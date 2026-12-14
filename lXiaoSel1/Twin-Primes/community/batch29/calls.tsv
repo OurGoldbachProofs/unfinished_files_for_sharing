@@ -1,0 +1,42 @@
+key	call_lines	operative_step	use_boundary
+ZA	103,109,120,130	hinv; Projection.point; harmonic inverse tail	Absolute multiplicity bound on a divisor transform, not a high-high signed saving.
+HA	337,339,342	OddRow point estimate and weighted sum over solutions	Single-row square tail, no prime test.
+PA	1747,1752	TPRebate.partA_identity; partB_lower	Price on a specified simplex only.
+MA	225,314,344,359,616,738	hcoeff_inv and hf_expand; condition labels then square	Actually reused in M2 for a product law; independence across true prime labels does not follow.
+FA	344,345	NearCount.zero, countBound, weighted	Near products, not cancellation between the two shifted signs.
+RA	44,119,122,146	hvar and square-root cross identity	Two cell means are inputs.
+CA	37,41,95,110,123	Supporting lines on either side of K/2, singleton example	Envelope for a clipped square; no transfer of a true prime event.
+H2	483,495,505	SqExp.lower and SqCount.grid	Moving square cut; the sign beyond the cut is not evaluated.
+M2	433,434,514,517,518	TW.target uses SelbergSquareLabelSubsets; transfer and estimate	Explicit bridge from MA, but a signed discrepancy still has to be bounded.
+C2	65,97,117,121	Keep the cell denominator in mean; apply bound to each row	Whole-row deletion, not depth priced at individual overlapping windows.
+M3	69,74,88,102,107	Isolate a convenient prime by divisibility and powers of X	Exponent bookkeeping; no distribution theorem.
+M5	62,70,91,101	splitSum, rank-one formula and exact extremizer	Unseen mass sensitivity: a warning against mistaking exact marginals for a signed pair.
+M6	144,167,184,186,217,229	inner_eq, alt_full, survivor and inner_sign	Quotient exclusion must test label times divisor; repeated primes cannot be treated as coprime.
+CI	28,37,42,46	Bilinear key inequality; nonnegative terms and three-atom witness	Requires specified transfer prices; a signed harmonic error need not be positive.
+NS	15,384,388,393,400	Even-prefix three-slot necessity and final branch placement	Covers the stated even tests and .6, not a new movable threshold.
+CH	1385,1505,1638,1639,1640	ShiftTwoCharGap.global_classification, orientation_iff, mod-5 witness	Single multiplicative character versus its shift, not a masked complete Gauss row.
+PC	313,342,456	interleave_le and abel_sum; counterexample	Ordered prefix margin, not the energy of a weighted union.
+FR	411,444,446	suffices_length, sharp, interval_cut, short_test	Two fixed bins and one adjustable capacity; use only when the slot geometry matches.
+MX	1838,1893,1939	main_theorem via main_induction, prime_result	Sharp CRT sample upper bound, not cancellation on integers with prime outputs.
+BI	728,732,778,782,787,789,790,796,797	Bon.required, prices and sufficient; cost_move and factor	One-law product price is the prototype used here; depth §2 needs a label-dependent gradient.
+CO	290,326,327	rigid, realize, optimal	One continuous five-block balancing family, not arbitrary multiplicative labels.
+RC	554,558,560	Mgn.phi and Mgn.upper after swapping prices	Rectangular margin for given marginals, not those marginals themselves.
+CY	598,601	Cyl.finish and pairwise tightness criterion	Nonnegative cylinders; cannot clear an arbitrary signed CRT correction.
+XP	1171,1266,1376,1380	crossing_identity, card_validMatchings, step_term_pos_iff and four_point_max_iff	Permutations of labelled objects, not product matchings on a prime row.
+RV	382,383	Imbalance.root_exists and solve	Imbalance of two colours under prescribed rectangle tests.
+CC	368	QuadClip.solve	Directed four-cycle capacities, not the six-step Gauss trace.
+SQ	549,552,553	CycleSquare.get_root, pointwise, best, fixed_min and cost_min	Second price on four directed edges, not third additive energy.
+LC2	76,80,82	Joint.params, reduce, bound, cert and unique	Live-column quadratic inequality; the support and normalization are constrained.
+AX	834,837,839,841	AxC.extreme, sharp, upper and balanced	Plane balance and axis exclusion are exact hypotheses.
+ST	45,46	PartnerCounts.forward, backward, local_bound and graph	Fixed erasure on a product probability space; not a fixed integer residue.
+JO	671,702,704	RowCost.cert and result	Simultaneous coverage in two constrained rows, not a family of signed windows.
+MT	2021,2023,2034,2036	MW.necessary, central, catlim and fixed	Geometric movement of all letters, not an arithmetic prime-pair density.
+BV2	27,29,33,34,38,41	Erased.upper, pivot, asymptotic, majority, pair_score	Erasing two coordinates in one law, not the Bombieri–Vinogradov theorem.
+IA	109,242,287,338,473,543,700,701	vmin, mix, one-sided covers and advancing finite search	One variance cap for absolute deviations; no location-sensitive convolution term.
+DY	114,117,119,120	DyadicRec.recover, disprove, positions and tent_exists	Unsmoothing requires quantitative dyadic samples and monotone input.
+LP	474,475,479,530	PM.reconstruct and equiv_iff_counts, then the low-order examples	Independent finite factors; no reason to posit them for actual weights.
+EN	699,700	Flags.finish and triangle	Independent edges with a prescribed two-end dependence, not interacting prime events.
+RG	841,842,846,848,850	ShiftProof.universal, realEx, nec, bitEx and near	Odd cyclic group and equal moments; p−1 is even and the target is a six-cycle.
+BM	907,910,911	merge and truncEq for mixed colours	Truncation of mixed-colour subsets under fixed counts, not an arbitrary window incidence matrix.
+ZD	745,750,751	Quartic.before, middle, last	Depends on explicit coefficients, not a proof of the arithmetic inequalities.
+PFQ	943,974,975,1049,1051,1096	PairSigns.mainUpper via oppComplexRows and extendGrid; examples via sparseLower	One rounding tool for linear Fourier observables. It cannot choose the original signs or certify small Wiener norm from small sup alone.

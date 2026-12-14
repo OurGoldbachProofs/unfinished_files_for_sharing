@@ -1,6 +1,6 @@
 # 孪生素数 · 数学工作日志
 
-2026-12-13 的阶段摘录。原记录中的时间、轮次、临时估计和更正按先后保留。分轮目录见同级 ROUNDS.md。后续数字可能替代前一轮的门槛。
+从 2026-12-13 开始的阶段摘录。[跳到 R111 综合稿](round97/brainstorm-r111/exchange-r111-final.zh.md)。原记录中的时间、轮次、临时估计和更正按先后保留。分轮目录见同级 ROUNDS.md。后续数字可能替代前一轮的门槛。
 
 - Root R1 artifacts: round01/root/cutoff-tradeoff.md, fixed-modulus-control.md (one-sided 20% gate at α=1/8), hughes-zero-band.md (fast estimate misses all positive-power rough inputs), budget-heuristic.md, openai-parity-interface.md, finite-interface.py/.json. Remaining target: genuine fixed-shift correlation. No Lean; root can next isolate paper-level Type II conditions for a weight that supports primes. Current lead processing same-scale annulus separately.
 - 05:51 UTC root computed exact outward-rounded B1 literal-annulus budget (annulus-budget.md/.py/.json); with BV level <1/2, yields conservative gate Δ≤0.245t pending cross-review. This is an improvement to the sieve/control budget, not a proof of the needed Δ.
@@ -52,3 +52,21 @@
 - 19:32 UTC R82 reviewed at file/constant level: true band .170–.206 half-signed contribution <.382535206H, band.py independently replayed, half band residual <.264325221; new unproved liminf R_(f−F_J/2) <=.333424 sufficient. Two low-conductor sweeps and the ~6/pi²-measure top arc family do not bound the remaining high-high signed terms. Main R83 started on same seat. No evidence 162/166 revived. Community 3,689/3,689 first-pass aggregate saved; six desks/645 have D2 417, F2 167, D0 61, red finished; repo, corr, sieve continue second pass. 
 
 - 19:46 UTC hourly review. R83 internal paper derivation plus root exact finite replay: 100 moduli, 128108 nonzero pairs, 484 local patterns; selected high-high losses using common missing local parts and product conductors, not overall high-high bound. Different .265 semiprime-null test removes nonunit corrections in retained high arcs, leaves triples and full complement. Main .333424 input still open. Current OpenAI 0a7d702b, QSSXHH dd2038c, anon-manuscript 66d7489e (16 cumulative commits after ffde79a, including previously noted #17/#18 plus other tools, not a new fixed integer +2 result in these checks).
+
+## 2026-12-13 至 14 日 · 第 85 轮续稿至第 111 轮
+
+[阅读入口按轮次排列](ROUNDS.md) · [同一长模上界的逐步比较](ROUTES.zh.md) · [有限复算](REPLAYS-111.md)
+
+以下是累计日志的数学摘要。保留前文原有结论和当时的条件。时间采用美国东部时间。完整推导、计算和局部失败记录见链接中的原稿。
+
+- **R85–R86**　[补充复核](round85/repository/corner-review.md)区分两次第三个位置的补项。[最小素因子带](round86/lead/shoulder.md)给出了原权重中的局部改善。余项的充分条件仍未取得。
+- **R87–R94**　从[局部删边](round87/lead/decision.zh.md)转到[单斜率](round89/lead/decision.zh.md)、[迭代](round92/lead/iteration.md)和[进位](round94/lead/carry.md)。特殊相位的结果尚未覆盖真实整数所需的标签族。
+- **R95–R96**　[粗筛与有号余项](round95/lead/radial.md)及[高标重合](round96/lead/complementary.md)保留同一移位。计入的已知命中允许合数，不能当作真素数对。
+- **R97–R99**　[粗窗口](round97/lead/annulus.md)限制了因子数、最小素因子及子集乘积的范围。还缺超出误差的严格负贡献。[41 项核对](round97/repository/audit41/41.zh.md)另记哪些旧结论可以接入。
+- **R100–R102**　[非实权](round97/lead/contract.md)与[平滑平方](round97/lead/smooth.md)分别给出两条充分条件。前 90 层的有号量仍需估计，不能把复权门槛代入实平方。
+- **R103–R105**　[双曲线分解](round97/lead/hyperbola.md)与[嵌套转移](round97/lead/nested-transfer.md)改善局部误差。[同一标签的交集](round97/repository/non-nested.md)可能产生更大的模数。
+- **R106–R110**　[短模反演](round97/lead/deconvolve.md)留下真实长合数模数和。保持余商为 1 的行，依次比较短平方、双斜坡、带标记的平方和两条伙伴记录。不同版本之间不作重复扣减。
+- **R111，12 月 14 日 01:55**　[阶段稿](round97/brainstorm-r111/exchange-r111-checkpoint.zh.md)记录同权全量上界 4.73557249735470、局部复合余商的充分线 0.000911 与从素数轴向偶阶合数的转写。三个结论用途不同。
+- **R111，02:20**　[收尾稿](round97/brainstorm-r111/exchange-r111-final.zh.md)补入[乘法矩形](round97/brainstorm-r111/invent-blind.zh.md)、[复核](round97/brainstorm-r111/red-blind-formula-review.md)、[近邻二矩](round97/brainstorm-r111/invent-fusion.zh.md)和[双端分解检验](round97/brainstorm-r111/attack-external01.md)。后两种思路没有进一步降低原全量上界。下一项待检验的是在原窄盒保留真实标签后，双线性分解的系数、符号与模数是否仍满足分布定理的假设。
+
+本次收录到 R111 为止，后续研究另计。未新增 Lean 验收或主站题目。

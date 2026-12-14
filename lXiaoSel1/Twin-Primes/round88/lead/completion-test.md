@@ -1,0 +1,17 @@
+# R88a · Binary completion on the old real row
+
+Run **py -3 -B round88/lead/complete88.py** from the project report folder; no extra modules beyond the standard library and the project test [bias87.py](../../round87/lead/bias87.py). This is a fixed finite check of the binary objective, not a claim that the asymptotic constants in [completion](completion.md) already apply at 257.
+
+Same \(X=2^{21}\), interval \((X,2X]\), \(p=257,\beta=0\), unweighted \(P,f'\) (no \(L^2\)), three local cuts, graph, even projection, and prescribed 18 products as [R87e](../../round87/lead/positive-cover.md). The two character indices \(i,j\) are the exponents in the group of order 256 with primitive root 3. There are 3968 retained oriented edges. Keep all prescribed edges. From the complement choose pairs \((i,j),(-i,-j)\) by increasing real contribution, retaining a negative pair whenever that does not overshoot zero. Greedy selection uses floating point only to propose a binary set on \(h=2\); validation is exact on **both** \(h=2,-2\). Even relative characters make these equal. Negating the two indices conjugates the contribution.
+
+| subtable | edges | lower and upper endpoints, in units of \(10^{-12}\) |
+|---|---:|---:|
+| prescribed | 1116 | 628774428624573547, 628774428624573548 |
+| added | 80 | −628773120092606864, −628773120092606863 |
+| binary union | 1196 | 1308531966683, 1308531966684 |
+
+The 80 added edges in lexicographic order, encoded by decimal i,j joined by semicolons, have SHA-256 **ceb0f0fc83a82b20340caf4a9fe0423a1b125580a6359603d1bb6d37f65c1e02**. No multiplicity or fractional value is used. This is a sum near 1.30853 on this row, not a bound near that number on the original 1116 edges or on any integrated residual.
+
+**Validation.** With the conventions of R87a, the numerator before dividing by 131072 has integral coordinates on \(1,\zeta_{256},\dots,\zeta_{256}^{127}\). In fact the automorphisms changing \(\zeta_{257}\) to \(\zeta_{257}^b\) leave every term fixed: the three complete sums acquire characters whose product is 1. Alternatively expand each nonprincipal Fourier coefficient as a Gauss sum times a character-weighted integer list and use the same cancellation. Summing over b gives only 256 or −1; the integral-coordinate claim also follows from the cyclotomic integer basis. To see the coefficient bound without any ring-of-integers input, expand the product, reduce powers of \(\zeta_{257}\) to degrees below 256 using its cyclotomic equation, and use linear disjointness. Every coefficient in the remaining 256-basis has magnitude at most \(256^5\sum |A|\sum |C|\): two indices, three complete sums, with reduction by sign on the 256-root side. Thus the finite-field recovery in bias87.py is unambiguous. All 128 odd Galois evaluations are rechecked after inversion and the three vectors add exactly. Starting with \(\cos(\pi/2)=0\), six half-angle steps give outward integer intervals for \(\cos(2\pi/256)\) in units \(2^{-320}\); the Chebyshev recurrence encloses all 128 cosines. The resulting rational interval widths are each below \(10^{-28}\). The deterministic checks use the final binary sets, not a roundoff hypothesis for the greedy rule.
+
+The transform identity in (3) is also tested at every nonzero z for each sign, by finite-field equality and separately by direct complex evaluation. The latter diagnostic gives maximum magnitude below 31.882 (Weil cap \(2\sqrt{257}\)), and transform differences under \(7\cdot10^{-14}\). The analytic proof uses (3), not these numerical comparisons.
