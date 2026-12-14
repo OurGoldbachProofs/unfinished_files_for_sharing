@@ -1,14 +1,22 @@
 # 孪生素数 · 固定差 2
 
-[项目总览](../README.md) · [研究路线](ROUTES.zh.md) · [分轮与社区题稿](ROUNDS.md) · [工作日志](status.md) · [复算](REPLAYS-111.md) · [文件索引](CATALOGUE.md)
+[项目总览](../README.md) · [研究路线](ROUTES.zh.md) · [分轮与社区题稿](ROUNDS.md) · [工作日志](status.md) · [R111 复算](REPLAYS-111.md) · [补遗复算](REPLAYS-113.md) · [文件索引](CATALOGUE.md)
 
-**截至 2026 年 12 月 14 日美东 02:20，R111 已收尾。无条件孪生素数猜想仍未在本项目中得到证明。** 目标是找到无穷多个素数 $p$ 使 $p+2$ 也是素数。允许差值改变的[有界素数间隔](../Bounded-Gaps/README.md)另列。
+**截至 2026 年 12 月 14 日美东 02:38，R113 已收尾。无条件孪生素数猜想仍未在本项目中得到证明。** 目标是找到无穷多个素数 $p$ 使 $p+2$ 也是素数。允许差值改变的[有界素数间隔](../Bounded-Gaps/README.md)另列。
 
-## 先读这三个文件
+## 本次更新
+
+[R112](round97/brainstorm-r112/exchange-r112-final.zh.md) 保留两端的符号和素数标签，可估计分解中的一个局部项。把其余项和重复计数放回去，尚不能降低全量上界。见[原始推导](round97/brainstorm-r112/attack.md)、[反向检查](round97/brainstorm-r112/red-adjudication.md)和[角点复算](round97/brainstorm-r112/recompute.md)。
+
+[R113](round97/brainstorm-r113/exchange-r113-final.zh.md) 在八个素因子对应的区域里找到了两块不相交的子区域。两笔贡献可在同一参考积分里相加、一次转移，把 R111 的上界从 4.73557249735470 降至 **4.73557242155150**。采用向上舍入的旧端点，只计至少 $7.58032\times10^{-8}$ 的改进。仍缺真实素数样本上的有号估计。见[逐点不等式](round97/brainstorm-r113/attack.md)、[独立计算](round97/brainstorm-r113/recompute.md)、[交叉复核](round97/brainstorm-r113/red-adjudication.md)和[复跑输出](REPLAYS-113.md)。
+
+另一条[高斯角的逐点判据](round97/brainstorm-r113/invent-blind.zh.md)还需要同一素数样本上的平均估计。[代数检查](round97/brainstorm-r113/invent-algebra-review.zh.md)不提供这一步。此补遗没有新增 Lean 验收或主站题目。
+
+## 理解前置推导的三个入口
 
 1. [R111 中文数学稿](round97/brainstorm-r111/exchange-r111-final.zh.md)把全量上界、局部条件和另外两条探索路线放在同一组定义下比较。
 2. [长合数模数的归约](round97/lead/deconvolve.md)解释哪条估计足以证明原题，以及为什么必须在同一列尺度上使用两个估计。
-3. [L48 与 LD71 复核](round97/brainstorm-r111/recompute-extra.md)给出最新计数的适用前提、边界修正和第二种算法。另有[实际复跑结果](REPLAYS-111.md)。
+3. [L48 与 LD71 复核](round97/brainstorm-r111/recompute-extra.md)给出六素层计数的适用前提、边界修正和第二种算法。另有[实际复跑结果](REPLAYS-111.md)。
 
 ## 现有估计能推出什么
 
@@ -19,7 +27,7 @@
 $$
 \liminf_{X\to\infty}\bigl(M_X+(1+z^2)B_X\bigr)>2.17586184757,
 \qquad
-\limsup_{X\to\infty} M_X\le 4.73557249735470.
+\limsup_{X\to\infty} M_X\le 4.73557242155150.
 $$
 
 若能另证 $\liminf M_X\le 2.17586184757$，在使 $M_X$ 接近下极限的同一列尺度上，第一式就迫使 $B_X$ 保持正下界。**这一步尚缺。** 第二式比这条充分线高约 2.55971。两个界之差只衡量当前推导的差距，不能用来估计实际素数对数或研究完成比例。
@@ -33,6 +41,6 @@ $$
 
 ## 怎样查旧记录
 
-R01–R96 对应同号目录。R97 后，研究汇报轮次继续增加，多条推导保留在 [round97](round97/) 下，文件标题还沿用 R97 子编号。R111 有[单独子目录](round97/brainstorm-r111/)。请按[时间索引](ROUNDS.md)或[证明步骤](ROUTES.zh.md)进入。社区第 1–65 批是研究题稿，批号与主站正式题号不同。
+R01–R96 对应同号目录。R97 后，研究汇报轮次继续增加，多条推导保留在 [round97](round97/) 下，文件标题还沿用 R97 子编号。R111 至 R113 各有独立子目录。请按[时间索引](ROUNDS.md)或[证明步骤](ROUTES.zh.md)进入。社区第 1–65 批是研究题稿，批号与主站正式题号不同。
 
 内部纸审、有限计算和 Lean 验收分开记录。这里没有重编整套 Lean，也没有把引用的每份预印本从头复证。旧版的 [R84 联合估计](round84/repository/joint-review.md)、[R85 补稿和复核](round85/repository/corner-review.md)、[傅里叶方法](route-fourier/README.md)和[第 74 轮的问题](round74/lead/expert-question.zh.md)均保留。

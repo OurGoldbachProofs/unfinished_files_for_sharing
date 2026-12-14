@@ -69,4 +69,10 @@
 - **R111，12 月 14 日 01:55**　[阶段稿](round97/brainstorm-r111/exchange-r111-checkpoint.zh.md)记录同权全量上界 4.73557249735470、局部复合余商的充分线 0.000911 与从素数轴向偶阶合数的转写。三个结论用途不同。
 - **R111，02:20**　[收尾稿](round97/brainstorm-r111/exchange-r111-final.zh.md)补入[乘法矩形](round97/brainstorm-r111/invent-blind.zh.md)、[复核](round97/brainstorm-r111/red-blind-formula-review.md)、[近邻二矩](round97/brainstorm-r111/invent-fusion.zh.md)和[双端分解检验](round97/brainstorm-r111/attack-external01.md)。后两种思路没有进一步降低原全量上界。下一项待检验的是在原窄盒保留真实标签后，双线性分解的系数、符号与模数是否仍满足分布定理的假设。
 
-本次收录到 R111 为止，后续研究另计。未新增 Lean 验收或主站题目。
+## R112 和 R113 补遗
+
+[R112](round97/brainstorm-r112/exchange-r112-final.zh.md) 保留两端的符号和素数标签，可估计分解中的一个局部项。把其余项和重复计数放回去，尚不能降低全量上界。见[原始推导](round97/brainstorm-r112/attack.md)、[反向检查](round97/brainstorm-r112/red-adjudication.md)和[角点复算](round97/brainstorm-r112/recompute.md)。
+
+[R113](round97/brainstorm-r113/exchange-r113-final.zh.md) 在八个素因子对应的区域里找到了两块不相交的子区域。两笔贡献可在同一参考积分里相加、一次转移，把 R111 的上界从 4.73557249735470 降至 **4.73557242155150**。采用向上舍入的旧端点，只计至少 $7.58032\times10^{-8}$ 的改进。仍缺真实素数样本上的有号估计。见[逐点不等式](round97/brainstorm-r113/attack.md)、[独立计算](round97/brainstorm-r113/recompute.md)、[交叉复核](round97/brainstorm-r113/red-adjudication.md)和[复跑输出](REPLAYS-113.md)。
+
+另一条[高斯角的逐点判据](round97/brainstorm-r113/invent-blind.zh.md)还需要同一素数样本上的平均估计。[代数检查](round97/brainstorm-r113/invent-algebra-review.zh.md)不提供这一步。此补遗没有新增 Lean 验收或主站题目。

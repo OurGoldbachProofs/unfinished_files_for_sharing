@@ -2,7 +2,7 @@
 
 [回到本专题](README.md) · [路线进度](ROUTES.zh.md) · [分轮目录](ROUNDS.md) · [总览](../README.md)
 
-按目录列出除本索引外的 1,851 个文件。R98–R111 继续使用 round97 下的分支目录。
+按目录列出除本索引外的 1,881 个文件。R98–R113 继续使用 round97 下的分支目录。
 
 ## community/batch01
 
@@ -266,7 +266,7 @@
 
 ## 根目录
 
-[README.md](README.md) · [REPLAYS-111.md](REPLAYS-111.md) · [ROUNDS.md](ROUNDS.md) · [ROUTES.zh.md](ROUTES.zh.md) · [status.md](status.md)
+[README.md](README.md) · [REPLAYS-111.md](REPLAYS-111.md) · [REPLAYS-113.md](REPLAYS-113.md) · [ROUNDS.md](ROUNDS.md) · [ROUTES.zh.md](ROUTES.zh.md) · [status.md](status.md)
 
 ## round01/correlation
 
@@ -1587,6 +1587,14 @@
 ## round97/brainstorm-r111
 
 [attack-external01.md](round97/brainstorm-r111/attack-external01.md) · [attack-prescreen.md](round97/brainstorm-r111/attack-prescreen.md) · [attack.md](round97/brainstorm-r111/attack.md) · [du-integer-collar-audit.md](round97/brainstorm-r111/du-integer-collar-audit.md) · [exchange-r111-checkpoint.zh.md](round97/brainstorm-r111/exchange-r111-checkpoint.zh.md) · [exchange-r111-final.zh.md](round97/brainstorm-r111/exchange-r111-final.zh.md) · [invent-blind.zh.md](round97/brainstorm-r111/invent-blind.zh.md) · [invent-fusion.zh.md](round97/brainstorm-r111/invent-fusion.zh.md) · [recompute-extra-lock.md](round97/brainstorm-r111/recompute-extra-lock.md) · [recompute-extra.md](round97/brainstorm-r111/recompute-extra.md) · [recompute-FT-bridge.md](round97/brainstorm-r111/recompute-FT-bridge.md) · [recompute-L48.py](round97/brainstorm-r111/recompute-L48.py) · [recompute-LD71.cs](round97/brainstorm-r111/recompute-LD71.cs) · [recompute-LD71.py](round97/brainstorm-r111/recompute-LD71.py) · [recompute-lock.md](round97/brainstorm-r111/recompute-lock.md) · [recompute-tools.md](round97/brainstorm-r111/recompute-tools.md) · [recompute-tools.py](round97/brainstorm-r111/recompute-tools.py) · [recompute.md](round97/brainstorm-r111/recompute.md) · [recompute111-finite.py](round97/brainstorm-r111/recompute111-finite.py) · [recompute111.py](round97/brainstorm-r111/recompute111.py) · [red-adjudication-review.md](round97/brainstorm-r111/red-adjudication-review.md) · [red-adjudication.md](round97/brainstorm-r111/red-adjudication.md) · [red-attack-review.md](round97/brainstorm-r111/red-attack-review.md) · [red-blind-formula-review.md](round97/brainstorm-r111/red-blind-formula-review.md) · [red-blind.md](round97/brainstorm-r111/red-blind.md) · [red-recompute-review.md](round97/brainstorm-r111/red-recompute-review.md) · [tools.md](round97/brainstorm-r111/tools.md) · [tools111.py](round97/brainstorm-r111/tools111.py) · [value-gate.zh.md](round97/brainstorm-r111/value-gate.zh.md)
+
+## round97/brainstorm-r112
+
+[attack.md](round97/brainstorm-r112/attack.md) · [exchange-r112-final.zh.md](round97/brainstorm-r112/exchange-r112-final.zh.md) · [invent-blind.zh.md](round97/brainstorm-r112/invent-blind.zh.md) · [invent-fusion.zh.md](round97/brainstorm-r112/invent-fusion.zh.md) · [recompute-hb-lock.md](round97/brainstorm-r112/recompute-hb-lock.md) · [recompute-lock.md](round97/brainstorm-r112/recompute-lock.md) · [recompute.md](round97/brainstorm-r112/recompute.md) · [recompute112-corners.py](round97/brainstorm-r112/recompute112-corners.py) · [recompute112-finite.py](round97/brainstorm-r112/recompute112-finite.py) · [recompute112-hb.py](round97/brainstorm-r112/recompute112-hb.py) · [red-adjudication.md](round97/brainstorm-r112/red-adjudication.md) · [red-blind.md](round97/brainstorm-r112/red-blind.md) · [tools.md](round97/brainstorm-r112/tools.md) · [value.md](round97/brainstorm-r112/value.md)
+
+## round97/brainstorm-r113
+
+[attack.md](round97/brainstorm-r113/attack.md) · [attack113.py](round97/brainstorm-r113/attack113.py) · [exchange-r113-final.zh.md](round97/brainstorm-r113/exchange-r113-final.zh.md) · [invent-algebra-review.zh.md](round97/brainstorm-r113/invent-algebra-review.zh.md) · [invent-blind.zh.md](round97/brainstorm-r113/invent-blind.zh.md) · [invent-fusion.zh.md](round97/brainstorm-r113/invent-fusion.zh.md) · [recompute-cross-lock.md](round97/brainstorm-r113/recompute-cross-lock.md) · [recompute-lock.md](round97/brainstorm-r113/recompute-lock.md) · [recompute.md](round97/brainstorm-r113/recompute.md) · [recompute113-cross.py](round97/brainstorm-r113/recompute113-cross.py) · [recompute113-simplex.py](round97/brainstorm-r113/recompute113-simplex.py) · [red-adjudication.md](round97/brainstorm-r113/red-adjudication.md) · [red-blind.md](round97/brainstorm-r113/red-blind.md) · [tools.md](round97/brainstorm-r113/tools.md) · [value.md](round97/brainstorm-r113/value.md)
 
 ## round97/lead
 

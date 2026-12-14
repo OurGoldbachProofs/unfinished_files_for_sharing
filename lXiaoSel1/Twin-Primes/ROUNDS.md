@@ -103,7 +103,7 @@
 |[95](round95/)|[R95b · One rough cap and a signed remainder on the original dyad](round95/lead/radial.md)|16|
 |[96](round96/)|[R96d · Complementary placements and a real high-mark refund](round96/lead/complementary.md)|24|
 
-## R97–R111 共用目录
+## R97–R113 共用目录
 
 以下组别按原日志可核对的时间段列出。R98–R105 的记录按组汇报，原稿仍用 R97 前缀，不人为指定每篇所属的单轮。L、LD、B 分别是文献、长除数和社区支线的编号。
 
@@ -119,6 +119,8 @@
 |R109|[移动带首项](round97/lead/first-term.md)|[LD68](round97/long-divisors/tagged.md)|
 |R110|[真素标记](round97/lead/prime-tag.md) · [平滑截断](round97/lead/smooth-power.md)|[LD70](round97/long-divisors/partners.md) · [对角项](round97/repository/diagonal-pair.md)|
 |[R111](round97/brainstorm-r111/)|[01:55 阶段稿](round97/brainstorm-r111/exchange-r111-checkpoint.zh.md) · [02:20 收尾稿](round97/brainstorm-r111/exchange-r111-final.zh.md)|[L48 与 LD71](round97/brainstorm-r111/recompute-extra.md) · [四角方案](round97/brainstorm-r111/invent-blind.zh.md) · [有号窄盒](round97/brainstorm-r111/attack-external01.md)|
+|[R112](round97/brainstorm-r112/)|[带符号拆解和双窗判据](round97/brainstorm-r112/exchange-r112-final.zh.md)|[反测](round97/brainstorm-r112/red-adjudication.md) · [复算](round97/brainstorm-r112/recompute.md)|
+|[R113](round97/brainstorm-r113/)|[八素层与高斯角判据](round97/brainstorm-r113/exchange-r113-final.zh.md)|[独立计算](round97/brainstorm-r113/recompute.md) · [交叉复核](round97/brainstorm-r113/red-adjudication.md) · [输出](REPLAYS-113.md)|
 
 查完整支线可进入 [主推导](round97/lead/)、[长除数](round97/long-divisors/)、[文献对照](round97/literature/)、[源码核对及反例](round97/repository/) 和 [R111 专题](round97/brainstorm-r111/)。
 

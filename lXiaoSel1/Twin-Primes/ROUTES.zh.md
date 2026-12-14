@@ -1,6 +1,6 @@
 # 固定差 2 的研究路线和目前缺口
 
-[回到总览](README.md) · [R111 数学稿](round97/brainstorm-r111/exchange-r111-final.zh.md) · [分轮索引](ROUNDS.md) · [有限计算输出](REPLAYS-111.md)
+[回到总览](README.md) · [R113 数学稿](round97/brainstorm-r113/exchange-r113-final.zh.md) · [R111 数学稿](round97/brainstorm-r111/exchange-r111-final.zh.md) · [分轮索引](ROUNDS.md) · [有限计算输出](REPLAYS-111.md)
 
 ## 1. 哪一步可以走到原题
 
@@ -27,8 +27,10 @@ $$
 |[LD70](round97/long-divisors/partners.md)|4.753045909558|将原长模中的两项与三、四素层配对，只使用式 (1) 第一行。|
 |[L48](round97/literature/pair-square.md)|4.75196507609854|保持同一个平方，重新计入两个标记同时出现的代价。|
 |[LD71](round97/long-divisors/six-credit.md) 与 [R111 复核](round97/brainstorm-r111/recompute-extra.md)|4.73557249735470|只在普通积分经过既定转移的一处扣除 0.01639257874384。|
+|[R112 有号分解](round97/brainstorm-r112/exchange-r112-final.zh.md)|4.73557249735470|只控制一个局部项，全量未变。|
+|[R113 八素层](round97/brainstorm-r113/exchange-r113-final.zh.md)|4.73557242155150|在同一参考测度加入两块不交区域，按保守端点扣减一次。[脚本和输出](REPLAYS-113.md)|
 
-**容易误读的两点。** LD71 原稿保留了写作当时的“待核”标记。后续复核在 第 3 节 补充边界说明，支持上述保守值。其第二行包含负的四素项，不能直接删去。另一种算法输出的更小常数按候选保留。六素小格的计算也没有直接给出真素数轴上六素数的下界。
+**容易误读的两点。** LD71 原稿保留了写作当时的“待核”标记。后续复核在第 3 节补充边界说明，支持上述保守值。其第二行包含负的四素项，不能直接删去。另一种算法输出的更小常数按候选保留。六素小格的计算也没有直接给出真素数轴上六素数的下界。
 
 ## 3. 还可以从哪些地方进入
 
